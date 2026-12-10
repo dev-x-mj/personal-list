@@ -1,0 +1,311 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="animax-latino-principal" tvg-name="Animax Latino" tvg-logo="https://animaxlatino.ai.studio/assets/logos/animax-latino.png?v=3" group-title="Anime 24/7",Animax Latino
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://animaxlatino.ai.studio/
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36", "Referer": "https://animaxlatino.ai.studio/"}
+https://animaxlatino.ai.studio/api/stream?token=eyJ1cmwiOiJodHRwczovL2EtZGVsaXZlcnkzNi5teGNvbnRlbnQubmV0L3YyL3ExcHF3OGQzZnc0cW4zLm1wND9zPUg3bzhOLTQxcTF2STEzWHhacUptWWcmZT0xNzk2ODk1MTUwJl90PTE3OTY4Nzk2MDQiLCJyZWZlcmVyIjoiaHR0cHM6Ly9teGRyb3AuY2xpY2svIiwiZXhwIjoxNzk2ODgwNzUwMTgzfQ.ZqrUrM7HvizZCuWL-JfCSiDCtLyLiFsMBQ8iHHefExg
+#EXTINF:-1 tvg-id="animax-clasicos-24-7" tvg-name="Animax Clásico" tvg-logo="https://animaxlatino.ai.studio/assets/logos/animax-clasico.png?v=4" group-title="Anime 24/7",Animax Clásico
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://animaxlatino.ai.studio/
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36", "Referer": "https://animaxlatino.ai.studio/"}
+https://animaxlatino.ai.studio/api/hls-proxy?token=eyJ1cmwiOiJodHRwczovL3N0cm0yLnVxbG9hZC52Yy9obHMyLzA0LzAyMjY3LzJyYmJrb2xjeHpiYl9uL21hc3Rlci5tM3U4P3Q9RlVrZXE2Z1ZLclZObjdwQzN5MWJzaWRxc2VTeTY0T3p4enpvR3RfOWJHYyZzPTE3OTY4NzI4ODYmZT0xNDQwMCZ2PTEyMTc0MzEmaT0wLjAmc3A9MCIsInJlZmVyZXIiOiJodHRwczovL3VxbG9hZC52Yy8iLCJleHAiOjE3OTY4ODAwODU4MTd9.Rqym7Fldl1ClCjrY2NPEmdFszGsAD8qVHKxjw1hgTIw
+#EXTINF:-1 tvg-id="animax-max-24-7" tvg-name="Animax MAX" tvg-logo="https://animaxlatino.ai.studio/assets/logos/animax-max.png?v=5" group-title="Anime 24/7",Animax MAX
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://animaxlatino.ai.studio/
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36", "Referer": "https://animaxlatino.ai.studio/"}
+https://animaxlatino.ai.studio/api/hls-proxy?token=eyJ1cmwiOiJodHRwczovL3N0cm04LnVxbG9hZC52Yy9obHMyLzAzLzAyNTIxLzRpbzcyOGN2ZnJ4dF9uL21hc3Rlci5tM3U4P3Q9em5jdktlSEcxdnBtOGlxZGdKLThEaG8wZzRBY3RSaDhlajFhUnhLT2dwZyZzPTE3OTY4NzM2OTEmZT0xNDQwMCZ2PTExODIwNDYmaT0wLjAmc3A9MCIsInJlZmVyZXIiOiJodHRwczovL3VxbG9hZC52Yy8iLCJleHAiOjE3OTY4ODA4OTA2NzJ9.w92i2ZILDNIaqYE0iKswxgdd7d4EZ-m0vaRSB0B1Jso
+#EXTINF:-1 tvg-id="animax-movies-24-7" tvg-name="Animax Movies" tvg-logo="https://animaxlatino.ai.studio/assets/logos/animax-movies.png?v=5" group-title="Anime 24/7",Animax Movies
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://animaxlatino.ai.studio/
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36", "Referer": "https://animaxlatino.ai.studio/"}
+https://animaxlatino.ai.studio/api/stream?token=eyJ1cmwiOiJodHRwczovL3ZpZGNhY2hlLm5ldDo4MTYxL2EyMDI2MTIwOVRSaDhTNTU1b0QwL3ZpZGVvLm1wNCIsInJlZmVyZXIiOiJodHRwczovL3d3dy55b3VydXBsb2FkLmNvbS8iLCJleHAiOjE3OTY4ODEwODY1ODl9.La_VGVD0_gtX4-C44GrZkX-sfW9Gl3psA0XwBqdHeHQ
+#EXTINF:-1 tvg-id="animax-kpop-jpop-24-7" tvg-name="Animax K-POP and J-POP!" tvg-logo="https://animaxlatino.ai.studio/assets/logos/animax-kpop-jpop.png?v=4" group-title="Anime 24/7",Animax K-POP and J-POP!
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://animaxlatino.ai.studio/
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36", "Referer": "https://animaxlatino.ai.studio/"}
+https://animaxlatino.ai.studio/api/stream?token=eyJ1cmwiOiJodHRwczovL2FyY2hpdmUub3JnL2Rvd25sb2FkL2gtZWwtaWNhbC15b2xjdS1tdi1vZmZpY2lhbC12aWRlby8lRTMlODAlOTBILWVsLWljYWxfXyVFMyU4MCU5MXlvbGN1JTIwTVYlRTMlODAlOTBPZmZpY2lhbCUyMFZpZGVvJUUzJTgwJTkxLm1wNCIsInJlZmVyZXIiOiJodHRwczovL2FyY2hpdmUub3JnLyIsImV4cCI6MTc5Njg4NDYyNTc3M30.Br5AbBde8QDyEW2xmTRxAxovDI5KIp8DVF8KSqKd24E
+#EXTINF:-1 tvg-id="MAXAnimeLatAm" tvg-name="MAX Anime Latino" tvg-logo="https://i.imgur.com/Oj3hEBh.jpg" group-title="Anime 24/7",MAX Anime Latino
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://animaxlatino.ai.studio/
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36", "Referer": "https://animaxlatino.ai.studio/"}
+https://animaxlatino.ai.studio/api/hls-proxy?url=https%3A%2F%2Fcdnlive.klicgo.net%2Fmaxanime%2Flive%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="PlutoTVAnimeLatAm" tvg-name="Pluto TV Anime Latino" tvg-logo="https://images.pluto.tv/channels/5dcde17bf6591d0009839e02/colorLogoPNG_1785346475723.png" group-title="Anime 24/7",Pluto TV Anime Latino
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://animaxlatino.ai.studio/
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36", "Referer": "https://animaxlatino.ai.studio/"}
+https://animaxlatino.ai.studio/api/hls-proxy?url=https%3A%2F%2Fjmp2.uk%2Fplu-5dcde17bf6591d0009839e02.m3u8
+#EXTINF:-1 tvg-id="NarutoLatAm" tvg-name="Naruto Latino" tvg-logo="https://images.pluto.tv/channels/5ee92e72fb286e0007285fec/colorLogoPNG.png" group-title="Anime 24/7",Naruto Latino
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://animaxlatino.ai.studio/
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36", "Referer": "https://animaxlatino.ai.studio/"}
+https://animaxlatino.ai.studio/api/hls-proxy?url=https%3A%2F%2Fjmp2.uk%2Fplu-5ee92e72fb286e0007285fec.m3u8
+#EXTINF:-1 tvg-id="NarutoShippudenLatAm" tvg-name="Naruto Shippuden Latino" tvg-logo="https://images.pluto.tv/channels/64c92fea3c3344000869e8a9/colorLogoPNG.png" group-title="Anime 24/7",Naruto Shippuden Latino
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://animaxlatino.ai.studio/
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36", "Referer": "https://animaxlatino.ai.studio/"}
+https://animaxlatino.ai.studio/api/hls-proxy?url=https%3A%2F%2Fjmp2.uk%2Fplu-64c92fea3c3344000869e8a9.m3u8
+#EXTINF:-1 tvg-id="BorutoLatAm" tvg-name="Boruto: Naruto Next Generations" tvg-logo="https://images.pluto.tv/channels/656f37f257fe4a000884dfee/colorLogoPNG.png" group-title="Anime 24/7",Boruto: Naruto Next Generations
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://animaxlatino.ai.studio/
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36", "Referer": "https://animaxlatino.ai.studio/"}
+https://animaxlatino.ai.studio/api/hls-proxy?url=https%3A%2F%2Fjmp2.uk%2Fplu-656f37f257fe4a000884dfee.m3u8
+#EXTINF:-1 tvg-id="OnePieceLatAm" tvg-name="One Piece Latino" tvg-logo="https://images.pluto.tv/channels/5ff4b9ccf938f8000779eb99/colorLogoPNG-1663941540755.png" group-title="Anime 24/7",One Piece Latino
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://animaxlatino.ai.studio/
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36", "Referer": "https://animaxlatino.ai.studio/"}
+https://animaxlatino.ai.studio/api/hls-proxy?url=https%3A%2F%2Fjmp2.uk%2Fplu-5ff4b9ccf938f8000779eb99.m3u8
+#EXTINF:-1 tvg-id="DeathNoteLatAm" tvg-name="Death Note Latino" tvg-logo="https://images.pluto.tv/channels/626c2ed933a2890007e91422/colorLogoPNG.png" group-title="Anime 24/7",Death Note Latino
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://animaxlatino.ai.studio/
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36", "Referer": "https://animaxlatino.ai.studio/"}
+https://animaxlatino.ai.studio/api/hls-proxy?url=https%3A%2F%2Fjmp2.uk%2Fplu-626c2ed933a2890007e91422.m3u8
+#EXTINF:-1 tvg-id="YuGiOhLatAm" tvg-name="Yu-Gi-Oh! Latino" tvg-logo="https://images.pluto.tv/channels/5fceaab478f2af00080ff51f/colorLogoPNG.png" group-title="Anime 24/7",Yu-Gi-Oh! Latino
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://animaxlatino.ai.studio/
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36", "Referer": "https://animaxlatino.ai.studio/"}
+https://animaxlatino.ai.studio/api/hls-proxy?url=https%3A%2F%2Fjmp2.uk%2Fplu-5fceaab478f2af00080ff51f.m3u8
+#EXTINF:-1 tvg-id="CaptainTsubasaLatAm" tvg-name="Captain Tsubasa Latino" tvg-logo="https://images.pluto.tv/channels/64666345f3f5b1000882bfb4/colorLogoPNG.png" group-title="Anime 24/7",Captain Tsubasa Latino
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://animaxlatino.ai.studio/
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36", "Referer": "https://animaxlatino.ai.studio/"}
+https://animaxlatino.ai.studio/api/hls-proxy?url=https%3A%2F%2Fjmp2.uk%2Fplu-64666345f3f5b1000882bfb4.m3u8
+#EXTINF:-1 tvg-id="HunterXHunterLatAm" tvg-name="Hunter x Hunter Latino" tvg-logo="https://images.pluto.tv/channels/65d916a2f7f0af0008b6540d/colorLogoPNG.png" group-title="Anime 24/7",Hunter x Hunter Latino
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://animaxlatino.ai.studio/
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36", "Referer": "https://animaxlatino.ai.studio/"}
+https://animaxlatino.ai.studio/api/hls-proxy?url=https%3A%2F%2Fjmp2.uk%2Fplu-65d916a2f7f0af0008b6540d.m3u8
+#EXTINF:-1 tvg-id="InuyashaLatAm" tvg-name="Inuyasha Latino" tvg-logo="https://images.pluto.tv/channels/66b26665d512590008c507b7/colorLogoPNG.png" group-title="Anime 24/7",Inuyasha Latino
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://animaxlatino.ai.studio/
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36", "Referer": "https://animaxlatino.ai.studio/"}
+https://animaxlatino.ai.studio/api/hls-proxy?url=https%3A%2F%2Fjmp2.uk%2Fplu-66b26665d512590008c507b7.m3u8
+#EXTINF:-1 tvg-id="JoJosLatAm" tvg-name="JoJo’s Bizarre Adventure Latino" tvg-logo="https://images.pluto.tv/channels/66c790f780a0af0008583aa4/colorLogoPNG.png" group-title="Anime 24/7",JoJo’s Bizarre Adventure Latino
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://animaxlatino.ai.studio/
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36", "Referer": "https://animaxlatino.ai.studio/"}
+https://animaxlatino.ai.studio/api/hls-proxy?url=https%3A%2F%2Fjmp2.uk%2Fplu-66c790f780a0af0008583aa4.m3u8
+#EXTINF:-1 tvg-id="PokemonLatAm" tvg-name="Pokémon TV Latino" tvg-logo="https://images.pluto.tv/channels/6870072ca9d5c45c3e9466f1/colorLogoPNG_1752173270400.png" group-title="Anime 24/7",Pokémon TV Latino
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://animaxlatino.ai.studio/
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36", "Referer": "https://animaxlatino.ai.studio/"}
+https://animaxlatino.ai.studio/api/hls-proxy?url=https%3A%2F%2Fjmp2.uk%2Fplu-6870072ca9d5c45c3e9466f1.m3u8
+#EXTINF:-1 tvg-id="DragonBallEs" tvg-name="Dragon Ball" tvg-logo="https://images.pluto.tv/channels/685a996c7c4f2ad40cb4f276/colorLogoPNG_1756876796024.png" group-title="Anime 24/7",Dragon Ball
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://animaxlatino.ai.studio/
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36", "Referer": "https://animaxlatino.ai.studio/"}
+https://animaxlatino.ai.studio/api/hls-proxy?url=https%3A%2F%2Fjmp2.uk%2Fplu-685a996c7c4f2ad40cb4f276.m3u8
+#EXTINF:-1 tvg-id="DragonBallZEs" tvg-name="Dragon Ball Z" tvg-logo="https://images.pluto.tv/channels/68e8fd7c3ede4398bc69af93/colorLogoPNG_1775550158845.png" group-title="Anime 24/7",Dragon Ball Z
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://animaxlatino.ai.studio/
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36", "Referer": "https://animaxlatino.ai.studio/"}
+https://animaxlatino.ai.studio/api/hls-proxy?url=https%3A%2F%2Fjmp2.uk%2Fplu-68e8fd7c3ede4398bc69af93.m3u8
+#EXTINF:-1 tvg-id="CaballerosZodiacoEs" tvg-name="Los Caballeros del Zodiaco" tvg-logo="https://images.pluto.tv/channels/680ba8c3a48b3ead0db701cc/colorLogoPNG_1758616347633.png" group-title="Anime 24/7",Los Caballeros del Zodiaco
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://animaxlatino.ai.studio/
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36", "Referer": "https://animaxlatino.ai.studio/"}
+https://animaxlatino.ai.studio/api/hls-proxy?url=https%3A%2F%2Fjmp2.uk%2Fplu-680ba8c3a48b3ead0db701cc.m3u8
+#EXTINF:-1 tvg-id="InazumaElevenEs" tvg-name="Inazuma Eleven" tvg-logo="https://images.pluto.tv/channels/632c6df43d2bc5000751f621/colorLogoPNG.png" group-title="Anime 24/7",Inazuma Eleven
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://animaxlatino.ai.studio/
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36", "Referer": "https://animaxlatino.ai.studio/"}
+https://animaxlatino.ai.studio/api/hls-proxy?url=https%3A%2F%2Fjmp2.uk%2Fplu-632c6df43d2bc5000751f621.m3u8
+#EXTINF:-1 tvg-id="DetectiveConanEs" tvg-name="Detective Conan" tvg-logo="https://images.pluto.tv/channels/629a066860ef810008267b70/colorLogoPNG_1780997960365.png" group-title="Anime 24/7",Detective Conan
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://animaxlatino.ai.studio/
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36", "Referer": "https://animaxlatino.ai.studio/"}
+https://animaxlatino.ai.studio/api/hls-proxy?url=https%3A%2F%2Fjmp2.uk%2Fplu-629a066860ef810008267b70.m3u8
+#EXTINF:-1 tvg-id="LupinEs" tvg-name="Lupin III" tvg-logo="https://images.pluto.tv/channels/683457e5f59cc6a13212fce4/colorLogoPNG_1754485275244.png" group-title="Anime 24/7",Lupin III
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://animaxlatino.ai.studio/
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36", "Referer": "https://animaxlatino.ai.studio/"}
+https://animaxlatino.ai.studio/api/hls-proxy?url=https%3A%2F%2Fjmp2.uk%2Fplu-683457e5f59cc6a13212fce4.m3u8
+#EXTINF:-1 tvg-id="YuGiOhEs" tvg-name="Yu-Gi-Oh! España" tvg-logo="https://images.pluto.tv/channels/63eb96754e83e70008ab8941/colorLogoPNG.png" group-title="Anime 24/7",Yu-Gi-Oh! España
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://animaxlatino.ai.studio/
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36", "Referer": "https://animaxlatino.ai.studio/"}
+https://animaxlatino.ai.studio/api/hls-proxy?url=https%3A%2F%2Fjmp2.uk%2Fplu-63eb96754e83e70008ab8941.m3u8
+#EXTINF:-1 tvg-id="OnePieceEs" tvg-name="One Piece España" tvg-logo="https://images.pluto.tv/channels/680ba8992472a7200a183eb5/colorLogoPNG_1748955630923.png" group-title="Anime 24/7",One Piece España
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://animaxlatino.ai.studio/
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36", "Referer": "https://animaxlatino.ai.studio/"}
+https://animaxlatino.ai.studio/api/hls-proxy?url=https%3A%2F%2Fjmp2.uk%2Fplu-680ba8992472a7200a183eb5.m3u8
+#EXTINF:-1 tvg-id="PlutoTVAnimeEs" tvg-name="Pluto TV Anime España" tvg-logo="https://images.pluto.tv/channels/608035b8d8705f0007260287/colorLogoPNG.png" group-title="Anime 24/7",Pluto TV Anime España
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://animaxlatino.ai.studio/
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36", "Referer": "https://animaxlatino.ai.studio/"}
+https://animaxlatino.ai.studio/api/hls-proxy?url=https%3A%2F%2Fjmp2.uk%2Fplu-608035b8d8705f0007260287.m3u8
+#EXTINF:-1 tvg-id="AnimeVisionES" tvg-name="Anime Vision" tvg-logo="https://i.imgur.com/Oj3hEBh.jpg" group-title="Anime 24/7",Anime Vision
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://animaxlatino.ai.studio/
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36", "Referer": "https://animaxlatino.ai.studio/"}
+https://animaxlatino.ai.studio/api/hls-proxy?url=https%3A%2F%2Fd1ujfw1zyymzyd.cloudfront.net%2Fv1%2Fmaster%2F3722c60a815c199d9c0ef36c5b73da68a62b09d1%2Fcc-a6fukwkbxmex8%2Flive%2Ffast-channel-animevision-64527ec0%2Ffast-channel-animevision-64527ec0.m3u8
+#EXTINF:-1 tvg-id="AnimeVisionClassicsES" tvg-name="Anime Vision Classics" tvg-logo="https://i.imgur.com/Oj3hEBh.jpg" group-title="Anime 24/7",Anime Vision Classics
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://animaxlatino.ai.studio/
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36", "Referer": "https://animaxlatino.ai.studio/"}
+https://animaxlatino.ai.studio/api/hls-proxy?url=https%3A%2F%2Fd82pyvmcw2kdc.cloudfront.net%2Fv1%2Fmaster%2F3722c60a815c199d9c0ef36c5b73da68a62b09d1%2Fcc-swfivzrzwamaq%2Flive%2Ffast-channel-animevisionclassics-efc8dc6d%2Ffast-channel-animevisionclassics-efc8dc6d.m3u8
+#EXTINF:-1 tvg-id="cine-friki-1080p-" tvg-name="Cine Friki" tvg-logo="https://i.imgur.com/b3Ospym.png" group-title="Anime 24/7",Cine Friki
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://animaxlatino.ai.studio/
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36", "Referer": "https://animaxlatino.ai.studio/"}
+https://animaxlatino.ai.studio/api/hls-proxy?url=https%3A%2F%2Fd2mr4fu91mjx9m.cloudfront.net%2Fv1%2Fmaster%2F3722c60a815c199d9c0ef36c5b73da68a62b09d1%2Fcc-rb0tx75ojbc5u%2FCineFriki_ES.m3u8
+#EXTINF:-1 tvg-id="esports-max-tv-1080p-" tvg-name="eSports Max TV" tvg-logo="https://i.imgur.com/OprRgQN.png" group-title="Anime 24/7",eSports Max TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://animaxlatino.ai.studio/
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36", "Referer": "https://animaxlatino.ai.studio/"}
+https://animaxlatino.ai.studio/api/hls-proxy?url=https%3A%2F%2Fcdnlive.klicgo.net%2Fesportsmax%2Flive%2Fplaylist_dvr.m3u8
+#EXTINF:-1 tvg-id="giktvmx-720p-" tvg-name="GikTVMX" tvg-logo="https://i.imgur.com/Gwz78jZ.png" group-title="Anime 24/7",GikTVMX
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://animaxlatino.ai.studio/
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36", "Referer": "https://animaxlatino.ai.studio/"}
+https://animaxlatino.ai.studio/api/hls-proxy?url=https%3A%2F%2Fpistream.ddns.net%2Fhls%2Fstream.m3u8
+#EXTINF:-1 tvg-id="animax-doramas-24-7" tvg-name="Animax Doramas" tvg-logo="https://animaxlatino.ai.studio/assets/logos/animax-doramas.png?v=4" group-title="Doramas 24/7",Animax Doramas
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://animaxlatino.ai.studio/
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36", "Referer": "https://animaxlatino.ai.studio/"}
+https://animaxlatino.ai.studio/api/stream?token=eyJ1cmwiOiJodHRwczovL2g1eTR0aDl4YjIubXhjb250ZW50Lm5ldC92Mi9wamsxMzAwcWNxanEzcC5tcDQ_cz1sU2tHMUotRE92MG5BeC1iZEFtQy13JmU9MTc5Njg5NDIyOCZfdD0xNzk2ODgxMDU1IiwicmVmZXJlciI6Imh0dHBzOi8vbXhkcm9wLmNsaWNrLyIsImV4cCI6MTc5Njg3OTgyODA5OX0.AFznF3fIg_qg83f3b80Wi3FRbCrHpSKCygaMPhyKoi8
+#EXTINF:-1 tvg-id="disney-xd-24-7" tvg-name="Disney XD" tvg-logo="https://animaxlatino.ai.studio/assets/aistudio/2009_Disney_XD_alternate_logo.svg_661d1cc3.png" group-title="Caricaturas & Clásicos",Disney XD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://animaxlatino.ai.studio/
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36", "Referer": "https://animaxlatino.ai.studio/"}
+https://animaxlatino.ai.studio/api/stream?token=eyJ1cmwiOiJodHRwczovL2FyY2hpdmUub3JnL2Rvd25sb2FkL2VzdG95LWVuLWxhLWJhbmRhLWRpc25leS8lNUJTMDEuRTA5JTVEJTIwTG9zJTIwVmllam9zJTIwU29uJTIwSW5jcmUlQzMlQURibGVzLm1wNCIsInJlZmVyZXIiOiJodHRwczovL2FyY2hpdmUub3JnLyIsImV4cCI6MTc5Njg4NDQxNjMyNn0.kW038SxsLsrqocXThl6gwPHh55jLkCc19fqESKGyh1Q
+#EXTINF:-1 tvg-id="AvatarLaLeyenda" tvg-name="Avatar: La Leyenda de Aang" tvg-logo="https://images.pluto.tv/channels/6759ee82bd523200083b4f0f/colorLogoPNG.png" group-title="Caricaturas & Clásicos",Avatar: La Leyenda de Aang
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://animaxlatino.ai.studio/
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36", "Referer": "https://animaxlatino.ai.studio/"}
+https://animaxlatino.ai.studio/api/hls-proxy?url=https%3A%2F%2Fjmp2.uk%2Fplu-6759ee82bd523200083b4f0f.m3u8
+#EXTINF:-1 tvg-id="TortugasNinjaLatAm" tvg-name="Las Tortugas Ninja Latino" tvg-logo="https://images.pluto.tv/channels/63dd5d7a4e83e700088fbca8/colorLogoPNG_1768926025035.png" group-title="Caricaturas & Clásicos",Las Tortugas Ninja Latino
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://animaxlatino.ai.studio/
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36", "Referer": "https://animaxlatino.ai.studio/"}
+https://animaxlatino.ai.studio/api/hls-proxy?url=https%3A%2F%2Fjmp2.uk%2Fplu-63dd5d7a4e83e700088fbca8.m3u8
+#EXTINF:-1 tvg-id="PadrinosMagicosLatAm" tvg-name="Los Padrinos Mágicos Latino" tvg-logo="https://images.pluto.tv/channels/6322099c822bbc00074857db/colorLogoPNG_1767810452010.png" group-title="Caricaturas & Clásicos",Los Padrinos Mágicos Latino
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://animaxlatino.ai.studio/
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36", "Referer": "https://animaxlatino.ai.studio/"}
+https://animaxlatino.ai.studio/api/hls-proxy?url=https%3A%2F%2Fjmp2.uk%2Fplu-6322099c822bbc00074857db.m3u8
+#EXTINF:-1 tvg-id="HeyArnoldLatAm" tvg-name="¡Oye, Arnold! Latino" tvg-logo="https://images.pluto.tv/channels/66c79221b1a34600087e264d/colorLogoPNG.png" group-title="Caricaturas & Clásicos",¡Oye, Arnold! Latino
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://animaxlatino.ai.studio/
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36", "Referer": "https://animaxlatino.ai.studio/"}
+https://animaxlatino.ai.studio/api/hls-proxy?url=https%3A%2F%2Fjmp2.uk%2Fplu-66c79221b1a34600087e264d.m3u8
+#EXTINF:-1 tvg-id="RugratsLatAm" tvg-name="Rugrats: Aventuras en Pañales" tvg-logo="https://images.pluto.tv/channels/5ea7215005d66d0007e8128a/colorLogoPNG.png" group-title="Caricaturas & Clásicos",Rugrats: Aventuras en Pañales
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://animaxlatino.ai.studio/
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36", "Referer": "https://animaxlatino.ai.studio/"}
+https://animaxlatino.ai.studio/api/hls-proxy?url=https%3A%2F%2Fjmp2.uk%2Fplu-5ea7215005d66d0007e8128a.m3u8
+#EXTINF:-1 tvg-id="BobEsponjaEs" tvg-name="Bob Esponja Pantalones Cuadrados" tvg-logo="https://images.pluto.tv/channels/5f1aca0b4e448e00075e7c5e/colorLogoPNG.png" group-title="Caricaturas & Clásicos",Bob Esponja Pantalones Cuadrados
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://animaxlatino.ai.studio/
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36", "Referer": "https://animaxlatino.ai.studio/"}
+https://animaxlatino.ai.studio/api/hls-proxy?url=https%3A%2F%2Fjmp2.uk%2Fplu-5f1aca0b4e448e00075e7c5e.m3u8
+#EXTINF:-1 tvg-id="TortugasNinjaEs" tvg-name="Las Tortugas Ninja España" tvg-logo="https://images.pluto.tv/channels/61373f1a12dd9f00077dcd6f/colorLogoPNG.png" group-title="Caricaturas & Clásicos",Las Tortugas Ninja España
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://animaxlatino.ai.studio/
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36", "Referer": "https://animaxlatino.ai.studio/"}
+https://animaxlatino.ai.studio/api/hls-proxy?url=https%3A%2F%2Fjmp2.uk%2Fplu-61373f1a12dd9f00077dcd6f.m3u8
+#EXTINF:-1 tvg-id="PadrinosMagicosEs" tvg-name="Los Padrinos Mágicos España" tvg-logo="https://images.pluto.tv/channels/6304f626d1a0ac00083a05c5/colorLogoPNG.png" group-title="Caricaturas & Clásicos",Los Padrinos Mágicos España
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://animaxlatino.ai.studio/
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36", "Referer": "https://animaxlatino.ai.studio/"}
+https://animaxlatino.ai.studio/api/hls-proxy?url=https%3A%2F%2Fjmp2.uk%2Fplu-6304f626d1a0ac00083a05c5.m3u8
+#EXTINF:-1 tvg-id="tl-1080p-" tvg-name="TL+" tvg-logo="https://tlmas.elektamedia.com/assets/imgs/logo.png" group-title="Caricaturas & Clásicos",TL+
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://animaxlatino.ai.studio/
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36", "Referer": "https://animaxlatino.ai.studio/"}
+https://animaxlatino.ai.studio/api/hls-proxy?url=https%3A%2F%2Fcdn.40mediagroup.com%2Flive%2Fc7eds%2FTLMasSV%2FSA_LIVE_hls_enc%2Fmaster.m3u8
+#EXTINF:-1 tvg-id="SouthParkLatAm" tvg-name="Comedy Central South Park" tvg-logo="https://images.pluto.tv/channels/609ae5cd48d3200007b0a98e/colorLogoPNG_1764595225705.png" group-title="Comedia Animada",Comedy Central South Park
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://animaxlatino.ai.studio/
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36", "Referer": "https://animaxlatino.ai.studio/"}
+https://animaxlatino.ai.studio/api/hls-proxy?url=https%3A%2F%2Fjmp2.uk%2Fplu-609ae5cd48d3200007b0a98e.m3u8
+#EXTINF:-1 tvg-id="SouthParkCartman" tvg-name="South Park: Colección Cartman" tvg-logo="https://images.pluto.tv/channels/65df731cec9fda0008b7aa8d/colorLogoPNG.png" group-title="Comedia Animada",South Park: Colección Cartman
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://animaxlatino.ai.studio/
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36", "Referer": "https://animaxlatino.ai.studio/"}
+https://animaxlatino.ai.studio/api/hls-proxy?url=https%3A%2F%2Fjmp2.uk%2Fplu-65df731cec9fda0008b7aa8d.m3u8
+#EXTINF:-1 tvg-id="SouthParkKenny" tvg-name="South Park: Colección Kenny" tvg-logo="https://images.pluto.tv/channels/65df7272ec9fda0008b7a970/colorLogoPNG.png" group-title="Comedia Animada",South Park: Colección Kenny
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://animaxlatino.ai.studio/
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36", "Referer": "https://animaxlatino.ai.studio/"}
+https://animaxlatino.ai.studio/api/hls-proxy?url=https%3A%2F%2Fjmp2.uk%2Fplu-65df7272ec9fda0008b7a970.m3u8
+#EXTINF:-1 tvg-id="SouthParkStan" tvg-name="South Park: Colección Stan" tvg-logo="https://images.pluto.tv/channels/65df72db18036500081a8292/colorLogoPNG.png" group-title="Comedia Animada",South Park: Colección Stan
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://animaxlatino.ai.studio/
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36", "Referer": "https://animaxlatino.ai.studio/"}
+https://animaxlatino.ai.studio/api/hls-proxy?url=https%3A%2F%2Fjmp2.uk%2Fplu-65df72db18036500081a8292.m3u8
+#EXTINF:-1 tvg-id="SouthParkKyle" tvg-name="South Park: Colección Kyle" tvg-logo="https://images.pluto.tv/channels/65df73520d4561000817c29b/colorLogoPNG.png" group-title="Comedia Animada",South Park: Colección Kyle
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://animaxlatino.ai.studio/
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36", "Referer": "https://animaxlatino.ai.studio/"}
+https://animaxlatino.ai.studio/api/hls-proxy?url=https%3A%2F%2Fjmp2.uk%2Fplu-65df73520d4561000817c29b.m3u8
+#EXTINF:-1 tvg-id="PlutoKidsLatAm" tvg-name="Pluto TV Kids Latino" tvg-logo="https://images.pluto.tv/channels/5dd6dae8ce788b0009eaf77b/colorLogoPNG.png" group-title="Infantil & Juvenil",Pluto TV Kids Latino
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://animaxlatino.ai.studio/
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36", "Referer": "https://animaxlatino.ai.studio/"}
+https://animaxlatino.ai.studio/api/hls-proxy?url=https%3A%2F%2Fjmp2.uk%2Fplu-5dd6dae8ce788b0009eaf77b.m3u8
+#EXTINF:-1 tvg-id="PlutoJuniorLatAm" tvg-name="Pluto TV Junior Latino" tvg-logo="https://images.pluto.tv/channels/5dcde2ac4bc6c500094ab45b/colorLogoPNG.png" group-title="Infantil & Juvenil",Pluto TV Junior Latino
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://animaxlatino.ai.studio/
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36", "Referer": "https://animaxlatino.ai.studio/"}
+https://animaxlatino.ai.studio/api/hls-proxy?url=https%3A%2F%2Fjmp2.uk%2Fplu-5dcde2ac4bc6c500094ab45b.m3u8
+#EXTINF:-1 tvg-id="PlutoKidsClassicsEs" tvg-name="Pluto TV Kids Classics" tvg-logo="https://images.pluto.tv/channels/609e7e423e9173000706a681/colorLogoPNG_1750147033956.png" group-title="Infantil & Juvenil",Pluto TV Kids Classics
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://animaxlatino.ai.studio/
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36", "Referer": "https://animaxlatino.ai.studio/"}
+https://animaxlatino.ai.studio/api/hls-proxy?url=https%3A%2F%2Fjmp2.uk%2Fplu-609e7e423e9173000706a681.m3u8
+#EXTINF:-1 tvg-id="PlutoTeenEs" tvg-name="Pluto TV Teen" tvg-logo="https://images.pluto.tv/channels/63eb944dc111bc0008fe7021/colorLogoPNG_1761820520562.png" group-title="Infantil & Juvenil",Pluto TV Teen
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://animaxlatino.ai.studio/
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36", "Referer": "https://animaxlatino.ai.studio/"}
+https://animaxlatino.ai.studio/api/hls-proxy?url=https%3A%2F%2Fjmp2.uk%2Fplu-63eb944dc111bc0008fe7021.m3u8
+#EXTINF:-1 tvg-id="NickJrClubLatAm" tvg-name="Nick Jr. Club Latino" tvg-logo="https://images.pluto.tv/channels/5ddd7cb2cbb9010009b4fe32/colorLogoPNG_1748446493242.png" group-title="Infantil & Juvenil",Nick Jr. Club Latino
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://animaxlatino.ai.studio/
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36", "Referer": "https://animaxlatino.ai.studio/"}
+https://animaxlatino.ai.studio/api/hls-proxy?url=https%3A%2F%2Fjmp2.uk%2Fplu-5ddd7cb2cbb9010009b4fe32.m3u8
+#EXTINF:-1 tvg-id="MattelJuniorEs" tvg-name="Mattel Junior" tvg-logo="https://images.pluto.tv/channels/6888928eb52fb742416673d2/colorLogoPNG_1765806188472.png" group-title="Infantil & Juvenil",Mattel Junior
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://animaxlatino.ai.studio/
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36", "Referer": "https://animaxlatino.ai.studio/"}
+https://animaxlatino.ai.studio/api/hls-proxy?url=https%3A%2F%2Fjmp2.uk%2Fplu-6888928eb52fb742416673d2.m3u8
+#EXTINF:-1 tvg-id="nick-jr-latin-america-1080p-" tvg-name="Nick Jr. Latin America" tvg-logo="https://i.imgur.com/KT4tdQs.png" group-title="Infantil & Juvenil",Nick Jr. Latin America
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://animaxlatino.ai.studio/
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36", "Referer": "https://animaxlatino.ai.studio/"}
+https://animaxlatino.ai.studio/api/hls-proxy?url=https%3A%2F%2Fstreaming.onnethn.com%2FNICK_JR%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="13-kids-1080p-" tvg-name="13 Kids" tvg-logo="https://i.imgur.com/8WJUbSD.png" group-title="Infantil & Juvenil",13 Kids
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://animaxlatino.ai.studio/
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36", "Referer": "https://animaxlatino.ai.studio/"}
+https://animaxlatino.ai.studio/api/hls-proxy?url=https%3A%2F%2Forigin.dpsgo.com%2Fssai%2Fevent%2FLhHrVtyeQkKZ-Ye_xEU75g%2Fmaster.m3u8
+#EXTINF:-1 tvg-id="babyfirst-720p-" tvg-name="BabyFirst" tvg-logo="https://i.imgur.com/WxLHBwu.png" group-title="Infantil & Juvenil",BabyFirst
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://animaxlatino.ai.studio/
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36", "Referer": "https://animaxlatino.ai.studio/"}
+https://animaxlatino.ai.studio/api/hls-proxy?url=https%3A%2F%2Fcdn.fast.jwp.services%2Fv1%2Fchannel%2F1_jB6940Ei_TvhvIHDL%2Fmanifest.m3u8
+#EXTINF:-1 tvg-id="clan-1080p-" tvg-name="Clan" tvg-logo="https://i.ibb.co/vv3FC2Nv/clan.png" group-title="Infantil & Juvenil",Clan
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://animaxlatino.ai.studio/
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36", "Referer": "https://animaxlatino.ai.studio/"}
+https://animaxlatino.ai.studio/api/hls-proxy?url=https%3A%2F%2Flge-lgla2.otteravision.com%2Flge%2Flgcla%2Flgcla.m3u8
+#EXTINF:-1 tvg-id="el-chavo-tv-720p-" tvg-name="El Chavo TV" tvg-logo="https://gia.tv/streams/pptv/211465.png" group-title="Infantil & Juvenil",El Chavo TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://animaxlatino.ai.studio/
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36", "Referer": "https://animaxlatino.ai.studio/"}
+https://animaxlatino.ai.studio/api/hls-proxy?url=https%3A%2F%2F183.giatvcdn.com%2Fgiatvplayout7%2Fgiatv-211465%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="maxcine-kids-720p-" tvg-name="Maxcine Kids" tvg-logo="https://gia.tv/streams/pptv/209909.png" group-title="Infantil & Juvenil",Maxcine Kids
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://animaxlatino.ai.studio/
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36", "Referer": "https://animaxlatino.ai.studio/"}
+https://animaxlatino.ai.studio/api/hls-proxy?url=https%3A%2F%2F183.giatvcdn.com%2Fgiatvplayout7%2Fgiatv-209909%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="mr-bean-animated-es-1080p-" tvg-name="Mr Bean Animated ES" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/25/Mr._Bean_Animated_Series_stacked_logo.png" group-title="Infantil & Juvenil",Mr Bean Animated ES
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://animaxlatino.ai.studio/
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36", "Referer": "https://animaxlatino.ai.studio/"}
+https://animaxlatino.ai.studio/api/hls-proxy?url=https%3A%2F%2Famg00627-amg00627c30-rakuten-es-3990.playouts.now.amagi.tv%2Fplaylist%2Famg00627-banijayfast-mrbeanescc-rakutenes%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="peques-tv-720p-" tvg-name="Peques TV" tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/01/06/04/1767647409377/6123aa5e7fc7.png" group-title="Infantil & Juvenil",Peques TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://animaxlatino.ai.studio/
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36", "Referer": "https://animaxlatino.ai.studio/"}
+https://animaxlatino.ai.studio/api/hls-proxy?url=https%3A%2F%2Flive-evg7.tv360.bitel.com.pe%2Fbitel%2Fpequestv%2Fplaylist.m3u8
