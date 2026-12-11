@@ -1,0 +1,39 @@
+name: Actualizar Lista IPTV Ecuador
+
+on:
+  schedule:
+    # Se ejecuta 2 veces al día: 13:00 UTC (8:00 AM Ecuador) y 01:00 UTC (8:00 PM Ecuador)
+    - cron: '0 1,13 * * *'
+  # Permite ejecutarlo manualmente desde la pestaña "Actions" en GitHub
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-playlist:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Descargar código del repositorio
+        uses: actions/checkout@v4
+
+      - name: Instalar FFmpeg (para verificar video activo con ffprobe)
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Ejecutar script de limpieza y monitoreo
+        run: python clean_playlist.py
+
+      - name: Guardar y subir listas actualizadas
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add catalogo.json ecuador_completo.m3u
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Actualización automática de canales activos" && git push)
