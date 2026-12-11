@@ -153,17 +153,6 @@
         "id": "ch-9151213d8ab59ee0"
       },
       {
-        "title": "Asomavisión (614p)",
-        "tvg_id": "Asomavision.ec@SD",
-        "kind": "live",
-        "logo": "https://i.imgur.com/VqwyCV1.png",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
-        },
-        "ref": "https://asomatv.cloud-ip.cc/livestream/stream.m3u8",
-        "id": "ch-5b25522283f34697"
-      },
-      {
         "title": "Bacán Te Veo (360p)",
         "tvg_id": "BacanTeVeo.ec@SD",
         "kind": "live",
@@ -482,6 +471,17 @@
         },
         "ref": "http://190.107.232.9:8082/livestream/stream.m3u8",
         "id": "ch-aec31eb07943d656"
+      },
+      {
+        "title": "Red TVE Ventanas (432p)",
+        "tvg_id": "RedTVEVentanas.ec@SD",
+        "kind": "live",
+        "logo": "https://i.imgur.com/Pzf2ZAW.png",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+        },
+        "ref": "https://s2.tvdatta.com:3825/live/redtvelive.m3u8",
+        "id": "ch-21065bdbefa75cfb"
       },
       {
         "title": "RTRTV (1080p)",
@@ -836,17 +836,6 @@
         "id": "ch-184540de9490a69e"
       },
       {
-        "title": "Punto Rojo Radio (1080p)",
-        "tvg_id": "PuntoRojoRadio.ec@SD",
-        "kind": "live",
-        "logo": "https://i.imgur.com/x98pulH.png",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
-        },
-        "ref": "https://video.makrodigital.com/radiopuntorojo/radiopuntorojo/playlist.m3u8",
-        "id": "ch-fea1fae5bd830562"
-      },
-      {
         "title": "Mel Radio TV (720p)",
         "tvg_id": "MelRadioTV.ec@SD",
         "kind": "live",
@@ -869,17 +858,6 @@
         "id": "ch-cfc27cd65b112dba"
       },
       {
-        "title": "Curiquingue TV (1080p)",
-        "tvg_id": "CuriquingueTV.ec@SD",
-        "kind": "live",
-        "logo": "https://i.imgur.com/oukGx28.png",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
-        },
-        "ref": "https://live.teve.pro/live/oscar-martinez/index.m3u8",
-        "id": "ch-ebec9db3ea31bdc5"
-      },
-      {
         "title": "Milenium Tvi (1080p)",
         "tvg_id": "MileniumTvi.ec@SD",
         "kind": "live",
@@ -889,17 +867,6 @@
         },
         "ref": "https://app.viloud.tv/hls/channel/c8984eee3163b175a0c725860f53749d.m3u8",
         "id": "ch-1418c86aca47206d"
-      },
-      {
-        "title": "Sonovision (614p)",
-        "tvg_id": "Sonovision.ec@SD",
-        "kind": "live",
-        "logo": "https://i.imgur.com/W5eOKif.png",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
-        },
-        "ref": "https://tv.miasonovision.ec/sonovision/index.m3u8",
-        "id": "ch-a3c7e84163088ade"
       },
       {
         "title": "El Sol Network TV",
