@@ -796,6 +796,105 @@
         },
         "ref": "https://online.hechosecuador.com:5443/WebRTCApp/streams/Rocafuerte.m3u8",
         "id": "ch-184540de9490a69e"
+      },
+      {
+        "title": "Punto Rojo Radio (1080p)",
+        "tvg_id": "PuntoRojoRadio.ec@SD",
+        "kind": "live",
+        "logo": "https://i.imgur.com/x98pulH.png",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+        },
+        "ref": "https://video.makrodigital.com/radiopuntorojo/radiopuntorojo/playlist.m3u8",
+        "id": "ch-fea1fae5bd830562"
+      },
+      {
+        "title": "Mel Radio TV (720p)",
+        "tvg_id": "MelRadioTV.ec@SD",
+        "kind": "live",
+        "logo": "https://i.imgur.com/uu8Clh2.png",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+        },
+        "ref": "https://mediacp.zonaradio.net/hls/meltv/meltv.m3u8",
+        "id": "ch-10ce03bb957d1ddf"
+      },
+      {
+        "title": "Majestad Television (720p)",
+        "tvg_id": "MajestadTelevision.ec@SD",
+        "kind": "live",
+        "logo": "https://i.imgur.com/d1GWRnm.png",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+        },
+        "ref": "https://revo2.discovr.now/majestadtv.m3u8",
+        "id": "ch-cfc27cd65b112dba"
+      },
+      {
+        "title": "Curiquingue TV (1080p)",
+        "tvg_id": "CuriquingueTV.ec@SD",
+        "kind": "live",
+        "logo": "https://i.imgur.com/oukGx28.png",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+        },
+        "ref": "https://live.teve.pro/live/oscar-martinez/index.m3u8",
+        "id": "ch-ebec9db3ea31bdc5"
+      },
+      {
+        "title": "Milenium Tvi (1080p)",
+        "tvg_id": "MileniumTvi.ec@SD",
+        "kind": "live",
+        "logo": "https://i.imgur.com/5aj9LXp.jpeg",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+        },
+        "ref": "https://app.viloud.tv/hls/channel/c8984eee3163b175a0c725860f53749d.m3u8",
+        "id": "ch-1418c86aca47206d"
+      },
+      {
+        "title": "Sonovision (614p)",
+        "tvg_id": "Sonovision.ec@SD",
+        "kind": "live",
+        "logo": "https://i.imgur.com/W5eOKif.png",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+        },
+        "ref": "https://tv.miasonovision.ec/sonovision/index.m3u8",
+        "id": "ch-a3c7e84163088ade"
+      },
+      {
+        "title": "El Sol Network TV",
+        "tvg_id": "ElSolNetworkTV.ec@SD",
+        "kind": "live",
+        "logo": "https://i.imgur.com/TIH3zlP.png",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+        },
+        "ref": "https://streamtv.wnetwork.app/elsolnetworktv.m3u8",
+        "id": "ch-f2b8cacc49c3f998"
+      },
+      {
+        "title": "Radio Alegria 98.5 FM",
+        "tvg_id": "RadioAlegria985FM.ec@SD",
+        "kind": "live",
+        "logo": "https://i.imgur.com/N00aS3x.png",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+        },
+        "ref": "https://video.compuwebecuador.com:3844/stream/play.m3u8",
+        "id": "ch-28655c8f30650e6b"
+      },
+      {
+        "title": "UCSG TV (1080p)",
+        "tvg_id": "UCSGTV.ec@SD",
+        "kind": "live",
+        "logo": "https://i.imgur.com/ligysaM.jpg",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+        },
+        "ref": "https://webcato.laouy.win/canal/index.m3u8",
+        "id": "ch-56c823f0b33f2cb2"
       }
     ]
   }
