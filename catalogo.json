@@ -1,46 +1,95 @@
 [
   {
-    "id": "24-7-y-mas--experimental",
-    "title": "24/7 y más (Experimental)",
+    "id": "ent-pack",
+    "title": "ENT-Pack",
     "items": [
       {
-        "title": "Magic Kids",
-        "tvg_id": "magickids",
+        "title": "ENT Channel",
+        "tvg_id": "",
         "kind": "live",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Logomagic96.png",
+        "logo": "https://www.40mediagroup.com/channels/ent-channel.webp",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
         },
-        "ref": "https://kiiroilabs.ddns.net/magickids/stream/stream.m3u8",
-        "id": "ch-5e5c8d2a9fa16292"
-      }
-    ]
-  },
-  {
-    "id": "deportes",
-    "title": "Deportes",
-    "items": [
-      {
-        "title": "ESPN",
-        "tvg_id": "Espn_1",
-        "kind": "live",
-        "logo": "http://cdn.iconscout.com/icon/free/png-512/free-espn-logo-icon-svg-download-png-461787.png",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
-        },
-        "ref": "http://190.61.101.11:7050/play/a09k/index.m3u8?hls",
-        "id": "ch-e0becefc087443bb"
+        "ref": "https://cdn.40mediagroup.com/live/c7eds/ENT_Channel/SA_LIVE_hls_enc/master.m3u8",
+        "id": "ch-95a9fce525619f01"
       },
       {
-        "title": "ESPN 2",
-        "tvg_id": "Espn2",
+        "title": "ENT Movies",
+        "tvg_id": "",
         "kind": "live",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/960px-ESPN2_logo.svg.png",
+        "logo": "https://www.40mediagroup.com/channels/ent-movies.webp",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
         },
-        "ref": "http://190.61.101.11:7050/play/a05c/index.m3u8?hls",
-        "id": "ch-7938fdf447f990d6"
+        "ref": "https://cdn.40mediagroup.com/live/c7eds/ENT_Movies/SA_LIVE_hls_enc/master.m3u8",
+        "id": "ch-244f97642b3a41c3"
+      },
+      {
+        "title": "ENT Family",
+        "tvg_id": "",
+        "kind": "live",
+        "logo": "https://www.40mediagroup.com/channels/ent-family.webp",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+        },
+        "ref": "https://cdn.40mediagroup.com/live/c7eds/ENT_Family/SA_LIVE_hls_enc/master.m3u8",
+        "id": "ch-f9dc42d0fd57b5be"
+      },
+      {
+        "title": "ENT Extreme",
+        "tvg_id": "",
+        "kind": "live",
+        "logo": "https://www.40mediagroup.com/channels/ent-extreme.webp",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+        },
+        "ref": "https://cdn.40mediagroup.com/live/c7eds/Totalmusic_Concerts/SA_LIVE_hls_enc/master.m3u8",
+        "id": "ch-6d82d6319b0a16ee"
+      },
+      {
+        "title": "ENT Comedy",
+        "tvg_id": "",
+        "kind": "live",
+        "logo": "https://www.40mediagroup.com/channels/ent-comedy.webp",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+        },
+        "ref": "https://cdn.40mediagroup.com/live/c7eds/Totalmusic_Dance/SA_LIVE_hls_enc/master.m3u8",
+        "id": "ch-0514597e37793e19"
+      },
+      {
+        "title": "ENT Drama",
+        "tvg_id": "",
+        "kind": "live",
+        "logo": "https://www.40mediagroup.com/channels/ent-drama.webp",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+        },
+        "ref": "https://cdn.40mediagroup.com/live/c7eds/ENT_Drama/SA_LIVE_hls_enc/master.m3u8",
+        "id": "ch-1785bc9232427225"
+      },
+      {
+        "title": "ENT Classic",
+        "tvg_id": "",
+        "kind": "live",
+        "logo": "https://www.40mediagroup.com/channels/ent-classic.webp",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+        },
+        "ref": "https://cdn.40mediagroup.com/live/c7eds/ENT_Classics/SA_LIVE_hls_enc/master.m3u8",
+        "id": "ch-1007a64e1b01754d"
+      },
+      {
+        "title": "ENT Life",
+        "tvg_id": "",
+        "kind": "live",
+        "logo": "https://www.40mediagroup.com/channels/ent-life.webp",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+        },
+        "ref": "https://cdn.40mediagroup.com/live/c7eds/ENT_Life/SA_LIVE_hls_enc/master.m3u8",
+        "id": "ch-20df212aecf25983"
       }
     ]
   },
@@ -435,17 +484,6 @@
         "id": "ch-aec31eb07943d656"
       },
       {
-        "title": "Red TVE Ventanas (432p)",
-        "tvg_id": "RedTVEVentanas.ec@SD",
-        "kind": "live",
-        "logo": "https://i.imgur.com/Pzf2ZAW.png",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
-        },
-        "ref": "https://s2.tvdatta.com:3825/live/redtvelive.m3u8",
-        "id": "ch-21065bdbefa75cfb"
-      },
-      {
         "title": "RTRTV (1080p)",
         "tvg_id": "RTRTV.ec@SD",
         "kind": "live",
@@ -796,17 +834,6 @@
         },
         "ref": "https://online.hechosecuador.com:5443/WebRTCApp/streams/Rocafuerte.m3u8",
         "id": "ch-184540de9490a69e"
-      },
-      {
-        "title": "UTV (1080p) [Geo-blocked]",
-        "tvg_id": "UTV.ec@SD",
-        "kind": "live",
-        "logo": "https://i.imgur.com/KcdrOFh.jpg",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
-        },
-        "ref": "https://streaming.utn.edu.ec/hls/canal1.m3u8",
-        "id": "ch-4452847f0c5ad59b"
       },
       {
         "title": "Punto Rojo Radio (1080p)",
