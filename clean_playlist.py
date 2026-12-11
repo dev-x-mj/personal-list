@@ -11,6 +11,7 @@ import os
 
 DEFAULT_LOGO = "https://i.ibb.co/kszxTgHm/B74-D2-F54-1693-4-DB5-AB5-F-80-AA15987-B7-A.png"
 ECUADOR_URL = "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ec.m3u"
+RADIOS_EC_URL = "https://raw.githubusercontent.com/dev-x-mj/radioEC-list/refs/heads/main/radios_ecuador.m3u"
 IPTV_API_CHANNELS = "https://iptv-org.github.io/api/channels.json"
 IPTV_API_LOGOS = "https://iptv-org.github.io/api/logos.json"
 USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
@@ -127,10 +128,14 @@ def cargar_base_logos():
     print(f"  -> {len(logos_por_id)} logos por ID y {len(logos_por_nombre)} por nombre listos.")
     return logos_por_id, logos_por_nombre
 
-def buscar_logo(tvg_id, nombre, logo_actual, logos_id, logos_nombre):
+def buscar_logo(tvg_id, nombre, logo_actual, logos_id, logos_nombre, es_radio=False):
     if logo_actual and logo_actual.strip().startswith("http") and logo_actual.strip() != DEFAULT_LOGO:
         return logo_actual.strip()
         
+    # Si es radio y no trajo logo, no cruzar con canales de TV para evitar logos equivocados
+    if es_radio:
+        return DEFAULT_LOGO
+
     if tvg_id:
         id_clean = tvg_id.lower().split('@')[0].strip()
         if id_clean in logos_id:
@@ -147,7 +152,7 @@ def buscar_logo(tvg_id, nombre, logo_actual, logos_id, logos_nombre):
                 
     return DEFAULT_LOGO
 
-def parse_m3u(lines, logos_id, logos_nombre, override_group=None):
+def parse_m3u(lines, logos_id, logos_nombre, override_group=None, es_radio=False):
     items = []
     current_item = None
     
@@ -165,8 +170,13 @@ def parse_m3u(lines, logos_id, logos_nombre, override_group=None):
             tvg_id = tvg_id_match.group(1) if tvg_id_match else ""
             raw_logo = logo_match.group(1) if logo_match else ""
             
-            logo = buscar_logo(tvg_id, name, raw_logo, logos_id, logos_nombre)
-            group = override_group if override_group else (group_match.group(1) if group_match else "Canales Propios")
+            logo = buscar_logo(tvg_id, name, raw_logo, logos_id, logos_nombre, es_radio=es_radio)
+            
+            if override_group:
+                group = override_group
+            else:
+                base_group = group_match.group(1).strip() if group_match else ("General" if es_radio else "Canales Propios")
+                group = f"{base_group} (Radios)" if es_radio else base_group
             
             current_item = {
                 "title": name,
@@ -197,7 +207,7 @@ def parse_m3u(lines, logos_id, logos_nombre, override_group=None):
                 current_item["headers"]["User-Agent"] = USER_AGENT
                 
             current_item["ref"] = base_url.strip()
-            current_item["id"] = "ch-" + hashlib.sha1(base_url.encode('utf-8')).hexdigest()[:16]
+            current_item["id"] = ("rad-" if es_radio else "ch-") + hashlib.sha1(base_url.encode('utf-8')).hexdigest()[:16]
             items.append(current_item)
             current_item = None
             
@@ -249,7 +259,7 @@ def filtrar_canales_activos(canales, max_workers=12):
         print("\n[AVISO] No se encontró ffprobe/ffmpeg en el sistema. Se omitirá el filtro de video.")
         return canales
         
-    print(f"\nVerificando señal de video con {TIPO_HERRAMIENTA} en {len(canales)} canales...")
+    print(f"\nVerificando señal de video con {TIPO_HERRAMIENTA} en {len(canales)} canales de TV...")
     activos = []
     with concurrent.futures.ThreadPoolExecutor(max_workers=max_workers) as executor:
         for r in executor.map(verificar_stream_video, canales):
@@ -259,8 +269,9 @@ def filtrar_canales_activos(canales, max_workers=12):
 
 def main():
     logos_id, logos_nombre = cargar_base_logos()
-    canales_totales = []
+    canales_tv = []
     
+    # 1. Canales propios
     if os.path.exists(ARCHIVO_PROPIOS):
         print(f"Leyendo canales propios desde {ARCHIVO_PROPIOS}...")
         with open(ARCHIVO_PROPIOS, "r", encoding="utf-8") as f:
@@ -269,18 +280,28 @@ def main():
         print("Leyendo canales propios integrados...")
         lineas_propios = MIS_CANALES_RESPALDO.strip().splitlines()
         
-    canales_totales.extend(parse_m3u(lineas_propios, logos_id, logos_nombre))
+    canales_tv.extend(parse_m3u(lineas_propios, logos_id, logos_nombre))
     
+    # 2. Canales de TV Ecuador (iptv-org)
     lineas_ec = fetch_text(ECUADOR_URL).splitlines()
-    canales_totales.extend(parse_m3u(lineas_ec, logos_id, logos_nombre, override_group="Ecuador"))
+    canales_tv.extend(parse_m3u(lineas_ec, logos_id, logos_nombre, override_group="Ecuador"))
     
-    canales_vivos = filtrar_canales_activos(canales_totales, max_workers=12)
-    print(f"\nResultado: {len(canales_vivos)} de {len(canales_totales)} canales tienen video activo.")
+    # 3. Filtrar señal de video únicamente en canales de TV
+    canales_vivos = filtrar_canales_activos(canales_tv, max_workers=12)
+    print(f"\nResultado TV: {len(canales_vivos)} de {len(canales_tv)} canales tienen video activo.")
+
+    # 4. Cargar Radios de Ecuador (con sufijo "(Radios)" en cada provincia)
+    lineas_radios = fetch_text(RADIOS_EC_URL).splitlines()
+    radios_ec = parse_m3u(lineas_radios, logos_id, logos_nombre, es_radio=True)
+    print(f"Radios cargadas: {len(radios_ec)} emisoras integradas.")
+
+    # Unir todo en el orden deseado: Propios -> TV Ecuador -> Radios Ecuador
+    todos_los_items = canales_vivos + radios_ec
     
     categorias = {}
-    for item in canales_vivos:
+    for item in todos_los_items:
         grupo = item.pop("_groupName")
-        group_id = re.sub(r'[^a-z0-9]', '-', unicodedata.normalize('NFKD', grupo.lower()).encode('ASCII', 'ignore').decode('utf-8'))
+        group_id = re.sub(r'[^a-z0-9]', '-', unicodedata.normalize('NFKD', grupo.lower()).encode('ASCII', 'ignore').decode('utf-8')).strip('-')
         
         if group_id not in categorias:
             categorias[group_id] = {"id": group_id, "title": grupo, "items": []}
@@ -306,7 +327,7 @@ def main():
                     f.write(f'#EXTVLCOPT:http-referrer={ref}\n')
                 f.write(f'{canal["ref"]}\n')
                 
-    print("[OK] Archivos 'catalogo.json' y 'ecuador_completo.m3u' generados con éxito.")
+    print("[OK] Archivos 'catalogo.json' y 'ecuador_completo.m3u' generados con TV y Radios.")
 
 if __name__ == "__main__":
     main()

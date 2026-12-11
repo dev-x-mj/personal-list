@@ -1,7 +1,4 @@
 #EXTM3U url-tvg="https://iptv-org.github.io/epg/guides/ec.xml"
-#EXTINF:-1 tvg-id="Locomotion_1" tvg-logo="https://ibb.co/8gBHbjMs" group-title="24/7 y más (Experimental)",Locomotion
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-http://146.19.49.197:81/live/loco_hi/index.m3u8
 #EXTINF:-1 tvg-id="magickids" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d6/Logomagic96.png" group-title="24/7 y más (Experimental)",Magic Kids
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
 https://kiiroilabs.ddns.net/magickids/stream/stream.m3u8
@@ -150,6 +147,9 @@ https://cloudpro.servidoresdestream.com:8081/8020/index.m3u8
 #EXTINF:-1 tvg-id="TVColorCanal36.ec@SD" tvg-logo="https://i.imgur.com/QJW6khK.jpg" group-title="Ecuador",TV Color Canal 36 (720p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
 https://video.compuwebecuador.com:3067/live/tvcolorlive.m3u8
+#EXTINF:-1 tvg-id="TVLegislativa.ec@SD" tvg-logo="https://i.imgur.com/3Y6Lp5l.png" group-title="Ecuador",TV Legislativa (1080p) [Not 24/7]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://streamingav.asambleanacional.gob.ec/hls/stream.m3u8
 #EXTINF:-1 tvg-id="TVUniversalEcuador.ec@SD" tvg-logo="https://i.imgur.com/TIsk5zN.png" group-title="Ecuador",TV Universal Ecuador (720p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
 https://cdn.mycloudstream.io/hls/live/broadcast/uwcedjt2/index.m3u8
@@ -213,6 +213,9 @@ https://video.compuwebecuador.com:3672/live/onlineeclive.m3u8
 #EXTINF:-1 tvg-id="RadioRocafuerteTV.ec@SD" tvg-logo="https://i.imgur.com/GPoIN7H.png" group-title="Ecuador",Radio Rocafuerte TV (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
 https://online.hechosecuador.com:5443/WebRTCApp/streams/Rocafuerte.m3u8
+#EXTINF:-1 tvg-id="UTV.ec@SD" tvg-logo="https://i.imgur.com/KcdrOFh.jpg" group-title="Ecuador",UTV (1080p) [Geo-blocked]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://streaming.utn.edu.ec/hls/canal1.m3u8
 #EXTINF:-1 tvg-id="PuntoRojoRadio.ec@SD" tvg-logo="https://i.imgur.com/x98pulH.png" group-title="Ecuador",Punto Rojo Radio (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
 https://video.makrodigital.com/radiopuntorojo/radiopuntorojo/playlist.m3u8
@@ -240,3 +243,1363 @@ https://video.compuwebecuador.com:3844/stream/play.m3u8
 #EXTINF:-1 tvg-id="UCSGTV.ec@SD" tvg-logo="https://i.imgur.com/ligysaM.jpg" group-title="Ecuador",UCSG TV (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
 https://webcato.laouy.win/canal/index.m3u8
+#EXTINF:-1 tvg-id="rad-782ab937c02dbe10" tvg-logo="https://emisoras.ec/og/station/63346?v=a8303d214415" group-title="Tungurahua (Radios)",CEVYS Radio
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://sp.dattavolt.com:7059/stream
+#EXTINF:-1 tvg-id="rad-5f0a8ed1ca89dfc7" tvg-logo="https://emisoras.ec/og/station/63350?v=74b9a6608a96" group-title="Tungurahua (Radios)",Christian Tisalema CHATP
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://dreamsiteradiocp4.com/proxy/rmequador2?mp=/stream
+#EXTINF:-1 tvg-id="rad-8f0158944fe9cb5d" tvg-logo="https://emisoras.ec/og/station/83308?v=f4d6ea3a0a8a" group-title="Tungurahua (Radios)",Hits & Flow Ec
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://urbanafm.makrodigital.com/stream/urbanafm
+#EXTINF:-1 tvg-id="rad-900ee0d40bf41cc2" tvg-logo="https://emisoras.ec/og/station/63362?v=961c6b6390b7" group-title="Tungurahua (Radios)",Hogar Fm Radio
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://sonicpanel.zonaradio.net/8252/stream
+#EXTINF:-1 tvg-id="rad-18f32065d9a5e23c" tvg-logo="https://emisoras.ec/og/station/27410?v=b6e9b3dd5226" group-title="Tungurahua (Radios)",Identidad Radio Cultural
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://radios.prodsis.com/listen/identidad_radio_cultural/radio.mp3
+#EXTINF:-1 tvg-id="rad-22121d8114e07ba2" tvg-logo="https://emisoras.ec/og/station/63365?v=d3079b165e12" group-title="Tungurahua (Radios)",Indoamérica Radio
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://smartstreamec.com/8006/stream
+#EXTINF:-1 tvg-id="rad-f19d49aa06818f65" tvg-logo="https://emisoras.ec/og/station/52837?v=2c23e8febece" group-title="Tungurahua (Radios)",Melodía FM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://rr5100.globalhost1.com/8260/stream
+#EXTINF:-1 tvg-id="rad-a511f1bd37b3e3b9" tvg-logo="https://emisoras.ec/og/station/106687?v=a57b5bb1f450" group-title="Tungurahua (Radios)",Monarka TV Radio
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-179.surfernetwork.com/krvmuqm2xkguv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJrcnZtdXFtMnhrZ3V2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImdTYTVsZXE4U1oybFRXSTI4YkZlU2ciLCJpYXQiOjE3OTY5NTQ0NDQsImV4cCI6MTc5Njk1NDUwNH0.ceIYqkyrkMDTIDQPP-2OQlWb0sz3HKAB0MdIK0G_nI8
+#EXTINF:-1 tvg-id="rad-fee808c60f82abc5" tvg-logo="https://emisoras.ec/og/station/27329?v=898b67e24e8c" group-title="Tungurahua (Radios)",Radio Alegría 98.5 FM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://rr5100.globalhost1.com/8156/stream
+#EXTINF:-1 tvg-id="rad-ebcc6f26ef7aa516" tvg-logo="https://emisoras.ec/og/station/27313?v=58b936435910" group-title="Tungurahua (Radios)",Radio Ambato
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://rr5100.globalhost1.com/8502/stream
+#EXTINF:-1 tvg-id="rad-f9b1137a6b1204c4" tvg-logo="https://emisoras.ec/og/station/27340?v=b0280454a0e7" group-title="Tungurahua (Radios)",Radio Amor 96.9 FM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://rr5100.globalhost1.com:8168/stream
+#EXTINF:-1 tvg-id="rad-27d669c9686146c7" tvg-logo="https://emisoras.ec/og/station/63422?v=84e1ed0ce2c6" group-title="Tungurahua (Radios)",Radio Bandida 89.7 FM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://sonicpanel.zonaradio.net:7059/stream
+#EXTINF:-1 tvg-id="rad-16ac4f768451b0ae" tvg-logo="https://emisoras.ec/og/station/27363?v=c840c9d2fe07" group-title="Tungurahua (Radios)",Radio Bonita FM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://sonicpanel.zonaradio.net:7052/stream/1/
+#EXTINF:-1 tvg-id="rad-5f50567479386210" tvg-logo="https://emisoras.ec/og/station/27375?v=dd862fed7e0c" group-title="Tungurahua (Radios)",Radio Canela Tungurahua
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://canelaradio.makrodigital.com/stream/canelaradiotungurahua
+#EXTINF:-1 tvg-id="rad-d554a30ab9e3923f" tvg-logo="https://emisoras.ec/og/station/27348?v=424adc56ae00" group-title="Tungurahua (Radios)",Radio Caracol 91.3 FM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://rr5100.globalhost1.com/8122/stream
+#EXTINF:-1 tvg-id="rad-8bb834937400b5cd" tvg-logo="https://emisoras.ec/og/station/63427?v=650034c9c8f6" group-title="Tungurahua (Radios)",Radio Celeste 107.3 FM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://streamingecuador.com/stream/radioceleste
+#EXTINF:-1 tvg-id="rad-ebcc6f26ef7aa516" tvg-logo="https://emisoras.ec/og/station/27327?v=87c3f89f5ade" group-title="Tungurahua (Radios)",Radio Centro Ambato
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://rr5100.globalhost1.com/8502/stream
+#EXTINF:-1 tvg-id="rad-dedbcd0ca9e74651" tvg-logo="https://emisoras.ec/og/station/111697?v=eaf74c69a024" group-title="Tungurahua (Radios)",Radio Centro Ambato 1.130 AM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://rr5100.globalhost1.com/8520/stream
+#EXTINF:-1 tvg-id="rad-c1056f2470a263c3" tvg-logo="https://emisoras.ec/og/station/27214?v=6505ac26beca" group-title="Tungurahua (Radios)",Radio Colosal
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://streamingecuador.net:9062/stream
+#EXTINF:-1 tvg-id="rad-e606a9506e8a35fe" tvg-logo="https://emisoras.ec/og/station/27213?v=106288dbe995" group-title="Tungurahua (Radios)",Radio Continental
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://radio.kapchosting.com/8108/stream
+#EXTINF:-1 tvg-id="rad-80cbce4f5efb1e2a" tvg-logo="https://emisoras.ec/og/station/110813?v=446d67ced2e3" group-title="Tungurahua (Radios)",Radio Dorado Deportes
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://rr5100.globalhost1.com/8610/stream
+#EXTINF:-1 tvg-id="rad-216adac586a87ded" tvg-logo="https://emisoras.ec/og/station/93928?v=d2644da27ec0" group-title="Tungurahua (Radios)",Radio Jambatu
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-175.surfernetwork.com/xeqh3c92dm8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ4ZXFoM2M5MmRtOHV2IiwiaG9zdCI6InN0cmVhbS0xNzUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InpiUzV1VWJTUWl5VXJBdmJxOUM0eEEiLCJpYXQiOjE3OTY5NTQ0NDUsImV4cCI6MTc5Njk1NDUwNX0.t2tvEYTGOBV7PYtHC_1vTXkw3zFCZA072p0pMvTNCjs
+#EXTINF:-1 tvg-id="rad-d8a259cf3c3d7c71" tvg-logo="https://emisoras.ec/og/station/27408?v=9e6e65457937" group-title="Tungurahua (Radios)",Radio La Voz del Santuario
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://sonic.host-live.com/8304/stream
+#EXTINF:-1 tvg-id="rad-30a947da999d0f7d" tvg-logo="https://emisoras.ec/og/station/63459?v=fc2e98f2a750" group-title="Tungurahua (Radios)",Radio Líder Ambato
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://rr5100.globalhost1.com/8504/stream/
+#EXTINF:-1 tvg-id="rad-22121d8114e07ba2" tvg-logo="https://emisoras.ec/og/station/110816?v=1073920ce036" group-title="Tungurahua (Radios)",Radio Mera
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://smartstreamec.com/8006/stream
+#EXTINF:-1 tvg-id="rad-a461ea342804fe32" tvg-logo="https://emisoras.ec/og/station/63471?v=407a250776a8" group-title="Tungurahua (Radios)",Radio Nueva Revelación 102.5 FM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+http://ecuamedios.net:8040/stream
+#EXTINF:-1 tvg-id="rad-8f0158944fe9cb5d" tvg-logo="https://emisoras.ec/og/station/27366?v=85d272623c29" group-title="Tungurahua (Radios)",Radio Panamericana Tu Pana
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://urbanafm.makrodigital.com/stream/urbanafm
+#EXTINF:-1 tvg-id="rad-ba23ac7a97e6fa3e" tvg-logo="https://emisoras.ec/og/station/63476?v=e5c94ed24c9b" group-title="Tungurahua (Radios)",Radio Paz y Bien
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://s7.myradiostream.com:59906/listen.mp3?nocache=1796954428
+#EXTINF:-1 tvg-id="rad-5f0a8ed1ca89dfc7" tvg-logo="https://emisoras.ec/og/station/63482?v=044f47c26fcc" group-title="Tungurahua (Radios)",Radio Primicias de la Cultura
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://dreamsiteradiocp4.com/proxy/rmequador2?mp=/stream
+#EXTINF:-1 tvg-id="rad-86f98d7d30a05116" tvg-logo="https://emisoras.ec/og/station/27515?v=fe05892c450f" group-title="Tungurahua (Radios)",Radio Romance 88.5 FM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://radio.kapchosting.com/8106/stream
+#EXTINF:-1 tvg-id="rad-8482cc2d24116963" tvg-logo="https://emisoras.ec/og/station/27466?v=f11050141500" group-title="Tungurahua (Radios)",Radio Turbo FM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://streamingecuador.com/stream/radioturboambato
+#EXTINF:-1 tvg-id="rad-e8a844912ac07244" tvg-logo="https://emisoras.ec/og/station/63493?v=9a444dee9304" group-title="Tungurahua (Radios)",Radio TV Gitana Online
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://centova.streamrdm.com:4255/stream
+#EXTINF:-1 tvg-id="rad-d7121ad7a3e7be1e" tvg-logo="https://emisoras.ec/og/station/85214?v=bd83b78d2bca" group-title="Tungurahua (Radios)",Radio Visión Píllaro
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+http://centova.streamrdm.com:4553/stream
+#EXTINF:-1 tvg-id="rad-e28924456565bad0" tvg-logo="https://emisoras.ec/og/station/91916?v=52d57b18121e" group-title="Tungurahua (Radios)",radiotvpj
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-176.surfernetwork.com/bf7zwpqu01zuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJiZjd6d3BxdTAxenV2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkJxdWphbVhpUTdTRXUtOUsxYlBwRVEiLCJpYXQiOjE3OTY5NTQ0NTUsImV4cCI6MTc5Njk1NDUxNX0.YMI5dU6ntZOhXXhYzHoYkaqFX8qU1mmU9WRxwWoPGz4
+#EXTINF:-1 tvg-id="rad-31af7cad543d7b82" tvg-logo="https://emisoras.ec/og/station/94162?v=27dee7fea4db" group-title="Tungurahua (Radios)",RCS. Tungurahua
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-281.surfernetwork.com/n5b1na9v438uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJuNWIxbmE5djQzOHV2IiwiaG9zdCI6InN0cmVhbS0yODEuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkdCTnhqRXgzUTFHVFBySHkxenNla3ciLCJpYXQiOjE3OTY5NTQ0NjAsImV4cCI6MTc5Njk1NDUyMH0.Ya7fzuD_wvU0aJQXf9kZOSYmpXbOCjMXGe8xFl_Qn3k
+#EXTINF:-1 tvg-id="rad-4e28630f21887ecb" tvg-logo="https://emisoras.ec/og/station/105337?v=4758fc1c955c" group-title="Tungurahua (Radios)",Retro 66
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-179.surfernetwork.com/h3rykdrqmrhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJoM3J5a2RycW1yaHZ2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjVpVjM2djg2VEp5N0I4dVFCUjFOSXciLCJpYXQiOjE3OTY5NTQ0MjksImV4cCI6MTc5Njk1NDQ4OX0.zR5V8Iq-wQ9IpEe6VMvDBditlueP6hIIhnYQAAjmrdE
+#EXTINF:-1 tvg-id="rad-85b9a89dd4ae3270" tvg-logo="https://emisoras.ec/og/station/110812?v=eae37adfdedd" group-title="Tungurahua (Radios)",Retumba FM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://panel.innovatestream.pe:10839/stream
+#EXTINF:-1 tvg-id="rad-72787b3ee92e9faa" tvg-logo="https://emisoras.ec/og/station/27331?v=e98bcb9b295d" group-title="Tungurahua (Radios)",Rumba 88.9 FM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://radio.kapchosting.com/8100/stream
+#EXTINF:-1 tvg-id="rad-956f5295ae87e09d" tvg-logo="https://emisoras.ec/og/station/63509?v=7ca67371b68d" group-title="Tungurahua (Radios)",SBC Radio TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://securestream.radioshd.info/9452/stream/
+#EXTINF:-1 tvg-id="rad-59524dd06e8677b7" tvg-logo="https://emisoras.ec/og/station/27339?v=afed607d88e9" group-title="Tungurahua (Radios)",Stereo Fiesta
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://rr5100.globalhost1.com/8178/stream
+#EXTINF:-1 tvg-id="rad-22121d8114e07ba2" tvg-logo="https://emisoras.ec/og/station/110811?v=c8908dd4c788" group-title="Tungurahua (Radios)",UTC Radio FM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://smartstreamec.com/8006/stream
+#EXTINF:-1 tvg-id="rad-3129ba3c58a12e65" tvg-logo="https://emisoras.ec/og/station/111920?v=05d09127f1f7" group-title="Tungurahua (Radios)",UTC Radio On Line
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-177.surfernetwork.com/jwci6c8jb5qtv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJqd2NpNmM4amI1cXR2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InRaUmY5ZldtUkJPZEFrY1pLLTJ6MFEiLCJpYXQiOjE3OTY5NTQ0NjIsImV4cCI6MTc5Njk1NDUyMn0.pw1lf7nz4zV3ajXB1mmx5mMtiIyrz-FFzWphEKYDBFQ
+#EXTINF:-1 tvg-id="rad-0caba1e4214ee6ea" tvg-logo="https://emisoras.ec/og/station/110810?v=d89994b2c6d7" group-title="Tungurahua (Radios)",Visión Andina Rimay
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://dattavolt.com:8194/visandina
+#EXTINF:-1 tvg-id="rad-1fa1186bc995bbfc" tvg-logo="https://emisoras.ec/og/station/27464?v=792d58b02810" group-title="Tungurahua (Radios)",Xtrema FM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://radiostreaming.pro:7213/stream
+#EXTINF:-1 tvg-id="rad-a92302f6dcf93ded" tvg-logo="https://emisoras.ec/og/station/27351?v=2c52f7ce61f0" group-title="Guayas (Radios)",Akari Radio
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-179.surfernetwork.com/ea5rg0gq4e3tv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJlYTVyZzBncTRlM3R2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjlYMDNWNFBiUXFhOWVQZXhtM0tSZ1EiLCJpYXQiOjE3OTY5NTQ0NDksImV4cCI6MTc5Njk1NDUwOX0.nYVcsFJLX6QPfhpq6Bk5iZBWELzbQUPal9VesIR4NUY
+#EXTINF:-1 tvg-id="rad-a5f503a85e2e9785" tvg-logo="https://emisoras.ec/og/station/63340?v=f5bd35f864c1" group-title="Guayas (Radios)",Amena Radio
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://imperial.com.es:8010/stream
+#EXTINF:-1 tvg-id="rad-9b36f6c002ced523" tvg-logo="https://emisoras.ec/og/station/110860?v=7deeb1ab1961" group-title="Guayas (Radios)",Bellísima 100.1 FM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://streamingecuador.com:9140/stream
+#EXTINF:-1 tvg-id="rad-657bc158004f9d67" tvg-logo="https://emisoras.ec/og/station/63347?v=0953dc921d94" group-title="Guayas (Radios)",Cadena Dance Ecuador
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-175.surfernetwork.com/srh3n0wmeg8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJzcmgzbjB3bWVnOHV2IiwiaG9zdCI6InN0cmVhbS0xNzUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IlI1OFZkR2pDVHNxLWhZMDNMR0tZSlEiLCJpYXQiOjE3OTY5NTQ0MzQsImV4cCI6MTc5Njk1NDQ5NH0._d0rIiI6oaZ6bw03DUFvsZIGQH3MdS3yizUSP3Cfv9o
+#EXTINF:-1 tvg-id="rad-5f0a8ed1ca89dfc7" tvg-logo="https://emisoras.ec/og/station/63351?v=d3b8d13078dd" group-title="Guayas (Radios)",Christmas Akari Radio
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://dreamsiteradiocp4.com/proxy/rmequador2?mp=/stream
+#EXTINF:-1 tvg-id="rad-4cd3d12beafadbdc" tvg-logo="https://emisoras.ec/og/station/85501?v=1160a542bda0" group-title="Guayas (Radios)",Colegasec
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://sonicpanel.zonaradio.net/8236/stream
+#EXTINF:-1 tvg-id="rad-9ed132849de2e2ac" tvg-logo="https://emisoras.ec/og/station/52844?v=11684fbcaf23" group-title="Guayas (Radios)",CRE Satelital
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://radio.kapchosting.com/8120/stream
+#EXTINF:-1 tvg-id="rad-8f0158944fe9cb5d" tvg-logo="https://emisoras.ec/og/station/63354?v=f3908cbbe1a1" group-title="Guayas (Radios)",Dj Fest Radio
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://urbanafm.makrodigital.com/stream/urbanafm
+#EXTINF:-1 tvg-id="rad-cbd93b21fad1d8f9" tvg-logo="https://emisoras.ec/og/station/27308?v=dacf1bd8ab4a" group-title="Guayas (Radios)",Ecuador En Directo
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-176.surfernetwork.com/yswc03rz668uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ5c3djMDNyejY2OHV2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IlYwNlhveXAyU2RPYVBNSFdDcFVnTlEiLCJpYXQiOjE3OTY5NTQ0NDMsImV4cCI6MTc5Njk1NDUwM30.0aeEaYMNKzxXKTtcWlyI1Fe1IIfIuHTvBcJ8VJPdiRI
+#EXTINF:-1 tvg-id="rad-c82106e7311c9a7b" tvg-logo="https://emisoras.ec/og/station/63359?v=ff84db6148a2" group-title="Guayas (Radios)",Epicentro Salsa Radio
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-285.surfernetwork.com/ecswx3grxmruv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJlY3N3eDNncnhtcnV2IiwiaG9zdCI6InN0cmVhbS0yODUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IlR1Y1ZpTVJCVHUydkQ5TDF2TmJHYkEiLCJpYXQiOjE3OTY5NTQ0MzMsImV4cCI6MTc5Njk1NDQ5M30.fDuEA3Dh8YsnCra-TRg1gy4GEXp8U8pPHjUnJn6SlWo
+#EXTINF:-1 tvg-id="rad-0a8af616d7be159e" tvg-logo="https://emisoras.ec/og/station/55911?v=ad85e6a81eeb" group-title="Guayas (Radios)",EVAFM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://easradioserver.com/radio/8000/evafm
+#EXTINF:-1 tvg-id="rad-f71d6ac18ce78f0d" tvg-logo="https://emisoras.ec/og/station/27271?v=54e1508d2bfe" group-title="Guayas (Radios)",Fabu 105.7
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://ddycmnicl95kp.cloudfront.net/live/4dbbgljq5vjv/master.m3u8
+#EXTINF:-1 tvg-id="rad-6b80a4aff314f627" tvg-logo="https://emisoras.ec/og/station/27584?v=506b83c847d5" group-title="Guayas (Radios)",FenixMar Radio
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://fenixmarfm.makrodigital.com/stream/fenixmarfm
+#EXTINF:-1 tvg-id="rad-92d01637617ba18c" tvg-logo="https://emisoras.ec/og/station/27549?v=d1d001f15e1d" group-title="Guayas (Radios)",Genial Radio
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://cast2.my-control-panel.com/proxy/radio100/stream
+#EXTINF:-1 tvg-id="rad-d04c2ebf58e5d83d" tvg-logo="https://emisoras.ec/og/station/89863?v=6a747d73ef97" group-title="Guayas (Radios)",Huellas De Fe
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-175.surfernetwork.com/t8pvdbgntltuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ0OHB2ZGJnbnRsdHV2IiwiaG9zdCI6InN0cmVhbS0xNzUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IlFGOFZxU0QyUVJpTDNIeS1LYmNVSkEiLCJpYXQiOjE3OTY5NTQ0NTksImV4cCI6MTc5Njk1NDUxOX0.nUt2-bYGIbQmPD9pwJh_25Ycc20TgmW917_TZij0gpo
+#EXTINF:-1 tvg-id="rad-4d760b5b12acd256" tvg-logo="https://emisoras.ec/og/station/27504?v=cbfade322fa9" group-title="Guayas (Radios)",Infinito Music Radio
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-283.surfernetwork.com/avw5wh3vphruv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJhdnc1d2gzdnBocnV2IiwiaG9zdCI6InN0cmVhbS0yODMuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImJ0S3Q3c3RhUS1hWXdMUHhZLUNQeEEiLCJpYXQiOjE3OTY5NTQ0MzQsImV4cCI6MTc5Njk1NDQ5NH0.8XI3TM0bK9IfN5AkeFXWttsdcXzCMVopSygknReGGlI
+#EXTINF:-1 tvg-id="rad-d7d4f68802c4643a" tvg-logo="https://emisoras.ec/og/station/63369?v=a4234df26d3d" group-title="Guayas (Radios)",Jolubur Radio Stereo
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://fpsnew2.listen2myradio.com:2199/listen.php?ip=212.84.160.3&port=8550&type=s1
+#EXTINF:-1 tvg-id="rad-77096523a2396d74" tvg-logo="https://emisoras.ec/og/station/27540?v=dcc8e915b086" group-title="Guayas (Radios)",KCH FM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://streamingecuador.net:7075/stream
+#EXTINF:-1 tvg-id="rad-c71317768677c058" tvg-logo="https://emisoras.ec/og/station/51153?v=829a6914b17c" group-title="Guayas (Radios)",La 96.9
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://tuneinradi.online:8110/radio.mp3?mp=/stream
+#EXTINF:-1 tvg-id="rad-e7e292da12ddd059" tvg-logo="https://emisoras.ec/og/station/27221?v=1e0c98fe5d2a" group-title="Guayas (Radios)",La Otra Guayaquil 94.9 FM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://laotrafm.makrodigital.com:9590/stream
+#EXTINF:-1 tvg-id="rad-b56462e24f815e65" tvg-logo="https://emisoras.ec/og/station/91036?v=7b1612f25e7d" group-title="Guayas (Radios)",La Propia FM Online
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://streamingecuador.com/stream/laquemequitaelestres
+#EXTINF:-1 tvg-id="rad-0625549d9af0482b" tvg-logo="https://emisoras.ec/og/station/27478?v=77ce0ad7990f" group-title="Guayas (Radios)",La Radio Redonda
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://audio.makrodigital.com:9550/stream
+#EXTINF:-1 tvg-id="rad-16978fc1adf535f6" tvg-logo="https://emisoras.ec/og/station/27234?v=9d563c8cfb9f" group-title="Guayas (Radios)",La Senda de la Vida
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream5.305stream.com:6128/stream
+#EXTINF:-1 tvg-id="rad-55043f783b932603" tvg-logo="https://emisoras.ec/og/station/110868?v=694cbf66facf" group-title="Guayas (Radios)",La Voz de Naranjal
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://c21.radioboss.fm/stream/114
+#EXTINF:-1 tvg-id="rad-e1cf60fc700e67a0" tvg-logo="https://emisoras.ec/og/station/88706?v=05430ab5dd5b" group-title="Guayas (Radios)",La Voz del Triunfo
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://radio.kapchosting.com:7003/stream.aac
+#EXTINF:-1 tvg-id="rad-b3676e8e6a091ca4" tvg-logo="https://emisoras.ec/og/station/27563?v=de7081a7d47b" group-title="Guayas (Radios)",MAS RADIO
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://servidor18-1.brlogic.com:8306/live
+#EXTINF:-1 tvg-id="rad-1bdee9eec6c52522" tvg-logo="https://emisoras.ec/og/station/63396?v=ef9192ddcbd1" group-title="Guayas (Radios)",Mega Radio Ecuador
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://canelaradio.makrodigital.com/stream/canelaradioguayaquil
+#EXTINF:-1 tvg-id="rad-37e2bd9414ce323f" tvg-logo="https://emisoras.ec/og/station/63400?v=bc00f419f45a" group-title="Guayas (Radios)",Memory Radio Love
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-204.surfernetwork.com/cr5yykw9ed0uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJjcjV5eWt3OWVkMHV2IiwiaG9zdCI6InN0cmVhbS0yMDQuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ing1aTdCU1RuU0xxMFlkWUtzYUF2UXciLCJpYXQiOjE3OTY5NTQ0MjQsImV4cCI6MTc5Njk1NDQ4NH0.zmIUyYUEAkM0bNYjtuaSxJ_xkwTAVQsaRPRX_HOPKZk
+#EXTINF:-1 tvg-id="rad-5f0a8ed1ca89dfc7" tvg-logo="https://emisoras.ec/og/station/63412?v=0a63e73de4fc" group-title="Guayas (Radios)",Palabra Divina
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://dreamsiteradiocp4.com/proxy/rmequador2?mp=/stream
+#EXTINF:-1 tvg-id="rad-715ae987d683ec8b" tvg-logo="https://emisoras.ec/og/station/58858?v=7a68e3dff0b3" group-title="Guayas (Radios)",Pirata Radio FM 100.9
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://dattavolt.com:7043/stream
+#EXTINF:-1 tvg-id="rad-54bebab9d97929bd" tvg-logo="https://emisoras.ec/og/station/27307?v=03eb2f517722" group-title="Guayas (Radios)",Play FM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://streamingecuador.net:8008/radioplayfm
+#EXTINF:-1 tvg-id="rad-0b8f79c412a4afbc" tvg-logo="https://emisoras.ec/og/station/27229?v=f2a48fd982ad" group-title="Guayas (Radios)",Radio 11Q
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://streamingecuador.net/stream/radio11q
+#EXTINF:-1 tvg-id="rad-d7c7e38a5133b271" tvg-logo="https://emisoras.ec/og/station/27257?v=574322fa78c6" group-title="Guayas (Radios)",Radio Alfa
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://d2i2w89786qpc0.cloudfront.net/0/index.m3u8
+#EXTINF:-1 tvg-id="rad-9709c18409c6aca4" tvg-logo="https://emisoras.ec/og/station/27224?v=c8a486f394c2" group-title="Guayas (Radios)",Radio América Estéreo Guayaquil
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://streamingecuador.net/stream/americagye
+#EXTINF:-1 tvg-id="rad-4074fa9e54c3da67" tvg-logo="https://emisoras.ec/og/station/27275?v=bd2cdf6e2ef2" group-title="Guayas (Radios)",Radio Antena 3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://radioantena3.makrodigital.com/stream/radioantena3
+#EXTINF:-1 tvg-id="rad-5dada907ed4b8a71" tvg-logo="https://emisoras.ec/og/station/27222?v=26b92ce5702f" group-title="Guayas (Radios)",Radio Atalaya 680 AM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://s2.free-shoutcast.com/stream/18082
+#EXTINF:-1 tvg-id="rad-99a11f2a842a227d" tvg-logo="https://emisoras.ec/og/station/110871?v=8e2d01671e25" group-title="Guayas (Radios)",Radio Burbuja
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-175.surfernetwork.com/v72pumfyxvqvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ2NzJwdW1meXh2cXZ2IiwiaG9zdCI6InN0cmVhbS0xNzUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InFERFVndTZuVDQ2eGc5ZTY4a1JHTWciLCJpYXQiOjE3OTY5NTQ0NDEsImV4cCI6MTc5Njk1NDUwMX0.OxosaD2oH809q5cS-G5LjgZqAiOkvPM9DfGmGd38F50
+#EXTINF:-1 tvg-id="rad-1bdee9eec6c52522" tvg-logo="https://emisoras.ec/og/station/27225?v=3da5e547c9e2" group-title="Guayas (Radios)",Radio Canela Guayaquil
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://canelaradio.makrodigital.com/stream/canelaradioguayaquil
+#EXTINF:-1 tvg-id="rad-ad715c31f11d261c" tvg-logo="https://emisoras.ec/og/station/27268?v=546dc383c36e" group-title="Guayas (Radios)",Radio Caravana
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://streamingecuador.net:9006/stream
+#EXTINF:-1 tvg-id="rad-22121d8114e07ba2" tvg-logo="https://emisoras.ec/og/station/27277?v=ef8eed682cca" group-title="Guayas (Radios)",Radio Centro 101.3 FM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://smartstreamec.com/8006/stream
+#EXTINF:-1 tvg-id="rad-06de84255338c036" tvg-logo="https://emisoras.ec/og/station/27236?v=2377f645df93" group-title="Guayas (Radios)",Radio City
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://rr5100.globalhost1.com/8186/stream
+#EXTINF:-1 tvg-id="rad-9398a685d85a46be" tvg-logo="https://emisoras.ec/og/station/27420?v=a39abcf9b83b" group-title="Guayas (Radios)",Radio Comunidad Católica Los Amigos de Jesus
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream1.305stream.com/proxy/client244/stream
+#EXTINF:-1 tvg-id="rad-42714008023608ba" tvg-logo="https://emisoras.ec/og/station/27278?v=6533c3f6c0de" group-title="Guayas (Radios)",Radio Cristal
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://radiocristal.makrodigital.com/stream/radiocristal
+#EXTINF:-1 tvg-id="rad-e35e9275ade4beeb" tvg-logo="https://emisoras.ec/og/station/63432?v=8d40aae4832e" group-title="Guayas (Radios)",Radio Cristiana Ecuador
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-285.surfernetwork.com/9b9ebgsxcfhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI5YjllYmdzeGNmaHZ2IiwiaG9zdCI6InN0cmVhbS0yODUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IlpucjljMkNYU3RDbXU5WnkzUHNxcUEiLCJpYXQiOjE3OTY5NTQ0MjEsImV4cCI6MTc5Njk1NDQ4MX0.kxek8JTmwoOfnUPvUMmoXcg36dEB0DM0FHt7pNipJoo
+#EXTINF:-1 tvg-id="rad-e253b58650a2dbdb" tvg-logo="https://emisoras.ec/og/station/63426?v=8105d9e76913" group-title="Guayas (Radios)",Radio Cánticos Espirituales
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-287.surfernetwork.com/76rtyaezvvduv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI3NnJ0eWFlenZ2ZHV2IiwiaG9zdCI6InN0cmVhbS0yODcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjFEX05rYlo5VDZ5YVh2dHVjWmRDeHciLCJpYXQiOjE3OTY5NTQ0NTYsImV4cCI6MTc5Njk1NDUxNn0.JgKt4BTF3oAOfnl5VKMK9yZzMFUtqWCstLGUi2HAYLY
+#EXTINF:-1 tvg-id="rad-007bff5ceb7f8a22" tvg-logo="https://emisoras.ec/og/station/27232?v=87032d7f91a8" group-title="Guayas (Radios)",Radio Diblu
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://streamingecuador.net:9002/stream
+#EXTINF:-1 tvg-id="rad-3b5c6e86cb3bfcd4" tvg-logo="https://emisoras.ec/og/station/89281?v=45e87754b868" group-title="Guayas (Radios)",Radio Digital Ecuador
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-179.surfernetwork.com/ed7k8qs1a5zuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJlZDdrOHFzMWE1enV2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImZRTHlJcmszUTVLUllzM2FWd2ZsM2ciLCJpYXQiOjE3OTY5NTQ0MzcsImV4cCI6MTc5Njk1NDQ5N30.789ZpecldiZpP1LbzR5t5lhAdyYbo_iYBC9HGHNcuMg
+#EXTINF:-1 tvg-id="rad-d0e7ad17c2292bd5" tvg-logo="https://emisoras.ec/og/station/27220?v=5806db48a34e" group-title="Guayas (Radios)",Radio Disney Ecuador
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://27423.live.streamtheworld.com:443/DISNEY_ECU_GY_SC
+#EXTINF:-1 tvg-id="rad-277ed7f268a484cc" tvg-logo="https://emisoras.ec/og/station/27501?v=c50c98b7ffa3" group-title="Guayas (Radios)",Radio Ecos de Naranjito
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-176.surfernetwork.com/uzbw49qeqm0uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ1emJ3NDlxZXFtMHV2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InlpYmZ2X3NGUTNHTEJqLVowV1c0SXciLCJpYXQiOjE3OTY5NTQ0MzksImV4cCI6MTc5Njk1NDQ5OX0.3Sdqx0uqLBZgKKHuIA_GTiFCzK6-mt_9AI6NFmE7Yhc
+#EXTINF:-1 tvg-id="rad-bd0d8e331eaa0d21" tvg-logo="https://emisoras.ec/og/station/27279?v=9a258e5818a8" group-title="Guayas (Radios)",Radio Ecuantena
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://online.radioecuantena.com/transmision.mp3
+#EXTINF:-1 tvg-id="rad-f0db467f0bc8d4e6" tvg-logo="https://emisoras.ec/og/station/27280?v=4c5bf5d14c1b" group-title="Guayas (Radios)",Radio Elite 99.7 FM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://streamingecuador.net:8135/radioelite
+#EXTINF:-1 tvg-id="rad-82b8410ad31e67b6" tvg-logo="https://emisoras.ec/og/station/63438?v=8da1074a6612" group-title="Guayas (Radios)",Radio Energía Juvenil
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-285.surfernetwork.com/v3ehygw5atzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ2M2VoeWd3NWF0enV2IiwiaG9zdCI6InN0cmVhbS0yODUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkM4eVFkUTBmUzVPVVpvT216bjJTZ1EiLCJpYXQiOjE3OTY5NTQ0NTksImV4cCI6MTc5Njk1NDUxOX0.8ZIm2yDN34hyXR3poH8O_kmph_pQuGqotfUNoUl5jCo
+#EXTINF:-1 tvg-id="rad-f6c1387470001a5a" tvg-logo="https://emisoras.ec/og/station/27336?v=b0860326d16d" group-title="Guayas (Radios)",Radio Estrella 92.1 FM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://cast5.my-control-panel.com/proxy/estrella/stream
+#EXTINF:-1 tvg-id="rad-b9fcc6920699b74e" tvg-logo="https://emisoras.ec/og/station/27484?v=367c0b3124c4" group-title="Guayas (Radios)",Radio Face Ecuador
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-178.surfernetwork.com/u2mksfkpa2zuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ1Mm1rc2ZrcGEyenV2IiwiaG9zdCI6InN0cmVhbS0xNzguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IlQ0T3NEWHBZUVdhN2FtYzVtc1pYeGciLCJpYXQiOjE3OTY5NTQ0MzEsImV4cCI6MTc5Njk1NDQ5MX0.AlCxdQ6KThP0ymNT81kDJSBV51fi5s_uIL6GWQfuuBI
+#EXTINF:-1 tvg-id="rad-8bb64a468387f851" tvg-logo="https://emisoras.ec/og/station/27544?v=86b571cf0f0b" group-title="Guayas (Radios)",Radio Filadelfia
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://icecasthd.net/proxy/mundial3/live
+#EXTINF:-1 tvg-id="rad-6dec99a43b44d965" tvg-logo="https://emisoras.ec/og/station/27270?v=5bee1975277a" group-title="Guayas (Radios)",Radio Forever 92.5 FM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://streamingecuador.net/stream/radioforever
+#EXTINF:-1 tvg-id="rad-3a9f66b97ed0d139" tvg-logo="https://emisoras.ec/og/station/106905?v=874738901b87" group-title="Guayas (Radios)",Radio Fuego
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://streamingecuador.net:8005/radiofuego
+#EXTINF:-1 tvg-id="rad-22121d8114e07ba2" tvg-logo="https://emisoras.ec/og/station/63443?v=0fc2e59ffdba" group-title="Guayas (Radios)",Radio Fuerza Torera
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://smartstreamec.com/8006/stream
+#EXTINF:-1 tvg-id="rad-1a34b964737cf83c" tvg-logo="https://emisoras.ec/og/station/27282?v=0833dffa7cc2" group-title="Guayas (Radios)",Radio Galaxia
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://ddycmnicl95kp.cloudfront.net/live/ytt2odw6rxnx/master.m3u8
+#EXTINF:-1 tvg-id="rad-a9c184c25bf7acab" tvg-logo="https://emisoras.ec/og/station/116990?v=090b046e6a0c" group-title="Guayas (Radios)",Radio Guayaquil
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://centova.streamrdm.com:4405/stream
+#EXTINF:-1 tvg-id="rad-1dbedb57288ca7a1" tvg-logo="https://emisoras.ec/og/station/27223?v=921e50d91d6b" group-title="Guayas (Radios)",Radio HCJB2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://hcjb2.makrodigital.com:8013/stream
+#EXTINF:-1 tvg-id="rad-c7078ee61c84b9aa" tvg-logo="https://emisoras.ec/og/station/27390?v=a61e16d886e9" group-title="Guayas (Radios)",Radio Huancavilca
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://streamingecuador.net:7500/stream
+#EXTINF:-1 tvg-id="rad-661d07c37e2af470" tvg-logo="https://emisoras.ec/og/station/27272?v=0cf284946fb1" group-title="Guayas (Radios)",Radio i99
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://rr5100.globalhost1.com/8180/stream
+#EXTINF:-1 tvg-id="rad-64c1982864e3e9e8" tvg-logo="https://emisoras.ec/og/station/27435?v=253b5fd6a3fe" group-title="Guayas (Radios)",Radio Jesús Fuente de Vida
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-175.surfernetwork.com/0e1qunxd9zquv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIwZTFxdW54ZDl6cXV2IiwiaG9zdCI6InN0cmVhbS0xNzUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkhmRGF3Z1YxUXVLazFYeU5sR3NLbUEiLCJpYXQiOjE3OTY5NTQ0MzEsImV4cCI6MTc5Njk1NDQ5MX0.aVBrQy2qocOrss813ZKP3n6dXofww16bERcwjOs6b04
+#EXTINF:-1 tvg-id="rad-1bdee9eec6c52522" tvg-logo="https://emisoras.ec/og/station/63450?v=4b0b58ded9a9" group-title="Guayas (Radios)",Radio La Bodega FM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://canelaradio.makrodigital.com/stream/canelaradioguayaquil
+#EXTINF:-1 tvg-id="rad-393ba171cd4fadbd" tvg-logo="https://emisoras.ec/og/station/91238?v=bd1ffb480f93" group-title="Guayas (Radios)",Radio La Mia Stereo Online
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-179.surfernetwork.com/mys646fkd2zuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJteXM2NDZma2QyenV2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InJpUjczMlI5VDJhMTNKbDRHc1BuTlEiLCJpYXQiOjE3OTY5NTQ0MzksImV4cCI6MTc5Njk1NDQ5OX0.8Bfwkqz-fJzLRH1a2W9qonMmM8iWhyDkJi0gOi5GJhY
+#EXTINF:-1 tvg-id="rad-0dfe46c42aec861c" tvg-logo="https://emisoras.ec/og/station/55912?v=c94e2fe9373b" group-title="Guayas (Radios)",Radio La Moza
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-177.surfernetwork.com/90arhm6f7yzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI5MGFyaG02Zjd5enV2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjVTVGZXVVp3UnFlNFZMVjhJYkRvYnciLCJpYXQiOjE3OTY5NTQ0MjAsImV4cCI6MTc5Njk1NDQ4MH0.qssdMy5QU4qJEcPGN8MPf8BXnXMBuhiODZ8IVtTfNfM
+#EXTINF:-1 tvg-id="rad-5b19cda0dbb4d33b" tvg-logo="https://emisoras.ec/og/station/27541?v=c4ec57502251" group-title="Guayas (Radios)",Radio LA TUYA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://ddycmnicl95kp.cloudfront.net/live/uliin9y8exzb/master.m3u8
+#EXTINF:-1 tvg-id="rad-02b9eecb89ac9e96" tvg-logo="https://emisoras.ec/og/station/63454?v=977042cf29c1" group-title="Guayas (Radios)",Radio La Unika 92.3 FM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-175.surfernetwork.com/rpcvrn769e9uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJycGN2cm43NjllOXV2IiwiaG9zdCI6InN0cmVhbS0xNzUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Im9fMFZiSE9QVGZDeWk4SEVfejhfZEEiLCJpYXQiOjE3OTY5NTQ0MjIsImV4cCI6MTc5Njk1NDQ4Mn0.XjGKKUOUJGSGhlffUGqYegaybptskKSgzYH-5KHlwuU
+#EXTINF:-1 tvg-id="rad-0b319c96961fc90e" tvg-logo="https://emisoras.ec/og/station/110817?v=3258acd371e8" group-title="Guayas (Radios)",Radio La Verídica
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://icecasthd.net/proxy/laveridica/live
+#EXTINF:-1 tvg-id="rad-e9b76660dad058cb" tvg-logo="https://emisoras.ec/og/station/52840?v=d8894633e7c5" group-title="Guayas (Radios)",Radio La Voz de María
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://audio7.ecuamedia.cc/8004/stream
+#EXTINF:-1 tvg-id="rad-3b1bb0ed7bb00d18" tvg-logo="https://emisoras.ec/og/station/27381?v=6fce9297db9d" group-title="Guayas (Radios)",Radio La Voz de Milagro
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://radiolavozdemilagro.com/radio
+#EXTINF:-1 tvg-id="rad-a469fd44aebdafd6" tvg-logo="https://emisoras.ec/og/station/27419?v=1f9e6cde0da0" group-title="Guayas (Radios)",Radio MakroDigital
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://streamingecuador.net:7000/stream
+#EXTINF:-1 tvg-id="rad-3456f2893e79b3f7" tvg-logo="https://emisoras.ec/og/station/27322?v=e197f43519b4" group-title="Guayas (Radios)",Radio Morena 640 AM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://videostreampro.gethostmonkey.com/LiveApp/streams/TQCCEysYIsZCIs7R4048129828808837.m3u8
+#EXTINF:-1 tvg-id="rad-1bdee9eec6c52522" tvg-logo="https://emisoras.ec/og/station/27235?v=fbb8db9ea8df" group-title="Guayas (Radios)",Radio Mágica 87.7
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://canelaradio.makrodigital.com/stream/canelaradioguayaquil
+#EXTINF:-1 tvg-id="rad-7447ecf6173a7f65" tvg-logo="https://emisoras.ec/og/station/27604?v=704671fe5d49" group-title="Guayas (Radios)",Radio Nacional del Ecuador Guayaquil
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://sonicpanel.zonaradio.net/8190/stream
+#EXTINF:-1 tvg-id="rad-e4104008b647db9f" tvg-logo="https://emisoras.ec/og/station/27591?v=652019fed6a7" group-title="Guayas (Radios)",Radio Naval
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://streamingecuador.net:8029/radionaval
+#EXTINF:-1 tvg-id="rad-511df23389ee95a2" tvg-logo="https://emisoras.ec/og/station/27230?v=2a7223f56c9b" group-title="Guayas (Radios)",Radio Onda Positiva 94.1 FM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://streamingecuador.com:9410/stream
+#EXTINF:-1 tvg-id="rad-8f0158944fe9cb5d" tvg-logo="https://emisoras.ec/og/station/63474?v=59415d8a53f5" group-title="Guayas (Radios)",Radio Onda Samborondeña
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://urbanafm.makrodigital.com/stream/urbanafm
+#EXTINF:-1 tvg-id="rad-66bc5c3bfb8c4e0c" tvg-logo="https://emisoras.ec/og/station/88772?v=93d7902dd8c7" group-title="Guayas (Radios)",Radio Pacífico Online
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+http://204.12.217.178:8006/stream
+#EXTINF:-1 tvg-id="rad-1bdee9eec6c52522" tvg-logo="https://emisoras.ec/og/station/63475?v=9eeee2e4fbe0" group-title="Guayas (Radios)",Radio Palmita
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://canelaradio.makrodigital.com/stream/canelaradioguayaquil
+#EXTINF:-1 tvg-id="rad-b85ed17252b0cc99" tvg-logo="https://emisoras.ec/og/station/63480?v=df7551037eb5" group-title="Guayas (Radios)",Radio Playas Ec
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-175.surfernetwork.com/02yguqe8pzzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIwMnlndXFlOHB6enV2IiwiaG9zdCI6InN0cmVhbS0xNzUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ing4Y2hHWWpxUmgtX3BDT3lfcVNLM2ciLCJpYXQiOjE3OTY5NTQ0MzIsImV4cCI6MTc5Njk1NDQ5Mn0.wIYMnVDvx6pOk_ttE-K2qFMe1HMnZ_Ar99u_xs0RqFU
+#EXTINF:-1 tvg-id="rad-00736e6e4de9040a" tvg-logo="https://emisoras.ec/og/station/27266?v=e93dbbac92d6" group-title="Guayas (Radios)",Radio Punto Rojo
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://streamingecuador.com:8970/stream
+#EXTINF:-1 tvg-id="rad-b56462e24f815e65" tvg-logo="https://emisoras.ec/og/station/27590?v=3bb55986dc44" group-title="Guayas (Radios)",Radio Que Buena FM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://streamingecuador.com/stream/laquemequitaelestres
+#EXTINF:-1 tvg-id="rad-f0d9999e22403a5d" tvg-logo="https://emisoras.ec/og/station/27553?v=4377129c881d" group-title="Guayas (Radios)",Radio R 98.1 FM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://audiostreampro.gethostmonkey.com/radiorstream
+#EXTINF:-1 tvg-id="rad-163b45e18ea9267b" tvg-logo="https://emisoras.ec/og/station/27231?v=3ddcba9d3d3a" group-title="Guayas (Radios)",Radio Romance 90.1 FM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://streamingecuador.net:9090/stream
+#EXTINF:-1 tvg-id="rad-feb66ad484a950e2" tvg-logo="https://emisoras.ec/og/station/51152?v=0ff62446e390" group-title="Guayas (Radios)",Radio RSN 100.5 FM Stereo
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-179.surfernetwork.com/wahxwkbdaoduv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ3YWh4d2tiZGFvZHV2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Inl2dUtFQXBhUlVDdC1KTDZyR3VGZWciLCJpYXQiOjE3OTY5NTQ0MjUsImV4cCI6MTc5Njk1NDQ4NX0.1B3RH3FliwKceTi8yVlVNndW6pKUogrnUsViih_Ujio
+#EXTINF:-1 tvg-id="rad-a21c18076d1e9344" tvg-logo="https://emisoras.ec/og/station/27228?v=06a66f62ff2a" group-title="Guayas (Radios)",Radio Rumba Network
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://streamingecuador.net:8078/radiorumbanetwork
+#EXTINF:-1 tvg-id="rad-31cf9565f786943a" tvg-logo="https://emisoras.ec/og/station/63485?v=2d974ee75573" group-title="Guayas (Radios)",Radio San Giovani
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://a2.asurahosting.com:6490/radio.mp3
+#EXTINF:-1 tvg-id="rad-8f0158944fe9cb5d" tvg-logo="https://emisoras.ec/og/station/63486?v=50df40f4ac81" group-title="Guayas (Radios)",Radio Satelital 95.1 FM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://urbanafm.makrodigital.com/stream/urbanafm
+#EXTINF:-1 tvg-id="rad-90b2efb69009083a" tvg-logo="https://emisoras.ec/og/station/27244?v=2c2b7371997d" group-title="Guayas (Radios)",Radio Sin Fronteras
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://cast5.my-control-panel.com/proxy/rsf/stream
+#EXTINF:-1 tvg-id="rad-b0a8f4428e810438" tvg-logo="https://emisoras.ec/og/station/116988?v=91e3ab898165" group-title="Guayas (Radios)",Radio Sonido X
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://cast5.my-control-panel.com/proxy/sonidox/stream
+#EXTINF:-1 tvg-id="rad-c81503fe5abd21ce" tvg-logo="https://emisoras.ec/og/station/27247?v=3af5c65096d3" group-title="Guayas (Radios)",Radio Sucre
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://streamingecuador.net:8076/radiosucre
+#EXTINF:-1 tvg-id="rad-ed196ad9b37fc18b" tvg-logo="https://emisoras.ec/og/station/27508?v=cd6be6a10d93" group-title="Guayas (Radios)",Radio Tendencia Digital
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-175.surfernetwork.com/bkn38u8v5s8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJia24zOHU4djVzOHV2IiwiaG9zdCI6InN0cmVhbS0xNzUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InBhQWNDMnhqU2dTb21GRUk2QTI0MnciLCJpYXQiOjE3OTY5NTQ0NDcsImV4cCI6MTc5Njk1NDUwN30.AbfSk6yTKQqFb7YMVOswcLThQKxSDcmkXamld2L4Arg
+#EXTINF:-1 tvg-id="rad-7c1c078bca7717b1" tvg-logo="https://emisoras.ec/og/station/63495?v=3f0c23bf0ecc" group-title="Guayas (Radios)",Radio Tour Ecuador
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://centova.streamrdm.com:4042/live
+#EXTINF:-1 tvg-id="rad-5166159ac311b8eb" tvg-logo="https://emisoras.ec/og/station/27226?v=dcc44dbcdeaa" group-title="Guayas (Radios)",Radio Tropicálida FM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://ddycmnicl95kp.cloudfront.net/live/p2r3ylhp259w/master.m3u8
+#EXTINF:-1 tvg-id="rad-c16e6564f27a771e" tvg-logo="https://emisoras.ec/og/station/27522?v=d38054a1ca7a" group-title="Guayas (Radios)",Radio Turbo Guayaquil
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://streamingecuador.com/stream/radioturbogye
+#EXTINF:-1 tvg-id="rad-a66bfb776a2a976f" tvg-logo="https://emisoras.ec/og/station/27425?v=ffba9365c746" group-title="Guayas (Radios)",Radio Tía Ecuador
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://grupomundodigital.com:9170/stream
+#EXTINF:-1 tvg-id="rad-54f6fe5f9b0115c2" tvg-logo="https://emisoras.ec/og/station/63497?v=5101e12b6235" group-title="Guayas (Radios)",Radio UArtes
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://streamer.radio.co/se440ad747/listen
+#EXTINF:-1 tvg-id="rad-d067c45ada434af7" tvg-logo="https://emisoras.ec/og/station/27287?v=34dc4f40fecb" group-title="Guayas (Radios)",Radio Universal 1080 AM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://streamingecuador.net:8052/radiosistema2
+#EXTINF:-1 tvg-id="rad-22121d8114e07ba2" tvg-logo="https://emisoras.ec/og/station/63519?v=af3591d6c5b5" group-title="Guayas (Radios)",Radio Vega Mega 89.5 FM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://smartstreamec.com/8006/stream
+#EXTINF:-1 tvg-id="rad-f4cd789b5961a8d3" tvg-logo="https://emisoras.ec/og/station/55873?v=d4ea0e41f1fd" group-title="Guayas (Radios)",Radio Xtrema
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://streamingecuador.net:7028/stream
+#EXTINF:-1 tvg-id="rad-3cac48808e8011e6" tvg-logo="https://emisoras.ec/og/station/27285?v=4614340b370c" group-title="Guayas (Radios)",Radio Z1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://ecuamedios.net/8024/stream
+#EXTINF:-1 tvg-id="rad-750f9af2afcefb5e" tvg-logo="https://emisoras.ec/og/station/63500?v=08e43a611a3a" group-title="Guayas (Radios)",Radio Zoom Musical
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://sonicpanel.zonaradio.net:7131/stream
+#EXTINF:-1 tvg-id="rad-bb2f5ce038529d86" tvg-logo="https://emisoras.ec/og/station/27543?v=b13d4c782254" group-title="Guayas (Radios)",Radio Águila
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://streaming.sionhosting.com/listen/radioaguila1050/radio.mp3
+#EXTINF:-1 tvg-id="rad-b6512bb0282bd4b5" tvg-logo="https://emisoras.ec/og/station/94152?v=4e67f2d82bd6" group-title="Guayas (Radios)",RCS. Guayas
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-286.surfernetwork.com/75b5ah2v438uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI3NWI1YWgydjQzOHV2IiwiaG9zdCI6InN0cmVhbS0yODYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Im0ySjZlVElKUXZxeEV5cmI0c20yT0EiLCJpYXQiOjE3OTY5NTQ0NTQsImV4cCI6MTc5Njk1NDUxNH0.nxs-R3rwexhe9RillounOt9VguLy432mpw4iSsVROtM
+#EXTINF:-1 tvg-id="rad-aacad7487ac8e92b" tvg-logo="https://emisoras.ec/og/station/27370?v=555d01aca527" group-title="Guayas (Radios)",RTP 96.5 FM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://streamingecuador.net:8167/radiotropicana
+#EXTINF:-1 tvg-id="rad-c980c7f71fc77045" tvg-logo="https://emisoras.ec/og/station/63513?v=e3f6499b7307" group-title="Guayas (Radios)",Sony Radio
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://streamingecuador.net:8035/stream
+#EXTINF:-1 tvg-id="rad-0eccaf49f4ec4375" tvg-logo="https://emisoras.ec/og/station/27460?v=fa3212e9ce44" group-title="Guayas (Radios)",SWING RADIOTV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-179.surfernetwork.com/o20zy28jwrltv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJvMjB6eTI4andybHR2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImNJSzZpcVVEUnJ1ZWh4OXdrdF81Z0EiLCJpYXQiOjE3OTY5NTQ0NDIsImV4cCI6MTc5Njk1NDUwMn0.zpkLJXgX6M2_FWNhGYReOmpXRyUVBwDLQ5cUjtpnNQk
+#EXTINF:-1 tvg-id="rad-4cfe8900f1c48794" tvg-logo="https://emisoras.ec/og/station/89755?v=cb587e944581" group-title="Guayas (Radios)",The Kingdom Online Radio
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-178.surfernetwork.com/wamfd5ybguhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ3YW1mZDV5Ymd1aHZ2IiwiaG9zdCI6InN0cmVhbS0xNzguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InNkMEpucTk1UTZxdFcza1ZDRGdvZXciLCJpYXQiOjE3OTY5NTQ0NDMsImV4cCI6MTc5Njk1NDUwM30.-wePU8InGl7jX3kQFG8C3WjW9HxrDOVAH8H9xE30Ctk
+#EXTINF:-1 tvg-id="rad-ca6e45ea3f68798f" tvg-logo="https://emisoras.ec/og/station/55917?v=bdaf19085b7f" group-title="Guayas (Radios)",Tv Radio Cristiana Fiel
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-291.surfernetwork.com/arra48n9tv8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJhcnJhNDhuOXR2OHV2IiwiaG9zdCI6InN0cmVhbS0yOTEuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InJQQzBnaHdsU0lXWF90N2JySVZuM3ciLCJpYXQiOjE3OTY5NTQ0NDUsImV4cCI6MTc5Njk1NDUwNX0.yOYHZCypqbg-Yb_iFb5EzM6hpVkPBjGWBAWBVzNd-fk
+#EXTINF:-1 tvg-id="rad-a9d8884981bcf995" tvg-logo="https://emisoras.ec/og/station/97578?v=ff4a866224de" group-title="Guayas (Radios)",Unemi Sounds
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://fpsnew2.listen2myradio.com:2199/listen.php?ip=212.84.160.3&port=5493&type=s2&mount=1
+#EXTINF:-1 tvg-id="rad-acbf2b5e7ab04423" tvg-logo="https://emisoras.ec/og/station/27542?v=d2bc0f2c47e2" group-title="Guayas (Radios)",Unión Radio 580 AM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://www.mistr3m.com:2020/stream/unionradio
+#EXTINF:-1 tvg-id="rad-689dd2d2fd743104" tvg-logo="https://emisoras.ec/og/station/86503?v=a04565b839e2" group-title="Guayas (Radios)",WILAR RTV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://a6.asurahosting.com:7200/radio.mp3
+#EXTINF:-1 tvg-id="rad-ff7e84ba6dc84a43" tvg-logo="https://emisoras.ec/og/station/27233?v=7ad71f6e9ee6" group-title="Guayas (Radios)",WQ Radio
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://streamingecuador.net:8163/wqradio
+#EXTINF:-1 tvg-id="rad-ca86292971df0f17" tvg-logo="https://emisoras.ec/og/station/117606?v=a71ed2d7936a" group-title="Pichincha (Radios)",100 Boleros con Aroma de Amor
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-289.surfernetwork.com/lfonv1tnignuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJsZm9udjF0bmlnbnV2IiwiaG9zdCI6InN0cmVhbS0yODkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IlJhRktHQ2R3UVdPQkExZ0hfS1FQcUEiLCJpYXQiOjE3OTY5NTQ0NTksImV4cCI6MTc5Njk1NDUxOX0.qgFZSt4tG9zJ0bSXMcPZK0aj4RXaO09oP35kUhRpqtI
+#EXTINF:-1 tvg-id="rad-51b0ebf0ceac59c8" tvg-logo="https://emisoras.ec/og/station/27557?v=d45064966de9" group-title="Pichincha (Radios)",Activate Radio Ec
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://centova.streamrdm.com:4509/stream
+#EXTINF:-1 tvg-id="rad-a7411bd13e219c79" tvg-logo="https://emisoras.ec/og/station/101450?v=6485d918430c" group-title="Pichincha (Radios)",Adoramos Radio Ecuador
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-178.surfernetwork.com/8cexezyfqgntv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI4Y2V4ZXp5ZnFnbnR2IiwiaG9zdCI6InN0cmVhbS0xNzguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Im1QV3k2QWxoVGUycGtYbGhxQThuZkEiLCJpYXQiOjE3OTY5NTQ0MjgsImV4cCI6MTc5Njk1NDQ4OH0.kZUDs60Hdbg_mairOo4OxvWAI3GlIJftdNkNyziKYc4
+#EXTINF:-1 tvg-id="rad-02fb7d009669372f" tvg-logo="https://emisoras.ec/og/station/90157?v=042154146829" group-title="Pichincha (Radios)",Alterground Radio
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://servidor21.brlogic.com:7178/live
+#EXTINF:-1 tvg-id="rad-1bdee9eec6c52522" tvg-logo="https://emisoras.ec/og/station/27506?v=7dd6fafe1422" group-title="Pichincha (Radios)",Antisana FM Estéreo
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://canelaradio.makrodigital.com/stream/canelaradioguayaquil
+#EXTINF:-1 tvg-id="rad-2d6688b4f5f90333" tvg-logo="https://emisoras.ec/og/station/63341?v=d4c056726d3f" group-title="Pichincha (Radios)",Ardiente FM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://streaming.viphosting.cl/8288/stream
+#EXTINF:-1 tvg-id="rad-d88400c2ab6690cc" tvg-logo="https://emisoras.ec/og/station/27533?v=e3e8b3cefa3c" group-title="Pichincha (Radios)",ARMÓNICA FM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://armonicafm.makrodigital.com:9570/stream
+#EXTINF:-1 tvg-id="rad-22121d8114e07ba2" tvg-logo="https://emisoras.ec/og/station/63342?v=5924c88fcec7" group-title="Pichincha (Radios)",Arrieros Radio
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://smartstreamec.com/8006/stream
+#EXTINF:-1 tvg-id="rad-22121d8114e07ba2" tvg-logo="https://emisoras.ec/og/station/27347?v=e3b9149bd1ef" group-title="Pichincha (Radios)",BBN Radio
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://smartstreamec.com/8006/stream
+#EXTINF:-1 tvg-id="rad-c6761fd5e1f17c20" tvg-logo="https://emisoras.ec/og/station/27422?v=8c5bb62623e1" group-title="Pichincha (Radios)",Be Full Radio
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+http://real2.streaming-co.com:8007/stream
+#EXTINF:-1 tvg-id="rad-dbbcabf9e250f267" tvg-logo="https://emisoras.ec/og/station/27536?v=dc8a6c20496d" group-title="Pichincha (Radios)",Blue Radio 101.3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://streamingecuador.net:7061/stream
+#EXTINF:-1 tvg-id="rad-c3c7ead070239486" tvg-logo="https://emisoras.ec/og/station/97736?v=bee45321872b" group-title="Pichincha (Radios)",BOOM Comunicación
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://sonicpanel.zonaradio.net/8322/stream
+#EXTINF:-1 tvg-id="rad-f8e8fdfae9c1f3af" tvg-logo="https://emisoras.ec/og/station/55918?v=d7ac3965e9b3" group-title="Pichincha (Radios)",Celebra La Vida Radio
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://radio35.virtualtronics.com/proxy/celebralavida?mp=/stream
+#EXTINF:-1 tvg-id="rad-8dea318982805ce6" tvg-logo="https://emisoras.ec/og/station/55877?v=35ee0854dedd" group-title="Pichincha (Radios)",Chicherito Mix
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-176.surfernetwork.com/4nvytkag84zuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI0bnZ5dGthZzg0enV2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjhzcUVxWGdCUkMtTHdlNnJlRDQyN2ciLCJpYXQiOjE3OTY5NTQ0MjksImV4cCI6MTc5Njk1NDQ4OX0.wdTdZ0lo_2XBbXFJioq4xOTdLqkBf6TyRZ0XgnzFQx0
+#EXTINF:-1 tvg-id="rad-ba284699fd4d55fb" tvg-logo="https://emisoras.ec/og/station/63349?v=df97721746bb" group-title="Pichincha (Radios)",Chiscueth Radio
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-291.surfernetwork.com/mwgvp8zhvxzvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJtd2d2cDh6aHZ4enZ2IiwiaG9zdCI6InN0cmVhbS0yOTEuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InJ2dV9PT2JyVEdXQ3hBLUtHbW9xWUEiLCJpYXQiOjE3OTY5NTQ0MzQsImV4cCI6MTc5Njk1NDQ5NH0.fRipnnecWYjxgcMv1Xebk8V9z0zOizWBQXaMKsS-TgI
+#EXTINF:-1 tvg-id="rad-22121d8114e07ba2" tvg-logo="https://emisoras.ec/og/station/27546?v=d2a2a5019381" group-title="Pichincha (Radios)",Ciberadio
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://smartstreamec.com/8006/stream
+#EXTINF:-1 tvg-id="rad-22121d8114e07ba2" tvg-logo="https://emisoras.ec/og/station/102211?v=d858baaeaf86" group-title="Pichincha (Radios)",CIRACU
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://smartstreamec.com/8006/stream
+#EXTINF:-1 tvg-id="rad-dd802c55e370f1ec" tvg-logo="https://emisoras.ec/og/station/27568?v=a7dfe85c2dbf" group-title="Pichincha (Radios)",Circuito En Línea
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://cast.uncuartocomunicacion.com/hls/circuitoenlinea/live.m3u8
+#EXTINF:-1 tvg-id="rad-9e727e7148d74d91" tvg-logo="https://emisoras.ec/og/station/96725?v=487b17f8aa3d" group-title="Pichincha (Radios)",Conexión Radio Ecuador
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-288.surfernetwork.com/mzn7jz9msiyuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJtem43ano5bXNpeXV2IiwiaG9zdCI6InN0cmVhbS0yODguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjFpY0FuQmlrUlBxTVRIeWY5UGpZZ1EiLCJpYXQiOjE3OTY5NTQ0NDksImV4cCI6MTc5Njk1NDUwOX0.Naqg13TAgT5E_-i6lEOm1g1oNtjmhAiKYI5dforie8E
+#EXTINF:-1 tvg-id="rad-99c344156d2618b2" tvg-logo="https://emisoras.ec/og/station/27538?v=d31b4c508a53" group-title="Pichincha (Radios)",Contigo FM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://panel.innovatestream.pe:10852/stream
+#EXTINF:-1 tvg-id="rad-1bdee9eec6c52522" tvg-logo="https://emisoras.ec/og/station/27535?v=7fab3efb8cd0" group-title="Pichincha (Radios)",Cultura FM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://canelaradio.makrodigital.com/stream/canelaradioguayaquil
+#EXTINF:-1 tvg-id="rad-8f6408c16ed58166" tvg-logo="https://emisoras.ec/og/station/106432?v=a7990931cf00" group-title="Pichincha (Radios)",De la Cintura pa Abajo Bachata Clasica
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-285.surfernetwork.com/6rytek21fkhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI2cnl0ZWsyMWZraHZ2IiwiaG9zdCI6InN0cmVhbS0yODUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IlpOa2F4b0ZPVDFLbzh0ZnZ2RFpyVGciLCJpYXQiOjE3OTY5NTQ0MzYsImV4cCI6MTc5Njk1NDQ5Nn0.pc37XrmG9yQdLOtqhfq9HMvxKEhPwM2kVur9EBDNEXg
+#EXTINF:-1 tvg-id="rad-a2e45aabaafea2d4" tvg-logo="https://emisoras.ec/og/station/27289?v=0983306c22c7" group-title="Pichincha (Radios)",Ecos de Rumiñahui
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://streamingecuador.com:9040/stream
+#EXTINF:-1 tvg-id="rad-55043f783b932603" tvg-logo="https://emisoras.ec/og/station/27469?v=5bca056003c4" group-title="Pichincha (Radios)",Ecuador Radio HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://c21.radioboss.fm/stream/114
+#EXTINF:-1 tvg-id="rad-a508d1d45cbc0937" tvg-logo="https://emisoras.ec/og/station/55871?v=c19d7d1084f5" group-title="Pichincha (Radios)",ECUAMIX FM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+http://oyotunstream.com:7166/stream/
+#EXTINF:-1 tvg-id="rad-8f0158944fe9cb5d" tvg-logo="https://emisoras.ec/og/station/27488?v=c4953a7d57f3" group-title="Pichincha (Radios)",Ecuatorial FM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://urbanafm.makrodigital.com/stream/urbanafm
+#EXTINF:-1 tvg-id="rad-55e3c439892c8952" tvg-logo="https://emisoras.ec/og/station/55887?v=d0161c42847d" group-title="Pichincha (Radios)",Ecuavoley Radio
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+http://radioserver9.profesionalhosting.com:38926/;stream
+#EXTINF:-1 tvg-id="rad-1bdee9eec6c52522" tvg-logo="https://emisoras.ec/og/station/63357?v=ce3b52307d45" group-title="Pichincha (Radios)",EGO RADIO CAYAMBE
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://canelaradio.makrodigital.com/stream/canelaradioguayaquil
+#EXTINF:-1 tvg-id="rad-09eb668f57681789" tvg-logo="https://emisoras.ec/og/station/91615?v=ac3ae5497661" group-title="Pichincha (Radios)",El Virus Musical
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-177.surfernetwork.com/uymbha33ya0uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ1eW1iaGEzM3lhMHV2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ill6SGtZN212UldhYkRJMHJ0LTFFbUEiLCJpYXQiOjE3OTY5NTQ0MjgsImV4cCI6MTc5Njk1NDQ4OH0.c0OsYrqxjJxlmZ-FaUDXH8PxVQXF6XuOduEMXYp8bRg
+#EXTINF:-1 tvg-id="rad-ea630c8e2f555587" tvg-logo="https://emisoras.ec/og/station/96110?v=c140115dadbc" group-title="Pichincha (Radios)",Embalate Radio
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://c25.radioboss.fm/stream/290
+#EXTINF:-1 tvg-id="rad-3580c2c21412ea4f" tvg-logo="https://emisoras.ec/og/station/52851?v=09115a2ae0f7" group-title="Pichincha (Radios)",esRadioEcuador
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://a10.asurahosting.com:8960/radio.mp3
+#EXTINF:-1 tvg-id="rad-bb8f63cb2a8cbbea" tvg-logo="https://emisoras.ec/og/station/27248?v=60f69bd3f597" group-title="Pichincha (Radios)",Exa FM Ecuador
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://24443.live.streamtheworld.com:443/ECUADOR_SC
+#EXTINF:-1 tvg-id="rad-a751997df79ebe62" tvg-logo="https://emisoras.ec/og/station/63361?v=4d2f6f85bb0e" group-title="Pichincha (Radios)",Fayals Radio
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-176.surfernetwork.com/zfwr6gvbam8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ6ZndyNmd2YmFtOHV2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImN4SllIbGotVFEtczJLZVFhcC0yMXciLCJpYXQiOjE3OTY5NTQ0NDksImV4cCI6MTc5Njk1NDUwOX0.JdSTpTOXh4Sco7c-NfDZJZn5KlNkkR6TmRdLTzg_Enc
+#EXTINF:-1 tvg-id="rad-fbcfe2ccc0edd885" tvg-logo="https://emisoras.ec/og/station/27293?v=63d6ee32c7bf" group-title="Pichincha (Radios)",FB Radio 105.7
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://streamingecuador.com:7032/stream
+#EXTINF:-1 tvg-id="rad-dc39f0f3b52c3ec1" tvg-logo="https://emisoras.ec/og/station/27500?v=a1dcf0811bad" group-title="Pichincha (Radios)",Fiesta FM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://laradio.stream/proxy/fiestafm/stream
+#EXTINF:-1 tvg-id="rad-5f0a8ed1ca89dfc7" tvg-logo="https://emisoras.ec/og/station/55872?v=77f067d0b616" group-title="Pichincha (Radios)",FLACSO Radio
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://dreamsiteradiocp4.com/proxy/rmequador2?mp=/stream
+#EXTINF:-1 tvg-id="rad-9e3e4b902aabc552" tvg-logo="https://emisoras.ec/og/station/27290?v=40db03c48473" group-title="Pichincha (Radios)",FM Mundo
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://streamingecuador.com:9810/stream
+#EXTINF:-1 tvg-id="rad-5cd136d93969d84b" tvg-logo="https://emisoras.ec/og/station/27245?v=4fc6e40dffa8" group-title="Pichincha (Radios)",HCJB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://streamingecuador.net:8287/hcjb
+#EXTINF:-1 tvg-id="rad-a1072ea78e58046a" tvg-logo="https://emisoras.ec/og/station/27526?v=8bb187683ea3" group-title="Pichincha (Radios)",HCJB Kichwa
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://streamingecuador.net:8299/hcjb
+#EXTINF:-1 tvg-id="rad-5203baa95485b8f8" tvg-logo="https://emisoras.ec/og/station/27291?v=42c1edf5c8f4" group-title="Pichincha (Radios)",Hot 106 Radio Fuego
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://vmi2260630.contaboserver.net/listen/hot106/live
+#EXTINF:-1 tvg-id="rad-22121d8114e07ba2" tvg-logo="https://emisoras.ec/og/station/55876?v=02afe603dda7" group-title="Pichincha (Radios)",Ieanjesus
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://smartstreamec.com/8006/stream
+#EXTINF:-1 tvg-id="rad-22121d8114e07ba2" tvg-logo="https://emisoras.ec/og/station/63364?v=b3e5538f59e3" group-title="Pichincha (Radios)",Imantag Digital
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://smartstreamec.com/8006/stream
+#EXTINF:-1 tvg-id="rad-b3304727e21e5689" tvg-logo="https://emisoras.ec/og/station/63366?v=d56a26419f9e" group-title="Pichincha (Radios)",JATZIRI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-179.surfernetwork.com/ugklb5fu9qqtv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ1Z2tsYjVmdTlxcXR2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IktRdXI0X1k3U1NXamFkYXdHZ3RvWnciLCJpYXQiOjE3OTY5NTQ0NjEsImV4cCI6MTc5Njk1NDUyMX0.0fALXoTj62vMf1gX_u99E6_eA6zbG04RXpagoVh79xE
+#EXTINF:-1 tvg-id="rad-2cdde6214474a4fa" tvg-logo="https://emisoras.ec/og/station/27227?v=89114aa957d8" group-title="Pichincha (Radios)",JC Radio La Bruja
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://s7.yesstreaming.net:8040/stream
+#EXTINF:-1 tvg-id="rad-d71fda7c4136450e" tvg-logo="https://emisoras.ec/og/station/27292?v=a6da4a4584a1" group-title="Pichincha (Radios)",JM Radio 88.9 FM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://radio.kapchosting.com:7007/stream
+#EXTINF:-1 tvg-id="rad-2d4c7cf6860c808c" tvg-logo="https://emisoras.ec/og/station/27246?v=6faa85e6495c" group-title="Pichincha (Radios)",Joya Stereo
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://ddycmnicl95kp.cloudfront.net/live/7aqfyti3qfib/master.m3u8
+#EXTINF:-1 tvg-id="rad-56a54361c12296c1" tvg-logo="https://emisoras.ec/og/station/63367?v=ea83ed608616" group-title="Pichincha (Radios)",JP Radio HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-176.surfernetwork.com/0qpn9hne21zuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIwcXBuOWhuZTIxenV2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IklVcFpiWGxlUm1pOHpxcXF6eWxNUVEiLCJpYXQiOjE3OTY5NTQ0NTMsImV4cCI6MTc5Njk1NDUxM30.LypygCuym2Pq09WdYUuIuYyp4oeoLxQbP5bge7A-mR4
+#EXTINF:-1 tvg-id="rad-74e881304f63d49b" tvg-logo="https://emisoras.ec/og/station/94668?v=c69d8b737bc9" group-title="Pichincha (Radios)",Jumbo Bachata Radio
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-177.surfernetwork.com/yvx6k8z94p8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ5dng2azh6OTRwOHV2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IklKeFBKeHVQU3JTUmp6dGxPWmhqYmciLCJpYXQiOjE3OTY5NTQ0MjAsImV4cCI6MTc5Njk1NDQ4MH0.BPi6ayozwouj3JdItGR59rlUY4hZ_HytE83z6bfUaIE
+#EXTINF:-1 tvg-id="rad-088d5f7d74513556" tvg-logo="https://emisoras.ec/og/station/94513?v=112f372de45b" group-title="Pichincha (Radios)",Jumbo Dance Radio
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-179.surfernetwork.com/nc3nsrd4acduv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJuYzNuc3JkNGFjZHV2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IlpKM1pLNWlZVGh1U2RxRUhaa29mRmciLCJpYXQiOjE3OTY5NTQ0NDYsImV4cCI6MTc5Njk1NDUwNn0.ftdw9S4R6iJP3CYSkVOaZjVjv5Vra4U92aqPDQnSgio
+#EXTINF:-1 tvg-id="rad-9545a38287cf6f78" tvg-logo="https://emisoras.ec/og/station/63370?v=6080fe16b168" group-title="Pichincha (Radios)",Jumbo Office Radio
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-176.surfernetwork.com/0haxypg0smzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIwaGF4eXBnMHNtenV2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IlhldS16YzNIUTlPYTNRckZSZ1BPenciLCJpYXQiOjE3OTY5NTQ0NDcsImV4cCI6MTc5Njk1NDUwN30.E7ioF598lwHRsBNO6SOMn3y-kqfOZ4qH4EWN2UiOkWY
+#EXTINF:-1 tvg-id="rad-e101477beb230898" tvg-logo="https://emisoras.ec/og/station/94559?v=473cac3e168b" group-title="Pichincha (Radios)",Jumbo Retro Radio
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-177.surfernetwork.com/ega7rgkjbv9vv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJlZ2E3cmdramJ2OXZ2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IktVMzB6LWVxVHctY24ySGtLQlFIaFEiLCJpYXQiOjE3OTY5NTQ0MjksImV4cCI6MTc5Njk1NDQ4OX0.OOZpKpzvhdG3E0oNP3JM2wsKgU6lzjl6sffEhVTp2pA
+#EXTINF:-1 tvg-id="rad-c351e88dacee8189" tvg-logo="https://emisoras.ec/og/station/63372?v=8dcf74b4dfd4" group-title="Pichincha (Radios)",Jumbo Salsa Radio
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-176.surfernetwork.com/1vk3wfcwvs8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIxdmszd2Zjd3ZzOHV2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImVpbkFtbUlnUnJPSVpRaWZFRG1iZ0EiLCJpYXQiOjE3OTY5NTQ0MjksImV4cCI6MTc5Njk1NDQ4OX0.PB8W3rK8_HuoMQXO5cEar7lcYkf8V2xPR3kPXzLZkO4
+#EXTINF:-1 tvg-id="rad-99f52fd34dfaa3af" tvg-logo="https://emisoras.ec/og/station/63371?v=74d0b76bc3be" group-title="Pichincha (Radios)",Jumbo Trance Radio
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-175.surfernetwork.com/wgmg8kr5rm0uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ3Z21nOGtyNXJtMHV2IiwiaG9zdCI6InN0cmVhbS0xNzUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjM2NU9QLUh5UWkyZDZQcE5JR2tsY1EiLCJpYXQiOjE3OTY5NTQ0NDQsImV4cCI6MTc5Njk1NDUwNH0.Lj_AWhV-pvD4qxqSsjTqnPe7FLPEhopcUF87G8YlBZ4
+#EXTINF:-1 tvg-id="rad-5b0fd1e45636593c" tvg-logo="https://emisoras.ec/og/station/94573?v=c7aac305b3e6" group-title="Pichincha (Radios)",JVA Radio Producciones Online
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-175.surfernetwork.com/9rw2m1anbm0uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI5cncybTFhbmJtMHV2IiwiaG9zdCI6InN0cmVhbS0xNzUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ik9DWHFaTjFoVHlDUk9NX3pUUktJMXciLCJpYXQiOjE3OTY5NTQ0NjIsImV4cCI6MTc5Njk1NDUyMn0.nzz8dxgjyPEcJ-lQgQ6WIErNXiSTW5oAWcklftTRfc8
+#EXTINF:-1 tvg-id="rad-f7349bf8453bd900" tvg-logo="https://emisoras.ec/og/station/96203?v=feb7c441b388" group-title="Pichincha (Radios)",La Bien Buena
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-179.surfernetwork.com/mtr6eppumudvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJtdHI2ZXBwdW11ZHZ2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Iml0R0dIQWtPVGhDQTBhUjJDQ3Y5TlEiLCJpYXQiOjE3OTY5NTQ0NDIsImV4cCI6MTc5Njk1NDUwMn0.YHGxBYIW-21QvPI7foyQRB7PD-sE-yEVBE11B5uvQCU
+#EXTINF:-1 tvg-id="rad-5f0a8ed1ca89dfc7" tvg-logo="https://emisoras.ec/og/station/55902?v=d55ccd20faa3" group-title="Pichincha (Radios)",La Del Pueblo Fm
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://dreamsiteradiocp4.com/proxy/rmequador2?mp=/stream
+#EXTINF:-1 tvg-id="rad-0990a7c173a2112a" tvg-logo="https://emisoras.ec/og/station/63377?v=15f58a1f4137" group-title="Pichincha (Radios)",La Dinastía Radio Online
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-176.surfernetwork.com/m77h9frrcv8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJtNzdoOWZycmN2OHV2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImttZThEdlVxUXV5WmRQcE82RXZGamciLCJpYXQiOjE3OTY5NTQ0MzQsImV4cCI6MTc5Njk1NDQ5NH0.2m4_OUqBIBZ65K8L7qdXG5I3XoEKQ-z6bg9UV7WcE4U
+#EXTINF:-1 tvg-id="rad-4e16d2465bf784fc" tvg-logo="https://emisoras.ec/og/station/105331?v=565f47fbcad8" group-title="Pichincha (Radios)",La Más Querida
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://streamtotal.net/proxy/querida/stream
+#EXTINF:-1 tvg-id="rad-0b51e8c1f1f9fe66" tvg-logo="https://emisoras.ec/og/station/54222?v=bff6b952fe32" group-title="Pichincha (Radios)",La Pipol Online
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://cast2.my-control-panel.com/proxy/radio120/electronic.mp3
+#EXTINF:-1 tvg-id="rad-b1d985aa4eab3c49" tvg-logo="https://emisoras.ec/og/station/27530?v=f6f1f466197c" group-title="Pichincha (Radios)",La Poderosa 92.9 FM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://streamingecuador.net/stream/radiolapoderosa
+#EXTINF:-1 tvg-id="rad-22121d8114e07ba2" tvg-logo="https://emisoras.ec/og/station/52845?v=6bec27ea4d87" group-title="Pichincha (Radios)",La Radio de la Asamblea Nacional
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://smartstreamec.com/8006/stream
+#EXTINF:-1 tvg-id="rad-faf3545bf651209b" tvg-logo="https://emisoras.ec/og/station/111924?v=5d4c86250eb7" group-title="Pichincha (Radios)",La Radio Quitus Fm
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-178.surfernetwork.com/k2he87htfa0uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJrMmhlODdodGZhMHV2IiwiaG9zdCI6InN0cmVhbS0xNzguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InlrNThqc3NHVEdtTUhXckNGR1JKckEiLCJpYXQiOjE3OTY5NTQ0NDcsImV4cCI6MTc5Njk1NDUwN30.tFujFpgcJxQ0SkKlT7-DNs_vPR6VDLne7_JgVniWe1g
+#EXTINF:-1 tvg-id="rad-95d1677a6d03e824" tvg-logo="https://emisoras.ec/og/station/27273?v=8813d99bec83" group-title="Pichincha (Radios)",La Radio Redonda
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://video.makrodigital.com/laradioredonda/quito/icecast.audio
+#EXTINF:-1 tvg-id="rad-dd0fb64f87ef8d56" tvg-logo="https://emisoras.ec/og/station/27432?v=01af9ff39f55" group-title="Pichincha (Radios)",La Tienda Radio
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+http://5.135.183.124:8045/stream
+#EXTINF:-1 tvg-id="rad-1a5276e5d1892a62" tvg-logo="https://emisoras.ec/og/station/55892?v=a814284dad42" group-title="Pichincha (Radios)",La Trova Radio
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-177.surfernetwork.com/f21dc102ququv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJmMjFkYzEwMnF1cXV2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ijh1RmF0QXNmUmZPRlFZRlZlYURmdkEiLCJpYXQiOjE3OTY5NTQ0NDQsImV4cCI6MTc5Njk1NDUwNH0.56Vi4OetZBkrFEeOgwyldd89XO9d9J84sdyhIHMTydM
+#EXTINF:-1 tvg-id="rad-bd3b631483458a4d" tvg-logo="https://emisoras.ec/og/station/50990?v=0b9e7e5145e3" group-title="Pichincha (Radios)",La Tuya 1110 AM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://streamingecuador.com/stream/radiolatuyaquito
+#EXTINF:-1 tvg-id="rad-1bdee9eec6c52522" tvg-logo="https://emisoras.ec/og/station/96315?v=3cba28d019bb" group-title="Pichincha (Radios)",Latin Connection Radio
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://canelaradio.makrodigital.com/stream/canelaradioguayaquil
+#EXTINF:-1 tvg-id="rad-eaaa51ba86d6c39a" tvg-logo="https://emisoras.ec/og/station/63393?v=6ac9092aae51" group-title="Pichincha (Radios)",Librería Espiritual Radio
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://radio.kapchosting.com:7008/stream
+#EXTINF:-1 tvg-id="rad-88a30cf7e21b2e10" tvg-logo="https://emisoras.ec/og/station/27532?v=73656f293fa4" group-title="Pichincha (Radios)",Like FM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://ddycmnicl95kp.cloudfront.net/live/3dr3quzujso4/master.m3u8
+#EXTINF:-1 tvg-id="rad-cd0e3660f1d3a7ab" tvg-logo="https://emisoras.ec/og/station/27254?v=32a57d486aa2" group-title="Pichincha (Radios)",LOS40 Ecuador
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://streamingecuador.com:7051/stream
+#EXTINF:-1 tvg-id="rad-8af33a7ed595b1ed" tvg-logo="https://emisoras.ec/og/station/27284?v=3eed5db80df4" group-title="Pichincha (Radios)",Mach Deportes
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://streamingecuador.net:9170/stream
+#EXTINF:-1 tvg-id="rad-88e1c4a61935ef53" tvg-logo="https://emisoras.ec/og/station/27571?v=b09912322f9b" group-title="Pichincha (Radios)",Majestad FM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://revo3.discovr.now/majestadfm.m3u8
+#EXTINF:-1 tvg-id="rad-9466ae52da1d86bb" tvg-logo="https://emisoras.ec/og/station/107274?v=45908674d2b4" group-title="Pichincha (Radios)",Maniática Radio
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://a7.asurahosting.com/listen/maniaticaradio/radio.mp3
+#EXTINF:-1 tvg-id="rad-2a6d993a51e2070a" tvg-logo="https://emisoras.ec/og/station/53943?v=76f39f6a5065" group-title="Pichincha (Radios)",MQ Radio 102.9 FM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://grupomundodigital.com:8577/stream
+#EXTINF:-1 tvg-id="rad-2e6672438d78658a" tvg-logo="https://emisoras.ec/og/station/55916?v=8da10d01f2b9" group-title="Pichincha (Radios)",Musica Para Ver Llover
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-287.surfernetwork.com/r013gc5urfhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJyMDEzZ2M1dXJmaHZ2IiwiaG9zdCI6InN0cmVhbS0yODcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Inl5V3VCeHJIVHFtb1JnRWNVa2Vwc3ciLCJpYXQiOjE3OTY5NTQ0MTYsImV4cCI6MTc5Njk1NDQ3Nn0.5TzB_22bxzRRYDGcQtZh7D1wLhFzeXhcTS4S--lrV68
+#EXTINF:-1 tvg-id="rad-b9f8474affa6df51" tvg-logo="https://emisoras.ec/og/station/55908?v=8b7c7061ac4b" group-title="Pichincha (Radios)",MusicArs Classic
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-281.surfernetwork.com/mrq5vk3hg0quv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJtcnE1dmszaGcwcXV2IiwiaG9zdCI6InN0cmVhbS0yODEuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IlVBUTdXZ0dwUTRleFVMQ3VXMXJWcmciLCJpYXQiOjE3OTY5NTQ0NDYsImV4cCI6MTc5Njk1NDUwNn0.VW7vzAxiz_C0anqFasXIH_zzyzohQV00-xioAsZEnDo
+#EXTINF:-1 tvg-id="rad-5bc2115dbcdcd330" tvg-logo="https://emisoras.ec/og/station/27299?v=c24a46116cd4" group-title="Pichincha (Radios)",Nuevo Tiempo Ecuador
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://streamradio.novotempo.com/CDN-RADIO-ES/smil:rntQuitoEC.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="rad-6dc768ae7f1b4fa3" tvg-logo="https://emisoras.ec/og/station/63406?v=b42933f05a9f" group-title="Pichincha (Radios)",Old Robot Radio
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-285.surfernetwork.com/9rjpk0brsu9uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI5cmpwazBicnN1OXV2IiwiaG9zdCI6InN0cmVhbS0yODUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkNiLTFhTjVEUWZHeFV3a1AxSXdNeHciLCJpYXQiOjE3OTY5NTQ0NTcsImV4cCI6MTc5Njk1NDUxN30.0ucijaYKYbHhgtL7CUqDMe1nEYh9tS7Eqn1fUOg6LaU
+#EXTINF:-1 tvg-id="rad-e2b1348398bc1639" tvg-logo="https://emisoras.ec/og/station/27444?v=5430552778b8" group-title="Pichincha (Radios)",Onda 8 Ecuador
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-178.surfernetwork.com/nw2pv6k9r2zuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJudzJwdjZrOXIyenV2IiwiaG9zdCI6InN0cmVhbS0xNzguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Iml1WTltN2lfUWtpckU1N3NyRWp6dGciLCJpYXQiOjE3OTY5NTQ0NjIsImV4cCI6MTc5Njk1NDUyMn0.YwdCaIAZNSIhI0Eg5KDarE762EuRuqRwRNnKXwMK-KI
+#EXTINF:-1 tvg-id="rad-46728fdf20e969fc" tvg-logo="https://emisoras.ec/og/station/96632?v=62cab2957374" group-title="Pichincha (Radios)",Pon Salsa y todo Norte
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-285.surfernetwork.com/eft72w1vrnhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJlZnQ3MncxdnJuaHZ2IiwiaG9zdCI6InN0cmVhbS0yODUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IldlZjRHanV1Unplcy1NUTdDV2JIYnciLCJpYXQiOjE3OTY5NTQ0MzMsImV4cCI6MTc5Njk1NDQ5M30.nqLwV6h9LDk2WZz0V2xnmhCGJ7Nm-0tsVba2qNPE2PY
+#EXTINF:-1 tvg-id="rad-5b934a45b81ba00e" tvg-logo="https://emisoras.ec/og/station/63414?v=6bdc6e546f72" group-title="Pichincha (Radios)",Ponte Once Radio
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream.biszo.com/8354/stream
+#EXTINF:-1 tvg-id="rad-35d65ba295ff29ef" tvg-logo="https://emisoras.ec/og/station/88237?v=70dc0dd4542d" group-title="Pichincha (Radios)",Primer Plano
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-179.surfernetwork.com/azpt3y4w1uquv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJhenB0M3k0dzF1cXV2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkJlN0hVVWZLVEVDaXBaSXlHTTdpQWciLCJpYXQiOjE3OTY5NTQ0NTksImV4cCI6MTc5Njk1NDUxOX0.qw8krLeNdeinIwDBVcAruMPG7T9t7vHY29cyFu_hviY
+#EXTINF:-1 tvg-id="rad-4b16b8b83183b1b0" tvg-logo="https://emisoras.ec/og/station/27283?v=90d7c2b5d434" group-title="Pichincha (Radios)",Pública FM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://comep.radioca.st/stream
+#EXTINF:-1 tvg-id="rad-d5f807bff963b127" tvg-logo="https://emisoras.ec/og/station/105333?v=928bde118bcf" group-title="Pichincha (Radios)",Quiteña Stereo
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://streamtotal.net/proxy/wilson/stream
+#EXTINF:-1 tvg-id="rad-2361d4332754fc93" tvg-logo="https://emisoras.ec/og/station/27467?v=3e382b358306" group-title="Pichincha (Radios)",Quitus Fm RTv
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-178.surfernetwork.com/ub4z17htfa0uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ1YjR6MTdodGZhMHV2IiwiaG9zdCI6InN0cmVhbS0xNzguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjZvTDZfMXFHUmxxdVhySk1xLU5la3ciLCJpYXQiOjE3OTY5NTQ0NTYsImV4cCI6MTc5Njk1NDUxNn0.1u4lAYtRrG88dNlTXsjddEEaFfKaMTDjSz4m3MjPbdU
+#EXTINF:-1 tvg-id="rad-22121d8114e07ba2" tvg-logo="https://emisoras.ec/og/station/27259?v=2fdf0c5b217b" group-title="Pichincha (Radios)",Radio Aler (ALER Satelital)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://smartstreamec.com/8006/stream
+#EXTINF:-1 tvg-id="rad-676ccfdb9c894cb3" tvg-logo="https://emisoras.ec/og/station/27256?v=0030c4d94c65" group-title="Pichincha (Radios)",Radio América Estéreo
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://streamingecuador.com/stream/americaestereo
+#EXTINF:-1 tvg-id="rad-7093f28d81681a32" tvg-logo="https://emisoras.ec/og/station/98537?v=7e10b2c2df0e" group-title="Pichincha (Radios)",Radio Andina Ecuador Online Digital
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://sp.dattavolt.com/8076/stream
+#EXTINF:-1 tvg-id="rad-2e808ceb576466e3" tvg-logo="https://emisoras.ec/og/station/27378?v=b382a7607fba" group-title="Pichincha (Radios)",Radio Canela
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://canelaradio.makrodigital.com/stream/canelaradioquito
+#EXTINF:-1 tvg-id="rad-cec4577ca29d6b20" tvg-logo="https://emisoras.ec/og/station/27371?v=abddf8358d70" group-title="Pichincha (Radios)",Radio Católica Nacional (RCN Católica)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://dattavolt.com/8358/stream
+#EXTINF:-1 tvg-id="rad-22121d8114e07ba2" tvg-logo="https://emisoras.ec/og/station/27431?v=8e407d0144fc" group-title="Pichincha (Radios)",Radio CCE - Radio Casa de la Cultura Ecuatoriana
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://smartstreamec.com/8006/stream
+#EXTINF:-1 tvg-id="rad-7093f28d81681a32" tvg-logo="https://emisoras.ec/og/station/27570?v=0c7d0810edd5" group-title="Pichincha (Radios)",Radio Centro Ecuador 97.7 FM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://sp.dattavolt.com/8076/stream
+#EXTINF:-1 tvg-id="rad-b2e6ca513abfac34" tvg-logo="https://emisoras.ec/og/station/63428?v=e6c4c046f4ff" group-title="Pichincha (Radios)",Radio Chone Online lá Poderosa
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-176.surfernetwork.com/f5h0rxddn98uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJmNWgwcnhkZG45OHV2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IlpiOXhkOVRoUndhZWpaRGNoQXR4aVEiLCJpYXQiOjE3OTY5NTQ0MzMsImV4cCI6MTc5Njk1NDQ5M30.rUIdMmhks5iFIAQbT8lcMVeipa2efxtax6mIcfon92Q
+#EXTINF:-1 tvg-id="rad-22121d8114e07ba2" tvg-logo="https://emisoras.ec/og/station/27495?v=de3d7b1ee266" group-title="Pichincha (Radios)",Radio Cobertura FM 104.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://smartstreamec.com/8006/stream
+#EXTINF:-1 tvg-id="rad-779b078c9bab3670" tvg-logo="https://emisoras.ec/og/station/27554?v=de77ea0456a6" group-title="Pichincha (Radios)",Radio Deejay Ec
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-179.surfernetwork.com/9zh4yhnaqy8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI5emg0eWhuYXF5OHV2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IlFTNWVoTXMzUlE2OXlQUmkxUS1hS1EiLCJpYXQiOjE3OTY5NTQ0NTAsImV4cCI6MTc5Njk1NDUxMH0.GyKkNPqxVyiJPPbS8-CyS1CeOuj892QvXSOhFargB_Q
+#EXTINF:-1 tvg-id="rad-b56462e24f815e65" tvg-logo="https://emisoras.ec/og/station/97009?v=e85b433775e3" group-title="Pichincha (Radios)",Radio Dimensión Ecuador
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://streamingecuador.com/stream/laquemequitaelestres
+#EXTINF:-1 tvg-id="rad-80de54c779d06dbe" tvg-logo="https://emisoras.ec/og/station/79993?v=9b367b1a1fe4" group-title="Pichincha (Radios)",Radio DJ Ecuador
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-179.surfernetwork.com/948ac9bmzrhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI5NDhhYzlibXpyaHZ2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkhHUkFXUllPVHFPUzJfMUpIR0NGTEEiLCJpYXQiOjE3OTY5NTQ0MjUsImV4cCI6MTc5Njk1NDQ4NX0.uw58Ue67YsrRXvop1MFIjjkzPNpZBYsyI5zjDfwX5mY
+#EXTINF:-1 tvg-id="rad-a7446cc6bc251760" tvg-logo="https://emisoras.ec/og/station/27490?v=0ab3d8b78e75" group-title="Pichincha (Radios)",Radio DJ's Retro "La Radio Retro"
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://www.streamingrv.com:8000/stream
+#EXTINF:-1 tvg-id="rad-22121d8114e07ba2" tvg-logo="https://emisoras.ec/og/station/63435?v=fba578355929" group-title="Pichincha (Radios)",Radio Ecos de Cayambe
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://smartstreamec.com/8006/stream
+#EXTINF:-1 tvg-id="rad-b06ca809e8b3f455" tvg-logo="https://emisoras.ec/og/station/110803?v=27e33920ebad" group-title="Pichincha (Radios)",Radio El Tiempo
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://ic2.streaminglatam.com:8080/grancolombiauio
+#EXTINF:-1 tvg-id="rad-72913551069d5c69" tvg-logo="https://emisoras.ec/og/station/27443?v=18954156212e" group-title="Pichincha (Radios)",Radio EnergíaFM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://servers58.com/proxy/energiafm/stream
+#EXTINF:-1 tvg-id="rad-758783bf34faad02" tvg-logo="https://emisoras.ec/og/station/27294?v=1bb605bb2495" group-title="Pichincha (Radios)",Radio Eres
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://sv70.ecuaradiotv.net:8000/eres933
+#EXTINF:-1 tvg-id="rad-7b9e052d3a833269" tvg-logo="https://emisoras.ec/og/station/27407?v=beebaf2264bc" group-title="Pichincha (Radios)",Radio ESPE
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://radio.espe.edu.ec/radio/8000/radioespe
+#EXTINF:-1 tvg-id="rad-8f0158944fe9cb5d" tvg-logo="https://emisoras.ec/og/station/63380?v=1c1f88a5cdcf" group-title="Pichincha (Radios)",Radio Evolución 107.7 FM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://urbanafm.makrodigital.com/stream/urbanafm
+#EXTINF:-1 tvg-id="rad-900ee0d40bf41cc2" tvg-logo="https://emisoras.ec/og/station/27255?v=ecdd9ce2464b" group-title="Pichincha (Radios)",Radio Francisco Estéreo
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://sonicpanel.zonaradio.net/8252/stream
+#EXTINF:-1 tvg-id="rad-4f70c789741524e8" tvg-logo="https://emisoras.ec/og/station/27295?v=8ce4d6d0ef2d" group-title="Pichincha (Radios)",Radio Futura
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+http://5.135.183.124:8041/stream
+#EXTINF:-1 tvg-id="rad-9d62bc345409fe86" tvg-logo="https://emisoras.ec/og/station/90435?v=1918124c6524" group-title="Pichincha (Radios)",Radio Genesis 2000 FM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-175.surfernetwork.com/mz3kc7x2kv8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJtejNrYzd4Mmt2OHV2IiwiaG9zdCI6InN0cmVhbS0xNzUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IlNoTFVIR1Y5VE9TQUZQdjRTcWJhWmciLCJpYXQiOjE3OTY5NTQ0NTksImV4cCI6MTc5Njk1NDUxOX0.5l7VQQOt_gZs4GNQ3jQ645cWV1MgtJ1pssAmRPvTPlg
+#EXTINF:-1 tvg-id="rad-db1b600e0ca2604f" tvg-logo="https://emisoras.ec/og/station/27296?v=f2133ca9327b" group-title="Pichincha (Radios)",Radio Gitana 94.9 FM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://s7.yesstreaming.net:8078/stream
+#EXTINF:-1 tvg-id="rad-67f611634da76a2b" tvg-logo="https://emisoras.ec/og/station/101912?v=97289be49a98" group-title="Pichincha (Radios)",Radio Héroes TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://rr5100.globalhost1.com:8040/stream
+#EXTINF:-1 tvg-id="rad-398baf6883effb37" tvg-logo="https://emisoras.ec/og/station/27527?v=7d0343d5ac1d" group-title="Pichincha (Radios)",Radio Inti Pacha 88.9 FM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://streamingecuador.net:8333/radiointipacha
+#EXTINF:-1 tvg-id="rad-7c2067fb02e516da" tvg-logo="https://emisoras.ec/og/station/27332?v=b911c52a875e" group-title="Pichincha (Radios)",Radio IRFEYAL
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://grupomundodigital.com:8793/stream
+#EXTINF:-1 tvg-id="rad-df58ea8e5db61c19" tvg-logo="https://emisoras.ec/og/station/55881?v=de837195a884" group-title="Pichincha (Radios)",Radio Karisma FM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://cloudstream2036.conectarhosting.com/8436/stream
+#EXTINF:-1 tvg-id="rad-1487a608616bb9a0" tvg-logo="https://emisoras.ec/og/station/27274?v=2732019a9d3c" group-title="Pichincha (Radios)",Radio La Metro Stereo
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://ddycmnicl95kp.cloudfront.net/live/5atd83cxm3is/master.m3u8
+#EXTINF:-1 tvg-id="rad-c980c7f71fc77045" tvg-logo="https://emisoras.ec/og/station/27531?v=daf146536ee9" group-title="Pichincha (Radios)",Radio La Nueva Única 94.5 FM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://streamingecuador.net:8035/stream
+#EXTINF:-1 tvg-id="rad-ef8aaab5a9c94660" tvg-logo="https://emisoras.ec/og/station/27321?v=0a05536de188" group-title="Pichincha (Radios)",Radio La Otra FM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://laotrafm.makrodigital.com:9580/stream
+#EXTINF:-1 tvg-id="rad-1bdee9eec6c52522" tvg-logo="https://emisoras.ec/og/station/52846?v=85360c100b7b" group-title="Pichincha (Radios)",Radio La Patrona
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://canelaradio.makrodigital.com/stream/canelaradioguayaquil
+#EXTINF:-1 tvg-id="rad-b9dd5f6e3ab9d421" tvg-logo="https://emisoras.ec/og/station/94245?v=afe97d7ecfee" group-title="Pichincha (Radios)",Radio La Poderosa de Cañar
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-179.surfernetwork.com/baevvbz8e2zuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJiYWV2dmJ6OGUyenV2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IlJYVmJqcG1qU1lxWFpZZmY3bzFIRnciLCJpYXQiOjE3OTY5NTQ0MjgsImV4cCI6MTc5Njk1NDQ4OH0.EGOTuuJLMdvDU_PU39BN_bhc83XxD6XZJu5piT4qQlw
+#EXTINF:-1 tvg-id="rad-1985981fdf77c432" tvg-logo="https://emisoras.ec/og/station/27250?v=3ede568ed576" group-title="Pichincha (Radios)",Radio La Red 102.1 FM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://icecast.radiolared.com.ec/radiolared
+#EXTINF:-1 tvg-id="rad-d7599182ab22a67f" tvg-logo="https://emisoras.ec/og/station/27534?v=66c7c3a369ca" group-title="Pichincha (Radios)",Radio La Rumbera 99.7 FM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://cast.uncuartocomunicacion.com/listen/larumbera/live_hd
+#EXTINF:-1 tvg-id="rad-60c0a3d0131b510d" tvg-logo="https://emisoras.ec/og/station/27258?v=9f943b44f407" group-title="Pichincha (Radios)",Radio La Vida
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://radio30.virtualtronics.com/proxy/radiolavida?mp=/stream
+#EXTINF:-1 tvg-id="rad-cadb0f84f48a0f44" tvg-logo="https://emisoras.ec/og/station/63456?v=18fb3bf50113" group-title="Pichincha (Radios)",Radio La Voz del Valle
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://streamingecuador.net:9007/stream
+#EXTINF:-1 tvg-id="rad-79ddd8d6c2de76dc" tvg-logo="https://emisoras.ec/og/station/63392?v=5c10954a4b74" group-title="Pichincha (Radios)",Radio Latin Beat
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-176.surfernetwork.com/pfbebfeamzzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJwZmJlYmZlYW16enV2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InR5NDJUWEYtUmpxYmxBLWhQcFdoNHciLCJpYXQiOjE3OTY5NTQ0MjQsImV4cCI6MTc5Njk1NDQ4NH0.kM1zeKN1LkeF6q9VmIbT4JStX1x8T6J3_WRYTPFk8jg
+#EXTINF:-1 tvg-id="rad-573972cc0de137a3" tvg-logo="https://emisoras.ec/og/station/27298?v=def8cbb89622" group-title="Pichincha (Radios)",Radio Latina (La Primera)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://usa3.lhdserver.es:8087/stream
+#EXTINF:-1 tvg-id="rad-1bdee9eec6c52522" tvg-logo="https://emisoras.ec/og/station/27582?v=54bf8af94501" group-title="Pichincha (Radios)",Radio Latitud Zero
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://canelaradio.makrodigital.com/stream/canelaradioguayaquil
+#EXTINF:-1 tvg-id="rad-a8a6432e8f0308d1" tvg-logo="https://emisoras.ec/og/station/110801?v=76e6bbc55d0e" group-title="Pichincha (Radios)",Radio Marañón
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://as100.globalhost1.com:8056/stream
+#EXTINF:-1 tvg-id="rad-5f0a8ed1ca89dfc7" tvg-logo="https://emisoras.ec/og/station/27437?v=6118154ff3c4" group-title="Pichincha (Radios)",Radio María Ecuador
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://dreamsiteradiocp4.com/proxy/rmequador2?mp=/stream
+#EXTINF:-1 tvg-id="rad-67a5ae724fa90625" tvg-logo="https://emisoras.ec/og/station/101284?v=05b1e2ed52ad" group-title="Pichincha (Radios)",Radio Mas Ecuador
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://accplus.tecnohost.ec/8186/stream
+#EXTINF:-1 tvg-id="rad-aca863d372fe4065" tvg-logo="https://emisoras.ec/og/station/63399?v=919982f0fd82" group-title="Pichincha (Radios)",Radio Memoria EC
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://server8.emitironline.com:18366/stream
+#EXTINF:-1 tvg-id="rad-22121d8114e07ba2" tvg-logo="https://emisoras.ec/og/station/110804?v=22e2b0e57ecc" group-title="Pichincha (Radios)",Radio Mensaje
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://smartstreamec.com/8006/stream
+#EXTINF:-1 tvg-id="rad-22121d8114e07ba2" tvg-logo="https://emisoras.ec/og/station/110850?v=787848fd6b18" group-title="Pichincha (Radios)",Radio Monumental 1510 AM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://smartstreamec.com/8006/stream
+#EXTINF:-1 tvg-id="rad-c8f1188a0db2a892" tvg-logo="https://emisoras.ec/og/station/55909?v=4d99ebea5adf" group-title="Pichincha (Radios)",Radio Mundo Deportivo
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://streamingecuador.net:7003/stream
+#EXTINF:-1 tvg-id="rad-85e294271a121692" tvg-logo="https://emisoras.ec/og/station/110870?v=d59906435156" group-title="Pichincha (Radios)",Radio Municipal 720 AM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://grupomundodigital.com:8588/live
+#EXTINF:-1 tvg-id="rad-dd4c8f46077e318b" tvg-logo="https://emisoras.ec/og/station/63465?v=d1583e037fb1" group-title="Pichincha (Radios)",Radio Music Station FM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-178.surfernetwork.com/6za6a1mbh0hvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI2emE2YTFtYmgwaHZ2IiwiaG9zdCI6InN0cmVhbS0xNzguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IlFHMVh3Q19TUzRPQkhDOEVKN3FaSlEiLCJpYXQiOjE3OTY5NTQ0NTMsImV4cCI6MTc5Njk1NDUxM30._xfNL9dqheRpaOmbnMoABV0L1BqUNgEa_vsiW1x4MOI
+#EXTINF:-1 tvg-id="rad-ac67734aec6b85ff" tvg-logo="https://emisoras.ec/og/station/63472?v=e230ba1817d3" group-title="Pichincha (Radios)",Radio Nuevo Amanecer 87.7 FM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+http://aacplus.rstreaminghd.com:8042/stream/
+#EXTINF:-1 tvg-id="rad-22121d8114e07ba2" tvg-logo="https://emisoras.ec/og/station/110802?v=cd6749c2ac23" group-title="Pichincha (Radios)",Radio Oyambaro
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://smartstreamec.com/8006/stream
+#EXTINF:-1 tvg-id="rad-c33dac26df8ed5a0" tvg-logo="https://emisoras.ec/og/station/27523?v=1384809f12d8" group-title="Pichincha (Radios)",Radio Pichincha
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://icecast.radiopichincha.com/radiopichincha
+#EXTINF:-1 tvg-id="rad-80191e76ebfc6411" tvg-logo="https://emisoras.ec/og/station/27300?v=8de766ea37b4" group-title="Pichincha (Radios)",Radio Platinum
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://streamingecuador.com:8160/radioplatinum
+#EXTINF:-1 tvg-id="rad-22121d8114e07ba2" tvg-logo="https://emisoras.ec/og/station/27406?v=db9663b7c03c" group-title="Pichincha (Radios)",Radio Play Internacional
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://smartstreamec.com/8006/stream
+#EXTINF:-1 tvg-id="rad-22121d8114e07ba2" tvg-logo="https://emisoras.ec/og/station/63481?v=a42fe3a00a01" group-title="Pichincha (Radios)",Radio Popcorn
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://smartstreamec.com/8006/stream
+#EXTINF:-1 tvg-id="rad-0bd357279a2004d7" tvg-logo="https://emisoras.ec/og/station/27251?v=651121de9fca" group-title="Pichincha (Radios)",Radio Quito
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://streamingecuador.net:8332/radioquito
+#EXTINF:-1 tvg-id="rad-1bdee9eec6c52522" tvg-logo="https://emisoras.ec/og/station/27477?v=6b2ca51fd59d" group-title="Pichincha (Radios)",Radio Raíz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://canelaradio.makrodigital.com/stream/canelaradioguayaquil
+#EXTINF:-1 tvg-id="rad-519fcc47d4d054a7" tvg-logo="https://emisoras.ec/og/station/27447?v=91d777272819" group-title="Pichincha (Radios)",Radio Recuerdos EC
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-176.surfernetwork.com/a9aenqsy6k0uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJhOWFlbnFzeTZrMHV2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImcwVExzUHN4UVRDdER6dDhrc09fYlEiLCJpYXQiOjE3OTY5NTQ0MTksImV4cCI6MTc5Njk1NDQ3OX0.iuHXJApe7ZQZE29sUwv2re9UygoQftCrVZWH4lBj-98
+#EXTINF:-1 tvg-id="rad-7476a2c36c99a0c6" tvg-logo="https://emisoras.ec/og/station/92632?v=1e848d2c2c53" group-title="Pichincha (Radios)",Radio Recuerdos Plus
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-178.surfernetwork.com/fvlnsbhe0zitv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJmdmxuc2JoZTB6aXR2IiwiaG9zdCI6InN0cmVhbS0xNzguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Im51MFpINzJiU1J1b184Vk52MUJibFEiLCJpYXQiOjE3OTY5NTQ0MjQsImV4cCI6MTc5Njk1NDQ4NH0.sap4oFHQDe4xXuNcFiWIcnVN-jIXSHkGQlEwEpbBFdE
+#EXTINF:-1 tvg-id="rad-d9c2814e037bc218" tvg-logo="https://emisoras.ec/og/station/78606?v=2e4b77cb535b" group-title="Pichincha (Radios)",Radio Rockett
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://a2.asurahosting.com:8390/radio.mp3
+#EXTINF:-1 tvg-id="rad-7c2acbd3c7a8e6ac" tvg-logo="https://emisoras.ec/og/station/27539?v=34fac905edfb" group-title="Pichincha (Radios)",Radio Sensación 800 AM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://streamingecuador.net/stream/sensacion800am
+#EXTINF:-1 tvg-id="rad-f0f627cf797a9742" tvg-logo="https://emisoras.ec/og/station/27353?v=2da4e1806a67" group-title="Pichincha (Radios)",Radio Serenidad
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://usa3.lhdserver.es:8103/stream
+#EXTINF:-1 tvg-id="rad-a94719d807db2f9d" tvg-logo="https://emisoras.ec/og/station/27219?v=2b2e09239a2e" group-title="Pichincha (Radios)",Radio Sonorama
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://radio.kapchosting.com/8080/stream
+#EXTINF:-1 tvg-id="rad-141f46804280baf9" tvg-logo="https://emisoras.ec/og/station/27252?v=9fad8a9cecf3" group-title="Pichincha (Radios)",Radio Sucesos 101.7 FM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://icecast.radiosucesos.fm/radiosucesos
+#EXTINF:-1 tvg-id="rad-e4d9c48587e8e46d" tvg-logo="https://emisoras.ec/og/station/27429?v=b651ea6d7439" group-title="Pichincha (Radios)",Radio Super K 1200 AM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://sonicpanel.zonaradio.net/8358/stream
+#EXTINF:-1 tvg-id="rad-cbdc1d9c185ebb2a" tvg-logo="https://emisoras.ec/og/station/78607?v=9819a8991935" group-title="Pichincha (Radios)",Radio SuVersión
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://radio.radiosuversion.com/listen/suversion/radio.mp3
+#EXTINF:-1 tvg-id="rad-8fcb0ae6ce7c2fc7" tvg-logo="https://emisoras.ec/og/station/27510?v=f97fa6e559a4" group-title="Pichincha (Radios)",RADIO Tambillo FM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-178.surfernetwork.com/sqdxmrmed8zuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJzcWR4bXJtZWQ4enV2IiwiaG9zdCI6InN0cmVhbS0xNzguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkVEU1ZBWjIwVFEtNk56dW1pS0F3VUEiLCJpYXQiOjE3OTY5NTQ0MjksImV4cCI6MTc5Njk1NDQ4OX0.pBaA1Tp0ykx9HV0FYNx4gKATdiCeJPGgHM_ovGf34oc
+#EXTINF:-1 tvg-id="rad-660d0987402575a8" tvg-logo="https://emisoras.ec/og/station/27486?v=b653bb0a912a" group-title="Pichincha (Radios)",Radio Tambo Mix
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-178.surfernetwork.com/gey7t9er11zuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJnZXk3dDllcjExenV2IiwiaG9zdCI6InN0cmVhbS0xNzguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ijd1alVrOWJaUTV5NG1zTEJvLWlYeWciLCJpYXQiOjE3OTY5NTQ0NDcsImV4cCI6MTc5Njk1NDUwN30.JrQddA5yC345C4W87vigu_1etq7ygdaNfJwfnxs6R-8
+#EXTINF:-1 tvg-id="rad-22121d8114e07ba2" tvg-logo="https://emisoras.ec/og/station/52843?v=9619d804429d" group-title="Pichincha (Radios)",Radio Universitaria
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://smartstreamec.com/8006/stream
+#EXTINF:-1 tvg-id="rad-57a23922dd1d8b9b" tvg-logo="https://emisoras.ec/og/station/27529?v=f86467f1294b" group-title="Pichincha (Radios)",Radio Vigía FM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://sonicpanel.zonaradio.net/8148/stream
+#EXTINF:-1 tvg-id="rad-1bdee9eec6c52522" tvg-logo="https://emisoras.ec/og/station/63498?v=f69d9d2947a8" group-title="Pichincha (Radios)",Radio VIP FM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://canelaradio.makrodigital.com/stream/canelaradioguayaquil
+#EXTINF:-1 tvg-id="rad-509cff370e20d9a5" tvg-logo="https://emisoras.ec/og/station/27249?v=8a524603d955" group-title="Pichincha (Radios)",Radio Zaracay
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-283.surfernetwork.com/as3xhhc0ts8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJhczN4aGhjMHRzOHV2IiwiaG9zdCI6InN0cmVhbS0yODMuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Im9ha0toWkFKU0wyQk91dDdMUGo0RFEiLCJpYXQiOjE3OTY5NTQ0MTQsImV4cCI6MTc5Njk1NDQ3NH0.MYBfFq5tSGVdv5Eu7xcm8Gzv7-BpOew7wBxIrMTSMKU
+#EXTINF:-1 tvg-id="rad-e13f7f4354c6b024" tvg-logo="https://emisoras.ec/og/station/91484?v=735d3de87063" group-title="Pichincha (Radios)",RadioAlexis Stereo
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-178.surfernetwork.com/wx5z6n80mp8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ3eDV6Nm44MG1wOHV2IiwiaG9zdCI6InN0cmVhbS0xNzguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IlBjMlpRN0k1UkdTSVlMQXNPUUo2WFEiLCJpYXQiOjE3OTY5NTQ0NTcsImV4cCI6MTc5Njk1NDUxN30.k74X_TPn6aihUUwQAjqY5nDMjl-10bK5A8jhxwgFAV0
+#EXTINF:-1 tvg-id="rad-f1f2e0fba70ea89a" tvg-logo="https://emisoras.ec/og/station/94161?v=17bbce0ca7f5" group-title="Pichincha (Radios)",RCS. Quito
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-280.surfernetwork.com/5xq756t2gchvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI1eHE3NTZ0MmdjaHZ2IiwiaG9zdCI6InN0cmVhbS0yODAuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IlJXRm5aUFNTVGRta1FkSkhseVFLOXciLCJpYXQiOjE3OTY5NTQ0NTcsImV4cCI6MTc5Njk1NDUxN30.a5hOaLwsKJrtcKdC61reDm-eRUIx1bXww5pa_HLlMSY
+#EXTINF:-1 tvg-id="rad-570510b3ce5e8e37" tvg-logo="https://emisoras.ec/og/station/78608?v=e9b6b18b07f9" group-title="Pichincha (Radios)",Red Aleluya Ecuador
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://us.digitalrm.pt:8254/stream
+#EXTINF:-1 tvg-id="rad-833bb80e4e1a5046" tvg-logo="https://emisoras.ec/og/station/63505?v=95ce5fd8b540" group-title="Pichincha (Radios)",República Urbana
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-175.surfernetwork.com/4g1gwrq0etzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI0ZzFnd3JxMGV0enV2IiwiaG9zdCI6InN0cmVhbS0xNzUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImM1TkFZV0tMVEpDdzNwQnlpMDdGSkEiLCJpYXQiOjE3OTY5NTQ0NTksImV4cCI6MTc5Njk1NDUxOX0.UrN6xncM4Ghv3r7i9pGdNY9n273PJ-VZ1iRlXoZATgs
+#EXTINF:-1 tvg-id="rad-77541e31b9007f91" tvg-logo="https://emisoras.ec/og/station/117594?v=0086252023f0" group-title="Pichincha (Radios)",Rosate con Bachata Éxitos 2026
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-281.surfernetwork.com/qftkt1yc5uhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJxZnRrdDF5YzV1aHZ2IiwiaG9zdCI6InN0cmVhbS0yODEuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkRNbjQ3UkF1Uzl5SjBtdnRtZmVteFEiLCJpYXQiOjE3OTY5NTQ0NjMsImV4cCI6MTc5Njk1NDUyM30.opMHR_soj8lcefvs-VOjGKZnl3r1yNq-Xt_IgG0lDqg
+#EXTINF:-1 tvg-id="rad-e24eb4bc7befcac0" tvg-logo="https://emisoras.ec/og/station/63510?v=171ae072cbeb" group-title="Pichincha (Radios)",Sabbath Radio
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://27353.live.streamtheworld.com:443/ECUADOR_SC
+#EXTINF:-1 tvg-id="rad-e7e11e602574886f" tvg-logo="https://emisoras.ec/og/station/63511?v=e7e95d0f9c0e" group-title="Pichincha (Radios)",Salzuca Radio
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://cast2.my-control-panel.com/proxy/sdavquit/stream/
+#EXTINF:-1 tvg-id="rad-5088eca4164db3c2" tvg-logo="https://emisoras.ec/og/station/88808?v=7e66cf21a5c8" group-title="Pichincha (Radios)",Sanga04 Stereo
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-176.surfernetwork.com/y9wf27ev7whvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ5OXdmMjdldjd3aHZ2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkVDVDg5SVNyUlVLX0NoeWZLVGRqc0EiLCJpYXQiOjE3OTY5NTQ0NTksImV4cCI6MTc5Njk1NDUxOX0.48963vOE-VTP-nEnVWVUmIX2qoznrRyz68tMR6MFN8I
+#EXTINF:-1 tvg-id="rad-51af75c97c3d7d6e" tvg-logo="https://emisoras.ec/og/station/27519?v=9a9f9a796178" group-title="Pichincha (Radios)",Stacion FM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-178.surfernetwork.com/in6jhrugkm6vv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJpbjZqaHJ1Z2ttNnZ2IiwiaG9zdCI6InN0cmVhbS0xNzguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IlBOVTVybno5UlptWXF4VWFRa2VzaXciLCJpYXQiOjE3OTY5NTQ0MzQsImV4cCI6MTc5Njk1NDQ5NH0.8XDthdHQm2hpORHfwnagkvstXkkQN2RrTCBQViiaGKs
+#EXTINF:-1 tvg-id="rad-03110f3a7aff0181" tvg-logo="https://emisoras.ec/og/station/27333?v=a9f032a7e1e5" group-title="Pichincha (Radios)",Swing Latino Ec
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-176.surfernetwork.com/qmcefxgmerruv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJxbWNlZnhnbWVycnV2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Im1rM0o1SkpUVENLS0s3M2hSUGNXdnciLCJpYXQiOjE3OTY5NTQ0MzMsImV4cCI6MTc5Njk1NDQ5M30.nV2qJ_pPemxzcUuN9Zc17rvjwd9bEskmDVtjGmxl81M
+#EXTINF:-1 tvg-id="rad-0b153beb3020d7ac" tvg-logo="https://emisoras.ec/og/station/109298?v=bb5202f15a26" group-title="Pichincha (Radios)",Taki Nina Radio
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://manabi.canelaradio.makrodigital.com:9216/stream
+#EXTINF:-1 tvg-id="rad-296c2dd8c5c56dbe" tvg-logo="https://emisoras.ec/og/station/63517?v=fd1fea7ed1ab" group-title="Pichincha (Radios)",Tropical FM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-179.surfernetwork.com/u9gpaxkua0hvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ1OWdwYXhrdWEwaHZ2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjBfcENZbTMwUWo2dnpEc1J1bFVJM0EiLCJpYXQiOjE3OTY5NTQ0NTIsImV4cCI6MTc5Njk1NDUxMn0.cUMsvv3uCB1Bh56-cqCgth5rofyy4raHwdVvJdNTFRk
+#EXTINF:-1 tvg-id="rad-8f0158944fe9cb5d" tvg-logo="https://emisoras.ec/og/station/27537?v=11634deb39fe" group-title="Pichincha (Radios)",Urbana FM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://urbanafm.makrodigital.com/stream/urbanafm
+#EXTINF:-1 tvg-id="rad-e23bed5a3e37787c" tvg-logo="https://emisoras.ec/og/station/27556?v=efcf1d26e886" group-title="Pichincha (Radios)",Urgente Radio
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-176.surfernetwork.com/dndv9ubf408uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJkbmR2OXViZjQwOHV2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjNyZ0ptVTB2UVU2N0x5VktFY3ZhbHciLCJpYXQiOjE3OTY5NTQ0NTIsImV4cCI6MTc5Njk1NDUxMn0.CqDkoSCDjw1p8YYUYUnnFF4-d6ONHLHJAnpKyYxZeQI
+#EXTINF:-1 tvg-id="rad-8622d23ee794c2db" tvg-logo="https://emisoras.ec/og/station/101397?v=436507f48363" group-title="Pichincha (Radios)",Vanidad FM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://one.cloudstreaming.eu/proxy/vanidadfm/stream
+#EXTINF:-1 tvg-id="rad-12f65401330c3954" tvg-logo="https://emisoras.ec/og/station/100651?v=b7f104309868" group-title="Pichincha (Radios)",Variedades - MEGARADIO
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://cast2.my-control-panel.com/proxy/megapcma/stream
+#EXTINF:-1 tvg-id="rad-1bdee9eec6c52522" tvg-logo="https://emisoras.ec/og/station/100650?v=46be77bd9b5b" group-title="Pichincha (Radios)",Variedades - REGGAE RADIO
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://canelaradio.makrodigital.com/stream/canelaradioguayaquil
+#EXTINF:-1 tvg-id="rad-7eb9acc7573a44c4" tvg-logo="https://emisoras.ec/og/station/100649?v=9843bc1d0131" group-title="Pichincha (Radios)",Variedades - SALSOTECA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-177.surfernetwork.com/mlaa4olwrd8tv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJtbGFhNG9sd3JkOHR2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImRkV2ltNml5UVdLNnZtdzZEMUs0UWciLCJpYXQiOjE3OTY5NTQ0MjQsImV4cCI6MTc5Njk1NDQ4NH0.E2xb3wM0oN0TQjM-YORpUZM0ssoftj72Zo2BHLSrjo0
+#EXTINF:-1 tvg-id="rad-c9445b8081fe0369" tvg-logo="https://emisoras.ec/og/station/63518?v=ebea3c82e18e" group-title="Pichincha (Radios)",Variedades Radio Djs
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-176.surfernetwork.com/zz82ye5qhkhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ6ejgyeWU1cWhraHZ2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImFrRUd2Y1pOUUZlTkVweVdqZFBrMWciLCJpYXQiOjE3OTY5NTQ0MzAsImV4cCI6MTc5Njk1NDQ5MH0.fJmPUVLkpuH4YaDMtH3KMTcHZZeC2mkeJcm50huMUsw
+#EXTINF:-1 tvg-id="rad-570791d2e514591e" tvg-logo="https://emisoras.ec/og/station/63523?v=22d24d4fbee9" group-title="Pichincha (Radios)",Ya Nadaff Radio
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://sonicpanel.zonaradio.net:7009/stream
+#EXTINF:-1 tvg-id="rad-df73234e514cd7b3" tvg-logo="https://emisoras.ec/og/station/63524?v=63435d587aa1" group-title="Pichincha (Radios)",Yha!!radio
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://streamingecuador.net:8036/stream
+#EXTINF:-1 tvg-id="rad-fdd23c2d0b9d4235" tvg-logo="https://emisoras.ec/og/station/63522?v=f98dfdade250" group-title="Pichincha (Radios)",YK3 RADIO OFC
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://stream-179.surfernetwork.com/tt66zernks8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ0dDY2emVybmtzOHV2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkZQOTJDalNnUWktN0JiQXRLVmFneEEiLCJpYXQiOjE3OTY5NTQ0NTYsImV4cCI6MTc5Njk1NDUxNn0.egmuiFSuEFg6vBTVpFx2eRcx7Z0aEyylSTXp8v6xGZo
+#EXTINF:-1 tvg-id="rad-781aa15c178cae57" tvg-logo="https://emisoras.ec/og/station/87677?v=96ebd210b4ef" group-title="Pichincha (Radios)",Zona Mega Radio
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://streamingecuador.net:7046/stream
+#EXTINF:-1 tvg-id="rad-b4ca30050fba25f6" tvg-logo="https://emisoras.ec/og/station/27288?v=eadd1b60a855" group-title="Pichincha (Radios)",Área Deportiva 99.3 FM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://cast.uncuartocomunicacion.com/hls/areadeportivafm/live.m3u8
+#EXTINF:-1 tvg-id="rad-1bdee9eec6c52522" tvg-logo="https://emisoras.ec/og/station/63439?v=ed19825eb7c5" group-title="Pichincha (Radios)",Éxitos Fm
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://emisoras.ec/
+https://canelaradio.makrodigital.com/stream/canelaradioguayaquil
