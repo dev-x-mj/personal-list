@@ -5,17 +5,18 @@ import hashlib
 import unicodedata
 import subprocess
 import concurrent.futures
+import shutil
+import glob
 import os
 
 DEFAULT_LOGO = "https://i.ibb.co/kszxTgHm/B74-D2-F54-1693-4-DB5-AB5-F-80-AA15987-B7-A.png"
 ECUADOR_URL = "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ec.m3u"
 IPTV_API_CHANNELS = "https://iptv-org.github.io/api/channels.json"
+IPTV_API_LOGOS = "https://iptv-org.github.io/api/logos.json"
 USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
 
-# Archivo externo opcional para tus canales (más cómodo que editar el código)
 ARCHIVO_PROPIOS = "mis_canales.m3u"
 
-# Respaldo por si no creas el archivo mis_canales.m3u
 MIS_CANALES_RESPALDO = """
 #EXTINF:-1 tvg-id="DragonBall_24/7_1" tvg-name="DB/Z" tvg-logo="https://www.vertvcable.com/wp-content/uploads/2026/07/dagonballz.jpg" group-title="24/7 y más (Experimental)",Dragon Ball/DBZ 24/7
 https://183.bozztv.com/giatv/giatv-dball/dball/playlist.m3u8
@@ -23,87 +24,132 @@ https://183.bozztv.com/giatv/giatv-dball/dball/playlist.m3u8
 #EXTINF:-1 tvg-id="simpsons_1" tvg-name="simpsons" tvg-logo="" group-title="24/7 y más (Experimental)",Los Simpsons 24/7
 https://live20.bozztv.com/akamaissh101/ssh101/simplat/playlist.m3u8
 
+#EXTINF:-1 tvg-id="simpsons_2" tvg-name="simpsons" tvg-logo="" group-title="24/7 y más (Experimental)",Los Simpsons 24/7 (Op.2)
+https://lbgo.bozztv.com/ssh101/ssh101/simptestnews/playlist.m3u8
+
+#EXTINF:-1 tvg-id="caricaturas_1" tvg-name="caricaturas" tvg-logo="" group-title="24/7 y más (Experimental)",Caricaturas 24/7
+https://lbgo.bozztv.com/ssh101/ssh101/tvwxfxxgo/playlist.m3u8
+
 #EXTINF:-1 tvg-id="chavo_1" tvg-name="Chavo8" tvg-logo="" group-title="24/7 y más (Experimental)",Chavo del 8 24/7
 https://live20.bozztv.com/giatvplayout7/giatv-211465/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Espn_1" tvg-name="ESPN" tvg-logo="" group-title="Deportes",ESPN
+#EXTINF:-1 tvg-id="chespirito_1" tvg-name="Chespirito" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/93/Chespirito_Cut_1617889980592.png" group-title="24/7 y más (Experimental)",Chespirito 24/7
+https://live20.bozztv.com/giatvplayout7/giatv-211111/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Locomotion_1" tvg-name="locomotion" tvg-logo="https://ibb.co/8gBHbjMs" group-title="24/7 y más (Experimental)",Locomotion
+http://146.19.49.197:81/live/loco_hi/index.m3u8
+
+#EXTINF:-1 tvg-id="magickids" tvg-name="Magic Kids" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d6/Logomagic96.png" group-title="24/7 y más (Experimental)",Magic Kids
+https://kiiroilabs.ddns.net/magickids/stream/stream.m3u8
+
+#EXTINF:-1 tvg-id="Espn_1" tvg-name="ESPN" tvg-logo="http://cdn.iconscout.com/icon/free/png-512/free-espn-logo-icon-svg-download-png-461787.png" group-title="Deportes",ESPN
 http://190.61.101.11:7050/play/a09k/index.m3u8?hls
+
+#EXTINF:-1 tvg-id="Espn2" tvg-name="ESPN_2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/960px-ESPN2_logo.svg.png" group-title="Deportes",ESPN 2
+http://190.61.101.11:7050/play/a05c/index.m3u8?hls
 """
+
+def encontrar_ejecutable():
+    for herramienta in ["ffprobe", "ffmpeg"]:
+        ruta = shutil.which(herramienta)
+        if ruta:
+            return herramienta, ruta
+            
+    rutas_posibles = [
+        r"C:\ffmpeg\bin\ffprobe.exe",
+        r"C:\ffmpeg\bin\ffmpeg.exe",
+        os.path.expandvars(r"%LOCALAPPDATA%\Microsoft\WinGet\Packages\**\*ffprobe*.exe"),
+        os.path.expandvars(r"%LOCALAPPDATA%\Programs\Python\**\*ffmpeg*.exe"),
+    ]
+    for patron in rutas_posibles:
+        encontrados = glob.glob(patron, recursive=True)
+        if encontrados:
+            ejecutable = encontrados[0]
+            tipo = "ffprobe" if "ffprobe" in ejecutable.lower() else "ffmpeg"
+            return tipo, ejecutable
+            
+    return None, None
+
+TIPO_HERRAMIENTA, RUTA_FFMPEG = encontrar_ejecutable()
 
 def normalize_text(text):
     if not text:
         return ""
     text = unicodedata.normalize('NFKD', text.lower()).encode('ASCII', 'ignore').decode('utf-8')
-    # Quitar etiquetas comunes como HD, FHD, SD, (Op.2), 24/7 para mejorar búsqueda de logos
-    text = re.sub(r'\b(hd|fhd|sd|uhd|4k|tv|ec|ecuador|24/7)\b', '', text)
+    text = re.sub(r'\[.*?\]', '', text)
     text = re.sub(r'\(.*?\)', '', text)
+    text = re.sub(r'\b(hd|fhd|sd|uhd|4k|tv|ec|ecuador|24/7|canal)\b', '', text)
     return re.sub(r'[^a-z0-9]', '', text)
 
 def fetch_text(url):
     print(f"Descargando {url}...")
     req = urllib.request.Request(url, headers={'User-Agent': USER_AGENT})
     try:
-        with urllib.request.urlopen(req, timeout=15) as response:
+        with urllib.request.urlopen(req, timeout=20) as response:
             return response.read().decode('utf-8', errors='ignore')
     except Exception as e:
         print(f"  -> Error descargando {url}: {e}")
         return ""
 
 def cargar_base_logos():
-    """Descarga la base oficial de canales de iptv-org para asignar logos automáticamente."""
-    print("Cargando base de datos de logos de iptv-org...")
-    raw = fetch_text(IPTV_API_CHANNELS)
+    print("Cargando logos desde la API oficial de iptv-org...")
+    raw_logos = fetch_text(IPTV_API_LOGOS)
+    raw_channels = fetch_text(IPTV_API_CHANNELS)
+    
     logos_por_id = {}
     logos_por_nombre = {}
     
-    if not raw:
-        return logos_por_id, logos_por_nombre
-        
-    try:
-        data = json.loads(raw)
-        for ch in data:
-            logo = ch.get("logo")
-            if not logo:
-                continue
-            ch_id = ch.get("id", "").lower()
-            ch_name = normalize_text(ch.get("name", ""))
+    if raw_logos:
+        try:
+            for item in json.loads(raw_logos):
+                ch_id = item.get("channel", "").lower()
+                logo_url = item.get("url", "")
+                if ch_id and logo_url and ch_id not in logos_por_id:
+                    logos_por_id[ch_id] = logo_url
+        except Exception as e:
+            print(f"  -> Error leyendo logos.json: {e}")
+
+    if raw_channels:
+        try:
+            for ch in json.loads(raw_channels):
+                ch_id = ch.get("id", "").lower()
+                logo_url = logos_por_id.get(ch_id) or ch.get("logo")
+                if not logo_url:
+                    continue
+                logos_por_id[ch_id] = logo_url
+                for nom in [ch.get("name", "")] + ch.get("alt_names", []):
+                    norm = normalize_text(nom)
+                    if norm and norm not in logos_por_nombre:
+                        logos_por_nombre[norm] = logo_url
+        except Exception as e:
+            print(f"  -> Error leyendo channels.json: {e}")
             
-            if ch_id:
-                logos_por_id[ch_id] = logo
-            if ch_name and ch_name not in logos_por_nombre:
-                logos_por_nombre[ch_name] = logo
-                
-            for alt in ch.get("alt_names", []):
-                alt_norm = normalize_text(alt)
-                if alt_norm and alt_norm not in logos_por_nombre:
-                    logos_por_nombre[alt_norm] = logo
-    except Exception as e:
-        print(f"  -> Error procesando JSON de logos: {e}")
-        
-    print(f"  -> {len(logos_por_id)} logos indexados.")
+    print(f"  -> {len(logos_por_id)} logos por ID y {len(logos_por_nombre)} por nombre listos.")
     return logos_por_id, logos_por_nombre
 
 def buscar_logo(tvg_id, nombre, logo_actual, logos_id, logos_nombre):
-    if logo_actual and logo_actual.strip().startswith("http"):
+    if logo_actual and logo_actual.strip().startswith("http") and logo_actual.strip() != DEFAULT_LOGO:
         return logo_actual.strip()
         
-    # 1. Buscar por tvg-id exacto (ej. Ecuavisa.ec)
     if tvg_id:
-        id_clean = tvg_id.lower().split('@')[0]
+        id_clean = tvg_id.lower().split('@')[0].strip()
         if id_clean in logos_id:
             return logos_id[id_clean]
             
-    # 2. Buscar por nombre normalizado
     norm = normalize_text(nombre)
     if norm in logos_nombre:
         return logos_nombre[norm]
         
+    if len(norm) >= 4:
+        for key_nombre, url_logo in logos_nombre.items():
+            if len(key_nombre) >= 4 and (norm in key_nombre or key_nombre in norm):
+                return url_logo
+                
     return DEFAULT_LOGO
 
 def parse_m3u(lines, logos_id, logos_nombre, override_group=None):
     items = []
     current_item = None
-    vlc_opts = []
     
     for line in lines:
         line = line.strip()
@@ -130,17 +176,14 @@ def parse_m3u(lines, logos_id, logos_nombre, override_group=None):
                 "_groupName": group,
                 "headers": {}
             }
-            vlc_opts = []
             
         elif line.startswith("#EXTVLCOPT:") and current_item:
-            vlc_opts.append(line)
             if "http-user-agent=" in line.lower():
                 current_item["headers"]["User-Agent"] = line.split("=", 1)[1].strip()
             elif "http-referrer=" in line.lower():
                 current_item["headers"]["Referer"] = line.split("=", 1)[1].strip()
                 
         elif line.startswith("http") and current_item:
-            # Separar URL si ya trae parámetros estilo Kodi (|User-Agent=...)
             if "|" in line:
                 base_url, params = line.split("|", 1)
                 for param in params.split("&"):
@@ -150,7 +193,6 @@ def parse_m3u(lines, logos_id, logos_nombre, override_group=None):
             else:
                 base_url = line
                 
-            # Asegurar User-Agent por defecto si no tiene
             if "User-Agent" not in current_item["headers"]:
                 current_item["headers"]["User-Agent"] = USER_AGENT
                 
@@ -162,7 +204,9 @@ def parse_m3u(lines, logos_id, logos_nombre, override_group=None):
     return items
 
 def verificar_stream_video(canal):
-    """Usa ffprobe para comprobar si el enlace realmente entrega flujo de video."""
+    if not RUTA_FFMPEG:
+        return canal
+
     url = canal["ref"]
     ua = canal["headers"].get("User-Agent", USER_AGENT)
     referer = canal["headers"].get("Referer", "")
@@ -170,22 +214,24 @@ def verificar_stream_video(canal):
     headers_str = f"User-Agent: {ua}\r\n"
     if referer:
         headers_str += f"Referer: {referer}\r\n"
-        
-    cmd = [
-        "ffprobe",
-        "-v", "error",
-        "-headers", headers_str,
-        "-select_streams", "v:0",
-        "-show_entries", "stream=codec_type",
-        "-of", "csv=p=0",
-        "-rw_timeout", "8000000",  # Timeout de red de 8 segundos (en microsegundos)
-        url
-    ]
+
+    if TIPO_HERRAMIENTA == "ffprobe":
+        cmd = [
+            RUTA_FFMPEG, "-v", "error", "-headers", headers_str,
+            "-select_streams", "v:0", "-show_entries", "stream=codec_type",
+            "-of", "csv=p=0", "-rw_timeout", "8000000", url
+        ]
+    else:
+        cmd = [
+            RUTA_FFMPEG, "-v", "error", "-headers", headers_str,
+            "-rw_timeout", "8000000", "-i", url, "-t", "1", "-f", "null", "-"
+        ]
     
     try:
         res = subprocess.run(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE, timeout=12)
-        salida = res.stdout.decode('utf-8').strip()
-        if "video" in salida:
+        valido = ("video" in res.stdout.decode('utf-8', errors='ignore')) if TIPO_HERRAMIENTA == "ffprobe" else (res.returncode == 0)
+            
+        if valido:
             print(f"  [ACTIVO] {canal['title']}")
             return canal
         else:
@@ -194,19 +240,19 @@ def verificar_stream_video(canal):
     except subprocess.TimeoutExpired:
         print(f"  [TIMEOUT] {canal['title']} -> Eliminado")
         return None
-    except FileNotFoundError:
-        print("  [AVISO] ffprobe no está instalado. Saltando verificación de video.")
-        return canal
     except Exception:
         print(f"  [ERROR] {canal['title']} -> Eliminado")
         return None
 
-def filtrar_canales_activos(canales, max_workers=10):
-    print(f"\nVerificando señal de video en {len(canales)} canales (esto tomará unos segundos)...")
+def filtrar_canales_activos(canales, max_workers=12):
+    if not RUTA_FFMPEG:
+        print("\n[AVISO] No se encontró ffprobe/ffmpeg en el sistema. Se omitirá el filtro de video.")
+        return canales
+        
+    print(f"\nVerificando señal de video con {TIPO_HERRAMIENTA} en {len(canales)} canales...")
     activos = []
     with concurrent.futures.ThreadPoolExecutor(max_workers=max_workers) as executor:
-        resultados = executor.map(verificar_stream_video, canales)
-        for r in resultados:
+        for r in executor.map(verificar_stream_video, canales):
             if r is not None:
                 activos.append(r)
     return activos
@@ -215,7 +261,6 @@ def main():
     logos_id, logos_nombre = cargar_base_logos()
     canales_totales = []
     
-    # 1. Cargar Canales Propios (desde archivo externo si existe, o desde respaldo)
     if os.path.exists(ARCHIVO_PROPIOS):
         print(f"Leyendo canales propios desde {ARCHIVO_PROPIOS}...")
         with open(ARCHIVO_PROPIOS, "r", encoding="utf-8") as f:
@@ -226,15 +271,12 @@ def main():
         
     canales_totales.extend(parse_m3u(lineas_propios, logos_id, logos_nombre))
     
-    # 2. Cargar únicamente Ecuador desde iptv-org
     lineas_ec = fetch_text(ECUADOR_URL).splitlines()
     canales_totales.extend(parse_m3u(lineas_ec, logos_id, logos_nombre, override_group="Ecuador"))
     
-    # 3. Monitorear y eliminar canales sin video
     canales_vivos = filtrar_canales_activos(canales_totales, max_workers=12)
     print(f"\nResultado: {len(canales_vivos)} de {len(canales_totales)} canales tienen video activo.")
     
-    # Agrupar por categorías
     categorias = {}
     for item in canales_vivos:
         grupo = item.pop("_groupName")
@@ -246,11 +288,9 @@ def main():
         
     catalogo_final = list(categorias.values())
     
-    # 4. Guardar JSON (incluye cabeceras)
     with open("catalogo.json", "w", encoding="utf-8") as f:
         json.dump(catalogo_final, f, ensure_ascii=False, indent=2)
         
-    # 5. Guardar M3U final con cabeceras compatibles para reproductores
     with open("ecuador_completo.m3u", "w", encoding="utf-8") as f:
         f.write('#EXTM3U url-tvg="https://iptv-org.github.io/epg/guides/ec.xml"\n')
         for cat in catalogo_final:
@@ -261,7 +301,6 @@ def main():
                 ref = canal["headers"].get("Referer", "")
                 
                 f.write(f'#EXTINF:-1 tvg-id="{tvg_id}" tvg-logo="{canal["logo"]}" group-title="{grupo}",{canal["title"]}\n')
-                # Cabeceras estándar estilo VLC / Tivimate / OTT Navigator
                 f.write(f'#EXTVLCOPT:http-user-agent={ua}\n')
                 if ref:
                     f.write(f'#EXTVLCOPT:http-referrer={ref}\n')
