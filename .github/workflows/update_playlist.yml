@@ -31,9 +31,17 @@ jobs:
       - name: Ejecutar script de limpieza y monitoreo
         run: python clean_playlist.py
 
-      - name: Guardar y subir listas actualizadas
+      - name: Guardar y subir listas y addon actualizados
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
-          git add catalogo.json ecuador_completo.m3u
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Actualización automática de canales activos" && git push)
+          git add -A catalogo.json ecuador_completo.m3u addon/
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Actualización automática de canales activos y addon" && git push)
+
+      - name: Purgar caché en jsDelivr CDN
+        run: |
+          sleep 5
+          curl -s "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/addon/manifest.json" > /dev/null
+          curl -s "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/addon/catalog/tv/ecuador_tv.json" > /dev/null
+          curl -s "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/ecuador_completo.m3u" > /dev/null
+          curl -s "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/catalogo.json" > /dev/null

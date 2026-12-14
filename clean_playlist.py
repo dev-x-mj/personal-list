@@ -1,4 +1,5 @@
 import urllib.request
+import urllib.parse
 import re
 import json
 import hashlib
@@ -267,6 +268,103 @@ def filtrar_canales_activos(canales, max_workers=12):
                 activos.append(r)
     return activos
 
+def generar_addon_stremio(catalogo_final, base_dir="addon"):
+    if os.path.exists(base_dir):
+        shutil.rmtree(base_dir)
+
+    os.makedirs(f"{base_dir}/catalog/tv/ecuador_tv", exist_ok=True)
+    os.makedirs(f"{base_dir}/meta/tv", exist_ok=True)
+    os.makedirs(f"{base_dir}/stream/tv", exist_ok=True)
+
+    nombres_categorias = [cat["title"] for cat in catalogo_final]
+    todas_las_metas = []
+
+    for cat in catalogo_final:
+        grupo = cat["title"]
+        metas_categoria = []
+
+        for canal in cat["items"]:
+            stremio_id = f"ec_{canal['id']}"
+            logo = canal["logo"]
+
+            meta_item = {
+                "id": stremio_id,
+                "type": "tv",
+                "name": canal["title"],
+                "poster": logo,
+                "posterShape": "square",
+                "genres": [grupo]
+            }
+            metas_categoria.append(meta_item)
+            todas_las_metas.append(meta_item)
+
+            meta_detalle = {
+                "meta": {
+                    "id": stremio_id,
+                    "type": "tv",
+                    "name": canal["title"],
+                    "logo": logo,
+                    "background": logo,
+                    "poster": logo,
+                    "posterShape": "square",
+                    "genres": [grupo],
+                    "description": f"Categoría: {grupo} | Señal verificada diariamente."
+                }
+            }
+            with open(f"{base_dir}/meta/tv/{stremio_id}.json", "w", encoding="utf-8") as f:
+                json.dump(meta_detalle, f, ensure_ascii=False)
+
+            stream_obj = {
+                "title": f"▶ {canal['title']} ({grupo})",
+                "url": canal["ref"]
+            }
+            if canal.get("headers"):
+                stream_obj["behaviorHints"] = {
+                    "notWebReady": True,
+                    "proxyHeaders": {
+                        "request": canal["headers"]
+                    }
+                }
+
+            with open(f"{base_dir}/stream/tv/{stremio_id}.json", "w", encoding="utf-8") as f:
+                json.dump({"streams": [stream_obj]}, f, ensure_ascii=False)
+
+        encoded_genre = urllib.parse.quote(grupo)
+        with open(f"{base_dir}/catalog/tv/ecuador_tv/genre={encoded_genre}.json", "w", encoding="utf-8") as f:
+            json.dump({"metas": metas_categoria}, f, ensure_ascii=False)
+
+    with open(f"{base_dir}/catalog/tv/ecuador_tv.json", "w", encoding="utf-8") as f:
+        json.dump({"metas": todas_las_metas}, f, ensure_ascii=False)
+
+    manifest = {
+        "id": "org.ecuador.iptv.clean",
+        "version": "1.0.0",
+        "name": "Ecuador TV & Radios",
+        "description": "Canales de TV verificados con FFmpeg y radios de Ecuador.",
+        "logo": DEFAULT_LOGO,
+        "resources": ["catalog", "meta", "stream"],
+        "types": ["tv"],
+        "idPrefixes": ["ec_"],
+        "catalogs": [
+            {
+                "type": "tv",
+                "id": "ecuador_tv",
+                "name": "TV & Radios EC",
+                "extra": [
+                    {
+                        "name": "genre",
+                        "options": nombres_categorias,
+                        "isRequired": False
+                    }
+                ]
+            }
+        ]
+    }
+    with open(f"{base_dir}/manifest.json", "w", encoding="utf-8") as f:
+        json.dump(manifest, f, ensure_ascii=False, indent=2)
+
+    print(f"[OK] Addon de Stremio/Nuvio generado en '{base_dir}/manifest.json' con {len(todas_las_metas)} canales.")
+
 def main():
     logos_id, logos_nombre = cargar_base_logos()
     canales_tv = []
@@ -328,6 +426,7 @@ def main():
                 f.write(f'{canal["ref"]}\n')
                 
     print("[OK] Archivos 'catalogo.json' y 'ecuador_completo.m3u' generados con TV y Radios.")
+    generar_addon_stremio(catalogo_final)
 
 if __name__ == "__main__":
     main()
