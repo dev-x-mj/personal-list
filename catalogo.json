@@ -98,17 +98,6 @@
     "title": "Ecuador",
     "items": [
       {
-        "title": "Radio America Estereo Guayaquil (360p)",
-        "tvg_id": "RadioAmericaEstereoGuayaquil.ec@SD",
-        "kind": "live",
-        "logo": "https://i.imgur.com/gUqKymM.png",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
-        },
-        "ref": "https://video.makrodigital.com/americaestereoguayaquil/americaestereoguayaquil/playlist.m3u8",
-        "id": "ch-96240d20365e0437"
-      },
-      {
         "title": "Radio America Estereo Ibarra (720p)",
         "tvg_id": "RadioAmericaEstereoIbarra.ec@SD",
         "kind": "live",
@@ -261,17 +250,6 @@
         },
         "ref": "https://gaviotatv.streamseguro.com:3195/live/gaviotatvlive.m3u8",
         "id": "ch-9e0228549bb55386"
-      },
-      {
-        "title": "Hechos Ecuador (1080p) [Not 24/7]",
-        "tvg_id": "HechosEcuador.ec@SD",
-        "kind": "live",
-        "logo": "https://i.imgur.com/koMQZNX.png",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
-        },
-        "ref": "https://online.hechosecuador.com:5443/WebRTCApp/streams/hechosecuador.m3u8",
-        "id": "ch-18fda7111d59db9c"
       },
       {
         "title": "IeanJesus Ecuador (720p)",
@@ -440,17 +418,6 @@
         "id": "ch-66d807b4904d4ee1"
       },
       {
-        "title": "Planeta Channel [Not 24/7]",
-        "tvg_id": "PlanetaChannel.ec@SD",
-        "kind": "live",
-        "logo": "https://i.imgur.com/XyBKaXI.png",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
-        },
-        "ref": "https://vs20.live.opencaster.com/planetachannel_089eff6d/index.m3u8",
-        "id": "ch-054d007144a635ac"
-      },
-      {
         "title": "Puruwa TV (1080p)",
         "tvg_id": "PuruwaTV.ec@SD",
         "kind": "live",
@@ -504,17 +471,6 @@
         },
         "ref": "https://s2.tvdatta.com:3825/live/redtvelive.m3u8",
         "id": "ch-21065bdbefa75cfb"
-      },
-      {
-        "title": "RTRTV (1080p)",
-        "tvg_id": "RTRTV.ec@SD",
-        "kind": "live",
-        "logo": "https://i.imgur.com/dvP2yqB.png",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
-        },
-        "ref": "https://tv3ecuador.site/hls/stream/index.m3u8",
-        "id": "ch-40d3a19ab5ca84ee"
       },
       {
         "title": "RTS (720p)",
@@ -693,17 +649,6 @@
         "id": "ch-a0d1f1184d23f274"
       },
       {
-        "title": "Magica Tv (1080p)",
-        "tvg_id": "MagicaTv.ec@SD",
-        "kind": "live",
-        "logo": "https://i.imgur.com/h4FQuIz.jpg",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
-        },
-        "ref": "https://magicatv.4pu.com/hls/stream.m3u8",
-        "id": "ch-01c38eddc6dbb98a"
-      },
-      {
         "title": "El Canal del Futbol (576p)",
         "tvg_id": "ElCanaldelFutbol.ec@SD",
         "kind": "live",
@@ -847,17 +792,6 @@
         "id": "ch-9e77d1bba7ae36a6"
       },
       {
-        "title": "Radio Rocafuerte TV (1080p)",
-        "tvg_id": "RadioRocafuerteTV.ec@SD",
-        "kind": "live",
-        "logo": "https://i.imgur.com/GPoIN7H.png",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
-        },
-        "ref": "https://online.hechosecuador.com:5443/WebRTCApp/streams/Rocafuerte.m3u8",
-        "id": "ch-184540de9490a69e"
-      },
-      {
         "title": "Radio Punto Rojo 89.7 FM Guayaquil (1080p)",
         "tvg_id": "RadioPuntoRojo897FMGuayaquil.ec@SD",
         "kind": "live",
@@ -902,17 +836,6 @@
         "id": "ch-1418c86aca47206d"
       },
       {
-        "title": "Sonovision (614p)",
-        "tvg_id": "Sonovision.ec@SD",
-        "kind": "live",
-        "logo": "https://i.imgur.com/W5eOKif.png",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
-        },
-        "ref": "https://tv.miasonovision.ec/sonovision/index.m3u8",
-        "id": "ch-a3c7e84163088ade"
-      },
-      {
         "title": "El Sol Network TV",
         "tvg_id": "ElSolNetworkTV.ec@SD",
         "kind": "live",
@@ -955,7 +878,7 @@
         "title": "CEVYS Radio",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/63346?v=a8303d214415",
+        "logo": "https://emisoras.ec/og/station/63346?v=8c9b240e1da4",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -972,8 +895,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://rr5100.globalhost1.com/8122/stream",
-        "id": "rad-d554a30ab9e3923f"
+        "ref": "https://stream.zeno.fm/yuekcxubuwzuv",
+        "id": "rad-94c05640ed1f3ec9"
       },
       {
         "title": "Hits & Flow Ec",
@@ -996,8 +919,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://rr5100.globalhost1.com/8122/stream",
-        "id": "rad-d554a30ab9e3923f"
+        "ref": "https://rr5100.globalhost1.com/8156/stream",
+        "id": "rad-fee808c60f82abc5"
       },
       {
         "title": "Identidad Radio Cultural",
@@ -1015,13 +938,37 @@
         "title": "Indoamérica Radio",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/63365?v=8f982ebca655",
+        "logo": "https://emisoras.ec/og/station/63365?v=fb4d225e3a61",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://rr5100.globalhost1.com/8156/stream",
-        "id": "rad-fee808c60f82abc5"
+        "ref": "https://rr5100.globalhost1.com/8122/stream",
+        "id": "rad-d554a30ab9e3923f"
+      },
+      {
+        "title": "JC Radio La Bruja",
+        "tvg_id": "",
+        "kind": "live",
+        "logo": "https://emisoras.ec/og/station/27227?v=89114aa957d8",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+          "Referer": "https://emisoras.ec/"
+        },
+        "ref": "https://s7.yesstreaming.net:8040/stream",
+        "id": "rad-2cdde6214474a4fa"
+      },
+      {
+        "title": "La Radio de la Asamblea Nacional",
+        "tvg_id": "",
+        "kind": "live",
+        "logo": "https://emisoras.ec/og/station/52845?v=6ac7be510acc",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+          "Referer": "https://emisoras.ec/"
+        },
+        "ref": "https://urbanafm.makrodigital.com/stream/urbanafm",
+        "id": "rad-8f0158944fe9cb5d"
       },
       {
         "title": "Melodía FM",
@@ -1044,8 +991,20 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-179.surfernetwork.com/krvmuqm2xkguv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJrcnZtdXFtMnhrZ3V2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ikd1NGhYOVZBVFZlYUE1TkdzZnV0N0EiLCJpYXQiOjE3OTc1MjEwMDgsImV4cCI6MTc5NzUyMTA2OH0.vEztJNMWB7stxoBMDsf9F5PzdW6IQrzAJhYz_717tCg",
-        "id": "rad-83ad239568660cfc"
+        "ref": "https://stream.zeno.fm/krvmuqm2xkguv",
+        "id": "rad-9f96e1d85a96010b"
+      },
+      {
+        "title": "Pública FM",
+        "tvg_id": "",
+        "kind": "live",
+        "logo": "https://emisoras.ec/og/station/27283?v=10b87d7d9ad1",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+          "Referer": "https://emisoras.ec/"
+        },
+        "ref": "https://comep.radioca.st/stream",
+        "id": "rad-4b16b8b83183b1b0"
       },
       {
         "title": "Radio Alegría 98.5 FM",
@@ -1192,6 +1151,18 @@
         "id": "rad-e606a9506e8a35fe"
       },
       {
+        "title": "Radio Diblu",
+        "tvg_id": "",
+        "kind": "live",
+        "logo": "https://emisoras.ec/og/station/27232?v=4c7b8194b11f",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+          "Referer": "https://emisoras.ec/"
+        },
+        "ref": "https://streamingecuador.net:9002/stream",
+        "id": "rad-007bff5ceb7f8a22"
+      },
+      {
         "title": "Radio Dorado Deportes",
         "tvg_id": "",
         "kind": "live",
@@ -1212,8 +1183,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-175.surfernetwork.com/xeqh3c92dm8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ4ZXFoM2M5MmRtOHV2IiwiaG9zdCI6InN0cmVhbS0xNzUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjV6U2E4WVZ2U3VxY0h1LXRUOUV3MHciLCJpYXQiOjE3OTc1MjEwMDcsImV4cCI6MTc5NzUyMTA2N30.ZUofcd5AhcmBpWVn7pzlOhhFqB6V37OvvFle2ppYkgk",
-        "id": "rad-19d628e0bef41f85"
+        "ref": "https://stream.zeno.fm/xeqh3c92dm8uv",
+        "id": "rad-44690fd64a86f2e2"
       },
       {
         "title": "Radio La Voz del Santuario",
@@ -1240,10 +1211,22 @@
         "id": "rad-30a947da999d0f7d"
       },
       {
+        "title": "Radio María Ecuador",
+        "tvg_id": "",
+        "kind": "live",
+        "logo": "https://emisoras.ec/og/station/27437?v=d078e6496fdd",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+          "Referer": "https://emisoras.ec/"
+        },
+        "ref": "https://dreamsiteradiocp4.com/proxy/rmequador2?mp=%2Fstream",
+        "id": "rad-422a9f23a1a09a9e"
+      },
+      {
         "title": "Radio Mera",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/110816?v=ed7c08f04450",
+        "logo": "https://emisoras.ec/og/station/110816?v=d5ffbce8c31c",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -1255,13 +1238,25 @@
         "title": "Radio Nueva Revelación 102.5 FM",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/63471?v=407a250776a8",
+        "logo": "https://emisoras.ec/og/station/63471?v=6779da8eb5a9",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
         "ref": "http://ecuamedios.net:8040/stream",
         "id": "rad-a461ea342804fe32"
+      },
+      {
+        "title": "Radio Olímpica",
+        "tvg_id": "",
+        "kind": "live",
+        "logo": "https://emisoras.ec/og/station/27412?v=af44448c9c8f",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+          "Referer": "https://emisoras.ec/"
+        },
+        "ref": "https://canelaradio.makrodigital.com/stream/canelaradiomacas",
+        "id": "rad-39a9f1f08a2347f8"
       },
       {
         "title": "Radio Panamericana Tu Pana",
@@ -1272,20 +1267,20 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://urbanafm.makrodigital.com/stream/urbanafm",
-        "id": "rad-8f0158944fe9cb5d"
+        "ref": "https://canelaradio.makrodigital.com/stream/canelaradioguayaquil",
+        "id": "rad-1bdee9eec6c52522"
       },
       {
         "title": "Radio Paz y Bien",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/63476?v=e5c94ed24c9b",
+        "logo": "https://emisoras.ec/og/station/63476?v=e52f032c327e",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://s7.myradiostream.com:59906/listen.mp3?nocache=1797520989",
-        "id": "rad-31d4b6734bb7cd2d"
+        "ref": "https://s7.myradiostream.com/59906/listen.mp3",
+        "id": "rad-8e53f0db402bab76"
       },
       {
         "title": "Radio Primicias de la Cultura",
@@ -1310,6 +1305,18 @@
         },
         "ref": "https://radio.kapchosting.com/8106/stream",
         "id": "rad-86f98d7d30a05116"
+      },
+      {
+        "title": "Radio Tricolor FM",
+        "tvg_id": "",
+        "kind": "live",
+        "logo": "https://emisoras.ec/og/station/27262?v=fb40a43d3f0b",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+          "Referer": "https://emisoras.ec/"
+        },
+        "ref": "http://server.efrasystem.com:7086/stream",
+        "id": "rad-d2a020c7322a3d83"
       },
       {
         "title": "Radio Turbo FM",
@@ -1348,6 +1355,18 @@
         "id": "rad-d7121ad7a3e7be1e"
       },
       {
+        "title": "Radio Zaracay",
+        "tvg_id": "",
+        "kind": "live",
+        "logo": "https://emisoras.ec/og/station/27249?v=8a524603d955",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+          "Referer": "https://emisoras.ec/"
+        },
+        "ref": "https://stream.zeno.fm/as3xhhc0ts8uv",
+        "id": "rad-eae4c92926c7ebe6"
+      },
+      {
         "title": "radiotvpj",
         "tvg_id": "",
         "kind": "live",
@@ -1356,8 +1375,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-176.surfernetwork.com/bf7zwpqu01zuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJiZjd6d3BxdTAxenV2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkhLazdSR09LVF9DbVBoUUpmUnBVSkEiLCJpYXQiOjE3OTc1MjEwMjYsImV4cCI6MTc5NzUyMTA4Nn0.SQ5E9HMBnXGr9Y82gvYiYfSYSkXzk94CB1YmqkAV3vE",
-        "id": "rad-a6f51ee763457686"
+        "ref": "https://stream.zeno.fm/bf7zwpqu01zuv",
+        "id": "rad-e9be7f11c8ca671a"
       },
       {
         "title": "RCS. Tungurahua",
@@ -1368,8 +1387,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-281.surfernetwork.com/n5b1na9v438uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJuNWIxbmE5djQzOHV2IiwiaG9zdCI6InN0cmVhbS0yODEuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkF4SXg2TDRpUWtDNlJqendXMjduc3ciLCJpYXQiOjE3OTc1MjEwMjUsImV4cCI6MTc5NzUyMTA4NX0.DbO9sHSiAymR2kx6AhM1KOkg7ReXTKlFXmtfLjp5W-k",
-        "id": "rad-becaa11d0314938a"
+        "ref": "https://stream.zeno.fm/n5b1na9v438uv",
+        "id": "rad-fc727f4eb832dcfd"
       },
       {
         "title": "Retro 66",
@@ -1380,8 +1399,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-179.surfernetwork.com/h3rykdrqmrhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJoM3J5a2RycW1yaHZ2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjFPbEt6aE5rUi15NjdLRTB4Wm1EbUEiLCJpYXQiOjE3OTc1MjA5OTQsImV4cCI6MTc5NzUyMTA1NH0.vvbZ0uwItFCoKnUYg4KEBDEw3l44YZ4ndU3R1AONN7g",
-        "id": "rad-c1466e5fd47de867"
+        "ref": "https://stream.zeno.fm/h3rykdrqmrhvv",
+        "id": "rad-4941d201ea74ed4c"
       },
       {
         "title": "Retumba FM",
@@ -1420,6 +1439,18 @@
         "id": "rad-956f5295ae87e09d"
       },
       {
+        "title": "Stereo Fiesta",
+        "tvg_id": "",
+        "kind": "live",
+        "logo": "https://emisoras.ec/og/station/27339?v=1faf6b1c7e2e",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+          "Referer": "https://emisoras.ec/"
+        },
+        "ref": "https://rr5100.globalhost1.com/8178/stream",
+        "id": "rad-59524dd06e8677b7"
+      },
+      {
         "title": "UTC Radio FM",
         "tvg_id": "",
         "kind": "live",
@@ -1428,8 +1459,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://rr5100.globalhost1.com/8156/stream",
-        "id": "rad-fee808c60f82abc5"
+        "ref": "https://stream.zeno.fm/jwci6c8jb5qtv",
+        "id": "rad-5d579de5742b0e3d"
       },
       {
         "title": "UTC Radio On Line",
@@ -1440,8 +1471,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-177.surfernetwork.com/jwci6c8jb5qtv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJqd2NpNmM4amI1cXR2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Im5feHlRN2gyVHhxZjF1a2tlOVM0cWciLCJpYXQiOjE3OTc1MjEwMjYsImV4cCI6MTc5NzUyMTA4Nn0.ezUijVm0oKiP051KgFXoXy43S6PpEuo5a_WcfIWW7f4",
-        "id": "rad-a206f33f44be9502"
+        "ref": "https://stream.zeno.fm/jwci6c8jb5qtv",
+        "id": "rad-5d579de5742b0e3d"
       },
       {
         "title": "Visión Andina Rimay",
@@ -1474,16 +1505,28 @@
     "title": "Guayas (Radios)",
     "items": [
       {
-        "title": "Akari Radio",
+        "title": "96.9 Más Candela",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27351?v=2c52f7ce61f0",
+        "logo": "https://emisoras.ec/og/station/81634?v=e44a1e40bc5e",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-179.surfernetwork.com/ea5rg0gq4e3tv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJlYTVyZzBncTRlM3R2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InRpVWdxckRiVGFHbWNmcGlnWFdkb3ciLCJpYXQiOjE3OTc1MjEwMjAsImV4cCI6MTc5NzUyMTA4MH0.6pJ0rU0Ie4jvu9waZIt9zCAJ6kqIZ7tbkDmqHbY7slc",
-        "id": "rad-435c86b40c652b52"
+        "ref": "https://stream.fluxcast.es/listen/mascandelafm/radio.mp3",
+        "id": "rad-cfbdbe17523cc31c"
+      },
+      {
+        "title": "Akari Radio",
+        "tvg_id": "",
+        "kind": "live",
+        "logo": "https://emisoras.ec/og/station/27351?v=30f0db9b8108",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+          "Referer": "https://emisoras.ec/"
+        },
+        "ref": "https://stream.zeno.fm/ea5rg0gq4e3tv",
+        "id": "rad-e9f1ca1ecc14a68e"
       },
       {
         "title": "Amena Radio",
@@ -1496,6 +1539,30 @@
         },
         "ref": "https://imperial.com.es:8010/stream",
         "id": "rad-a5f503a85e2e9785"
+      },
+      {
+        "title": "ARMÓNICA FM",
+        "tvg_id": "",
+        "kind": "live",
+        "logo": "https://emisoras.ec/og/station/27533?v=e3e8b3cefa3c",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+          "Referer": "https://emisoras.ec/"
+        },
+        "ref": "https://armonicafm.makrodigital.com:9570/stream",
+        "id": "rad-d88400c2ab6690cc"
+      },
+      {
+        "title": "BBN Radio",
+        "tvg_id": "",
+        "kind": "live",
+        "logo": "https://emisoras.ec/og/station/27347?v=28bcea4a1bd6",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+          "Referer": "https://emisoras.ec/"
+        },
+        "ref": "https://urbanafm.makrodigital.com/stream/urbanafm",
+        "id": "rad-8f0158944fe9cb5d"
       },
       {
         "title": "Bellísima 100.1 FM",
@@ -1518,8 +1585,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-175.surfernetwork.com/srh3n0wmeg8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJzcmgzbjB3bWVnOHV2IiwiaG9zdCI6InN0cmVhbS0xNzUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Im9MU3RXUGFyU05TZUdjb280Q2lTdEEiLCJpYXQiOjE3OTc1MjEwMDcsImV4cCI6MTc5NzUyMTA2N30.vRoj3cqadIjRR3nWcpQVkzxXkJVM571DCwzs4vbg4BM",
-        "id": "rad-ddcf9a3cadf543f0"
+        "ref": "https://stream.zeno.fm/srh3n0wmeg8uv",
+        "id": "rad-675d6093c4db6e25"
       },
       {
         "title": "Christmas Akari Radio",
@@ -1530,8 +1597,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-176.surfernetwork.com/k10uzidn8revv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJrMTB1emlkbjhyZXZ2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkFKN1pQMEU3VHp5Z19LcVEwV21mN2ciLCJpYXQiOjE3OTc1MjEwMTUsImV4cCI6MTc5NzUyMTA3NX0.VStnTk4mHre_hxghfmnZXRyLvMp0Aq_UFqdx95i_d1I",
-        "id": "rad-be7b3050302bc5c5"
+        "ref": "https://stream.zeno.fm/k10uzidn8revv",
+        "id": "rad-a8829ce6ba0e0882"
       },
       {
         "title": "Colegasec",
@@ -1566,8 +1633,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-178.surfernetwork.com/fdpxsrv1kwzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJmZHB4c3J2MWt3enV2IiwiaG9zdCI6InN0cmVhbS0xNzguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImNGRU9iSkZJUjJpR0NBamszS3BZdkEiLCJpYXQiOjE3OTc1MjA5OTMsImV4cCI6MTc5NzUyMTA1M30.XtzS25tkzfSFQELjvHWSRn_QtEnB-TcrK3YIe-m-C4s",
-        "id": "rad-2e1b6e69dc686576"
+        "ref": "https://stream.zeno.fm/fdpxsrv1kwzuv",
+        "id": "rad-f026987f3ecc6cf6"
       },
       {
         "title": "Ecuador En Directo",
@@ -1578,8 +1645,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-176.surfernetwork.com/yswc03rz668uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ5c3djMDNyejY2OHV2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IklJMkpkTlBtVGpHclROWnNfV0JhQXciLCJpYXQiOjE3OTc1MjEwMTAsImV4cCI6MTc5NzUyMTA3MH0.wumxIXbxV0lTiUv3aG5IfsOEE6ndx_pTf80bnbFIvL8",
-        "id": "rad-53049a1338ba3b87"
+        "ref": "https://stream.zeno.fm/yswc03rz668uv",
+        "id": "rad-5220957eb6d67063"
       },
       {
         "title": "Epicentro Salsa Radio",
@@ -1590,8 +1657,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-285.surfernetwork.com/ecswx3grxmruv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJlY3N3eDNncnhtcnV2IiwiaG9zdCI6InN0cmVhbS0yODUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IlRfRy1GSDRIU2hTVHhGNnBOWWx5ZWciLCJpYXQiOjE3OTc1MjEwMDAsImV4cCI6MTc5NzUyMTA2MH0.wHreyD8HjXsamaALLKtcgFazqBQ-T79tpfI3dwjdpHM",
-        "id": "rad-6de0a67c4aff49d7"
+        "ref": "https://stream.zeno.fm/ecswx3grxmruv",
+        "id": "rad-a6e502832b6abfc4"
       },
       {
         "title": "EVAFM",
@@ -1604,6 +1671,18 @@
         },
         "ref": "https://easradioserver.com/radio/8000/evafm",
         "id": "rad-0a8af616d7be159e"
+      },
+      {
+        "title": "Fabu 105.7",
+        "tvg_id": "",
+        "kind": "live",
+        "logo": "https://emisoras.ec/og/station/27271?v=54e1508d2bfe",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+          "Referer": "https://emisoras.ec/"
+        },
+        "ref": "https://ddycmnicl95kp.cloudfront.net/live/4dbbgljq5vjv/master.m3u8",
+        "id": "rad-f71d6ac18ce78f0d"
       },
       {
         "title": "FenixMar Radio",
@@ -1633,13 +1712,13 @@
         "title": "Huellas De Fe",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/89863?v=6a747d73ef97",
+        "logo": "https://emisoras.ec/og/station/89863?v=526b2868a96a",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-175.surfernetwork.com/t8pvdbgntltuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ0OHB2ZGJnbnRsdHV2IiwiaG9zdCI6InN0cmVhbS0xNzUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjNuRjNaSVRXUzlHcW9RS1dxYVZDTGciLCJpYXQiOjE3OTc1MjEwMTYsImV4cCI6MTc5NzUyMTA3Nn0.BvbUzOZTvKhINJiM2L_K4tIr21p2Zi2gnHDkNiWh08I",
-        "id": "rad-c52032557b40286e"
+        "ref": "https://stream.zeno.fm/t8pvdbgntltuv",
+        "id": "rad-6d570b0ad1a64f42"
       },
       {
         "title": "Infinito Music Radio",
@@ -1650,8 +1729,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-283.surfernetwork.com/avw5wh3vphruv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJhdnc1d2gzdnBocnV2IiwiaG9zdCI6InN0cmVhbS0yODMuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImlJREIwMlVBVGNpZmEyM1U3OWdJc2ciLCJpYXQiOjE3OTc1MjEwMDIsImV4cCI6MTc5NzUyMTA2Mn0.m5R9BKrXmyJa-UO1BgERR9BurablnFL9uKzhBZ0P4cI",
-        "id": "rad-3a3abe7fcc66a973"
+        "ref": "https://stream.zeno.fm/avw5wh3vphruv",
+        "id": "rad-196702a5cabef741"
       },
       {
         "title": "Jolubur Radio Stereo",
@@ -1686,8 +1765,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://tuneinradi.online:8110/radio.mp3?mp=/stream",
-        "id": "rad-c71317768677c058"
+        "ref": "https://tuneinradi.online:8110/radio.mp3?mp=%2Fstream",
+        "id": "rad-1a531c8a82c7db46"
       },
       {
         "title": "La Otra Guayaquil 94.9 FM",
@@ -1729,7 +1808,7 @@
         "title": "La Senda de la Vida",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27234?v=9d563c8cfb9f",
+        "logo": "https://emisoras.ec/og/station/27234?v=423b5897f657",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -1746,8 +1825,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-175.surfernetwork.com/rpcvrn769e9uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJycGN2cm43NjllOXV2IiwiaG9zdCI6InN0cmVhbS0xNzUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkxkOXpQMGVSVG82VzE4R2otWVhYNkEiLCJpYXQiOjE3OTc1MjEwMjIsImV4cCI6MTc5NzUyMTA4Mn0.mBCBZ8B838CXSCfAc7UpB0w96VZOijMO6lVHKgyaRX0",
-        "id": "rad-da787a05a5fa08d6"
+        "ref": "https://stream.zeno.fm/jlqwtindgvxuv",
+        "id": "rad-7ead0018470bae06"
       },
       {
         "title": "La Voz del Triunfo",
@@ -1762,10 +1841,22 @@
         "id": "rad-e1cf60fc700e67a0"
       },
       {
+        "title": "Mach Deportes",
+        "tvg_id": "",
+        "kind": "live",
+        "logo": "https://emisoras.ec/og/station/27284?v=e7432d113317",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+          "Referer": "https://emisoras.ec/"
+        },
+        "ref": "https://streamingecuador.net:9170/stream",
+        "id": "rad-8af33a7ed595b1ed"
+      },
+      {
         "title": "MAS RADIO",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27563?v=de7081a7d47b",
+        "logo": "https://emisoras.ec/og/station/27563?v=5211695e76a5",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -1782,8 +1873,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://canelaradio.makrodigital.com/stream/canelaradioguayaquil",
-        "id": "rad-1bdee9eec6c52522"
+        "ref": "https://stream.zeno.fm/7x9ku4tq07zuv",
+        "id": "rad-89f2e34b89ac257a"
       },
       {
         "title": "Memory Radio Love",
@@ -1794,8 +1885,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-282.surfernetwork.com/cr5yykw9ed0uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJjcjV5eWt3OWVkMHV2IiwiaG9zdCI6InN0cmVhbS0yODIuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjEydmo3UGZYUTN1MDF6RnNueDNsN3ciLCJpYXQiOjE3OTc1MjA5ODYsImV4cCI6MTc5NzUyMTA0Nn0.0QENPuBYGM8bfwQb0ysCBxv8xeTQHdvCUSJrCTKMtK0",
-        "id": "rad-d3ba9931fb987de7"
+        "ref": "https://stream.zeno.fm/cr5yykw9ed0uv",
+        "id": "rad-1fa9fd55010e4c38"
       },
       {
         "title": "Palabra Divina",
@@ -1806,8 +1897,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://canelaradio.makrodigital.com/stream/canelaradioguayaquil",
-        "id": "rad-1bdee9eec6c52522"
+        "ref": "https://stream.zeno.fm/n0vtumrdnkhvv",
+        "id": "rad-d5a46ce08ddf5d4b"
       },
       {
         "title": "Pirata Radio FM 100.9",
@@ -1849,7 +1940,7 @@
         "title": "Radio Alfa",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27257?v=574322fa78c6",
+        "logo": "https://emisoras.ec/og/station/27257?v=2c34b65292f3",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -1902,8 +1993,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-175.surfernetwork.com/v72pumfyxvqvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ2NzJwdW1meXh2cXZ2IiwiaG9zdCI6InN0cmVhbS0xNzUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Imdnc3BUSDBXUTV1bFhNNDdSODlCc3ciLCJpYXQiOjE3OTc1MjEwMDIsImV4cCI6MTc5NzUyMTA2Mn0.X8bYaLCMSwkH9HNvNGpXKHvVjNB3kGJfFh7VgRzEmWk",
-        "id": "rad-a15ceac6372b6b0f"
+        "ref": "https://stream.zeno.fm/v72pumfyxvqvv",
+        "id": "rad-d43db5a5001214f9"
       },
       {
         "title": "Radio Canela Guayaquil",
@@ -1938,8 +2029,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://canelaradio.makrodigital.com/stream/canelaradioguayaquil",
-        "id": "rad-1bdee9eec6c52522"
+        "ref": "https://videostreampro.gethostmonkey.com/LiveApp/streams/radiocentro.m3u8",
+        "id": "rad-a4f389fa29be9b31"
       },
       {
         "title": "Radio City",
@@ -1957,7 +2048,7 @@
         "title": "Radio Comunidad Católica Los Amigos de Jesus",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27420?v=a39abcf9b83b",
+        "logo": "https://emisoras.ec/og/station/27420?v=44864142b673",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -1986,8 +2077,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-285.surfernetwork.com/9b9ebgsxcfhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI5YjllYmdzeGNmaHZ2IiwiaG9zdCI6InN0cmVhbS0yODUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjRPQUdtVU9iUnE2LXNRTUE1TlZIdWciLCJpYXQiOjE3OTc1MjA5ODMsImV4cCI6MTc5NzUyMTA0M30.zGHdA2gsYAjh-WQahBKX4cqjt2QxX5cAB-BaR3J30QI",
-        "id": "rad-c11c9fc310fea5b9"
+        "ref": "https://stream.zeno.fm/9b9ebgsxcfhvv",
+        "id": "rad-d253c47142393016"
       },
       {
         "title": "Radio Cánticos Espirituales",
@@ -1998,20 +2089,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-287.surfernetwork.com/76rtyaezvvduv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI3NnJ0eWFlenZ2ZHV2IiwiaG9zdCI6InN0cmVhbS0yODcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjQwclkwUmFxUkh1TmhiRXN0b3VSZHciLCJpYXQiOjE3OTc1MjEwMTEsImV4cCI6MTc5NzUyMTA3MX0.GpVjRbX_RGaSL8LZXIMNsngeUyBxnvE5IHa-maGkr6Q",
-        "id": "rad-96a9845362f54433"
-      },
-      {
-        "title": "Radio Diblu",
-        "tvg_id": "",
-        "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27232?v=4c7b8194b11f",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-          "Referer": "https://emisoras.ec/"
-        },
-        "ref": "https://streamingecuador.net:9002/stream",
-        "id": "rad-007bff5ceb7f8a22"
+        "ref": "https://stream.zeno.fm/76rtyaezvvduv",
+        "id": "rad-22a2ec905b9b0636"
       },
       {
         "title": "Radio Digital Ecuador",
@@ -2022,8 +2101,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-179.surfernetwork.com/ed7k8qs1a5zuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJlZDdrOHFzMWE1enV2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ik9iMlpuNEtmUko2elB6eW1JdGRmNlEiLCJpYXQiOjE3OTc1MjEwMDksImV4cCI6MTc5NzUyMTA2OX0.cydTnHQr_6h4zxP1EHx3RDUcj_qdIfcn4-SqSOeIhL4",
-        "id": "rad-5cf62ad6b074b0e1"
+        "ref": "https://stream.zeno.fm/ed7k8qs1a5zuv",
+        "id": "rad-e630d78b1705a017"
       },
       {
         "title": "Radio Disney Ecuador",
@@ -2034,8 +2113,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://26573.live.streamtheworld.com:443/DISNEY_ECU_GY_SC",
-        "id": "rad-6299ac139d5a6876"
+        "ref": "https://playerservices.streamtheworld.com/api/livestream-redirect/DISNEY_ECU_GY_SC",
+        "id": "rad-ec1db28d0730a131"
       },
       {
         "title": "Radio Ecos de Naranjito",
@@ -2046,8 +2125,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-176.surfernetwork.com/uzbw49qeqm0uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ1emJ3NDlxZXFtMHV2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InpPMzlTUDFTU3RPU3FWR2xnUklIMEEiLCJpYXQiOjE3OTc1MjEwMTIsImV4cCI6MTc5NzUyMTA3Mn0.EKsbR_VNIrZAph2WSjawnPr2t1sJuZOScSCW6-BTJZs",
-        "id": "rad-09254164f2fb00e2"
+        "ref": "https://stream.zeno.fm/uzbw49qeqm0uv",
+        "id": "rad-4f69212b912c6b64"
       },
       {
         "title": "Radio Ecuantena",
@@ -2082,8 +2161,20 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-285.surfernetwork.com/v3ehygw5atzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ2M2VoeWd3NWF0enV2IiwiaG9zdCI6InN0cmVhbS0yODUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ijc0bGZEOFkwUVh5UUNUdEl3TGJodkEiLCJpYXQiOjE3OTc1MjEwMTUsImV4cCI6MTc5NzUyMTA3NX0.NhLgYL9FUAe_pOpshb6-S634QbzlWPpx74dvEyFf4BU",
-        "id": "rad-fef04a5efef498f0"
+        "ref": "https://stream.zeno.fm/v3ehygw5atzuv",
+        "id": "rad-16909fbbe4d30828"
+      },
+      {
+        "title": "Radio Estrella 92.1 FM",
+        "tvg_id": "",
+        "kind": "live",
+        "logo": "https://emisoras.ec/og/station/27336?v=9400519cb42d",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+          "Referer": "https://emisoras.ec/"
+        },
+        "ref": "https://cast5.my-control-panel.com/proxy/estrella/stream",
+        "id": "rad-f6c1387470001a5a"
       },
       {
         "title": "Radio Face Ecuador",
@@ -2094,14 +2185,14 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-178.surfernetwork.com/u2mksfkpa2zuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ1Mm1rc2ZrcGEyenV2IiwiaG9zdCI6InN0cmVhbS0xNzguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkdvckJubmNpU1JDaS04VGhzWDlkQ2ciLCJpYXQiOjE3OTc1MjA5OTMsImV4cCI6MTc5NzUyMTA1M30.VS1ENHVWvTRVRiKM88GFEOTv3AgvaG6ZkXMENXYoFIo",
-        "id": "rad-70183b89885e10b8"
+        "ref": "https://stream.zeno.fm/u2mksfkpa2zuv",
+        "id": "rad-b21248c6c7777720"
       },
       {
         "title": "Radio Filadelfia",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27544?v=86b571cf0f0b",
+        "logo": "https://emisoras.ec/og/station/27544?v=9b42c5f71ce7",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -2113,7 +2204,7 @@
         "title": "Radio Forever 92.5 FM",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27270?v=3631d2aa6cf9",
+        "logo": "https://emisoras.ec/og/station/27270?v=28e166fdca17",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -2142,8 +2233,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://canelaradio.makrodigital.com/stream/canelaradioguayaquil",
-        "id": "rad-1bdee9eec6c52522"
+        "ref": "https://stream.zeno.fm/p6catvrks68uv",
+        "id": "rad-ba1eada1d0b2ff1e"
       },
       {
         "title": "Radio Galaxia",
@@ -2173,7 +2264,7 @@
         "title": "Radio HCJB2",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27223?v=41ad0ff7a418",
+        "logo": "https://emisoras.ec/og/station/27223?v=6e7a8e7566de",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -2209,13 +2300,13 @@
         "title": "Radio Jesús Fuente de Vida",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27435?v=253b5fd6a3fe",
+        "logo": "https://emisoras.ec/og/station/27435?v=96e4f90c3fce",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-175.surfernetwork.com/0e1qunxd9zquv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIwZTFxdW54ZDl6cXV2IiwiaG9zdCI6InN0cmVhbS0xNzUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Il9tQWRxMzJ6UmMtbFF5dXRtNTJtTVEiLCJpYXQiOjE3OTc1MjA5OTYsImV4cCI6MTc5NzUyMTA1Nn0.QQVYa0aOYlw45aZW8ZHwcwK3C95ugJRhpWKk_98odoo",
-        "id": "rad-1335463fa9c1486c"
+        "ref": "https://stream.zeno.fm/0e1qunxd9zquv",
+        "id": "rad-d92dde2bbabf90a9"
       },
       {
         "title": "Radio La Bodega FM",
@@ -2226,8 +2317,20 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://canelaradio.makrodigital.com/stream/canelaradioguayaquil",
-        "id": "rad-1bdee9eec6c52522"
+        "ref": "https://stream.zeno.fm/uc4xpg2dwzzuv",
+        "id": "rad-50c597859c94b3cb"
+      },
+      {
+        "title": "Radio La Metro Stereo",
+        "tvg_id": "",
+        "kind": "live",
+        "logo": "https://emisoras.ec/og/station/27274?v=2732019a9d3c",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+          "Referer": "https://emisoras.ec/"
+        },
+        "ref": "https://ddycmnicl95kp.cloudfront.net/live/5atd83cxm3is/master.m3u8",
+        "id": "rad-1487a608616bb9a0"
       },
       {
         "title": "Radio La Mia Stereo Online",
@@ -2250,8 +2353,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-177.surfernetwork.com/90arhm6f7yzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI5MGFyaG02Zjd5enV2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjVtTnJrcHBPUkgyNGktVEh0VGRvaXciLCJpYXQiOjE3OTc1MjA5ODEsImV4cCI6MTc5NzUyMTA0MX0.bX8Ykkhiyw0tsLYi0HubVfuX3qk3wy1yNklivDB4rz4",
-        "id": "rad-01363613c9ae65ce"
+        "ref": "https://stream.zeno.fm/90arhm6f7yzuv",
+        "id": "rad-24e31272957decd3"
       },
       {
         "title": "Radio LA TUYA",
@@ -2274,8 +2377,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-175.surfernetwork.com/rpcvrn769e9uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJycGN2cm43NjllOXV2IiwiaG9zdCI6InN0cmVhbS0xNzUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IlV6WjlfYkU1VGtDYUllNmNfQWdmT0EiLCJpYXQiOjE3OTc1MjA5ODYsImV4cCI6MTc5NzUyMTA0Nn0.w97_x_NsSfcLWpeLmYr4zBl7M5u5vufENP1LpSOM8DM",
-        "id": "rad-a2bf0e4f3e5fb0ed"
+        "ref": "https://stream.zeno.fm/rpcvrn769e9uv",
+        "id": "rad-ef19ca40f20e18f7"
       },
       {
         "title": "Radio La Verídica",
@@ -2293,7 +2396,7 @@
         "title": "Radio La Voz de María",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/52840?v=d8894633e7c5",
+        "logo": "https://emisoras.ec/og/station/52840?v=5c35d5767c0f",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -2305,7 +2408,7 @@
         "title": "Radio La Voz de Milagro",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27381?v=6fce9297db9d",
+        "logo": "https://emisoras.ec/og/station/27381?v=af3dd388ee94",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -2341,7 +2444,7 @@
         "title": "Radio Mágica 87.7",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27235?v=ac6fe735e516",
+        "logo": "https://emisoras.ec/og/station/27235?v=fbb8db9ea8df",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -2377,13 +2480,13 @@
         "title": "Radio Onda Positiva 94.1 FM",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27230?v=2a7223f56c9b",
+        "logo": "https://emisoras.ec/og/station/27230?v=c888975c3816",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://streamingecuador.com:9410/stream",
-        "id": "rad-511df23389ee95a2"
+        "ref": "https://canelaradio.makrodigital.com/stream/canelaradioguayaquil",
+        "id": "rad-1bdee9eec6c52522"
       },
       {
         "title": "Radio Onda Samborondeña",
@@ -2394,8 +2497,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://a2.asurahosting.com:6490/radio.mp3",
-        "id": "rad-31cf9565f786943a"
+        "ref": "https://stream.zeno.fm/sm6roxqiqwxvv",
+        "id": "rad-9fb83d6eff6c19fa"
       },
       {
         "title": "Radio Pacífico Online",
@@ -2422,16 +2525,28 @@
         "id": "rad-1bdee9eec6c52522"
       },
       {
-        "title": "Radio Playas Ec",
+        "title": "Radio Platinum",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/63480?v=270846a5677a",
+        "logo": "https://emisoras.ec/og/station/27300?v=8de766ea37b4",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-175.surfernetwork.com/02yguqe8pzzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIwMnlndXFlOHB6enV2IiwiaG9zdCI6InN0cmVhbS0xNzUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IlhIY184QUVUU1U2Wmg1YkppcS03ZWciLCJpYXQiOjE3OTc1MjA5OTIsImV4cCI6MTc5NzUyMTA1Mn0.yfdaS1O99e_6M8gSNuUFh2G1O6xJ1mapmRsYCZqqa_4",
-        "id": "rad-2d20fc209d632448"
+        "ref": "https://streamingecuador.com:8160/radioplatinum",
+        "id": "rad-80191e76ebfc6411"
+      },
+      {
+        "title": "Radio Playas Ec",
+        "tvg_id": "",
+        "kind": "live",
+        "logo": "https://emisoras.ec/og/station/63480?v=4cb1e6c25587",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+          "Referer": "https://emisoras.ec/"
+        },
+        "ref": "https://stream.zeno.fm/02yguqe8pzzuv",
+        "id": "rad-6f8f99cdf8b3b209"
       },
       {
         "title": "Radio Punto Rojo",
@@ -2490,8 +2605,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-179.surfernetwork.com/wahxwkbdaoduv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ3YWh4d2tiZGFvZHV2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkpZYTdfbmxmUV95b2w1RkVONjZDdkEiLCJpYXQiOjE3OTc1MjA5ODUsImV4cCI6MTc5NzUyMTA0NX0.agUf0QSAJ301haYoiTOgWd6qSko-o6CSBAl-kV5gEnw",
-        "id": "rad-d2e16cfcc907b0a3"
+        "ref": "https://stream.zeno.fm/wahxwkbdaoduv",
+        "id": "rad-3fb9aec2add6c7cd"
       },
       {
         "title": "Radio Rumba Network",
@@ -2509,7 +2624,7 @@
         "title": "Radio San Giovani",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/63485?v=2d974ee75573",
+        "logo": "https://emisoras.ec/og/station/63485?v=9081ff08cff4",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -2554,6 +2669,18 @@
         "id": "rad-b0a8f4428e810438"
       },
       {
+        "title": "Radio Sonorama",
+        "tvg_id": "",
+        "kind": "live",
+        "logo": "https://emisoras.ec/og/station/27219?v=caecaa2d90b0",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+          "Referer": "https://emisoras.ec/"
+        },
+        "ref": "https://radio.kapchosting.com/8080/stream",
+        "id": "rad-a94719d807db2f9d"
+      },
+      {
         "title": "Radio Sucre",
         "tvg_id": "",
         "kind": "live",
@@ -2574,8 +2701,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-175.surfernetwork.com/bkn38u8v5s8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJia24zOHU4djVzOHV2IiwiaG9zdCI6InN0cmVhbS0xNzUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InNUT0VOU1Q2VHVXTnB2c2M3ZnhZR1EiLCJpYXQiOjE3OTc1MjEwMDIsImV4cCI6MTc5NzUyMTA2Mn0.Q_m43awrMg2XMsydQ4E52NTs45OHKlAcN36SbjhKPTw",
-        "id": "rad-916ddcfc2632f029"
+        "ref": "https://stream.zeno.fm/bkn38u8v5s8uv",
+        "id": "rad-39e390d98df5407b"
       },
       {
         "title": "Radio Tour Ecuador",
@@ -2653,13 +2780,25 @@
         "title": "Radio Vega Mega 89.5 FM",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/63519?v=af3591d6c5b5",
+        "logo": "https://emisoras.ec/og/station/63519?v=0f3125793d35",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://streamingecuador.com:7006/stream",
-        "id": "rad-805cb0997fe7f678"
+        "ref": "https://radiolavozdemilagro.com/radio",
+        "id": "rad-3b1bb0ed7bb00d18"
+      },
+      {
+        "title": "Radio Vigía FM",
+        "tvg_id": "",
+        "kind": "live",
+        "logo": "https://emisoras.ec/og/station/27529?v=f86467f1294b",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+          "Referer": "https://emisoras.ec/"
+        },
+        "ref": "https://sonicpanel.zonaradio.net/8148/stream",
+        "id": "rad-57a23922dd1d8b9b"
       },
       {
         "title": "Radio Xtrema",
@@ -2677,7 +2816,7 @@
         "title": "Radio Z1",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27285?v=4614340b370c",
+        "logo": "https://emisoras.ec/og/station/27285?v=5b21c3371253",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -2710,6 +2849,18 @@
         "id": "rad-bb2f5ce038529d86"
       },
       {
+        "title": "Radioactiva",
+        "tvg_id": "",
+        "kind": "live",
+        "logo": "https://emisoras.ec/og/station/27585?v=8a7a719786f3",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+          "Referer": "https://emisoras.ec/"
+        },
+        "ref": "https://smartstreamec.com/8006/stream",
+        "id": "rad-22121d8114e07ba2"
+      },
+      {
         "title": "RCS. Guayas",
         "tvg_id": "",
         "kind": "live",
@@ -2718,8 +2869,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-286.surfernetwork.com/75b5ah2v438uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI3NWI1YWgydjQzOHV2IiwiaG9zdCI6InN0cmVhbS0yODYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Im9maUM4UlhFUkNlbHFGcFlYN1lfUHciLCJpYXQiOjE3OTc1MjEwMTIsImV4cCI6MTc5NzUyMTA3Mn0.p69NoB8N_SLgKUneCvu3QPjcq5ddqizi8WHAvHsoL9E",
-        "id": "rad-830aac3502fff3b4"
+        "ref": "https://stream.zeno.fm/75b5ah2v438uv",
+        "id": "rad-4651a5b0bcfb1cf1"
       },
       {
         "title": "RTP 96.5 FM",
@@ -2742,20 +2893,20 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://canelaradio.makrodigital.com/stream/canelaradioguayaquil",
-        "id": "rad-1bdee9eec6c52522"
+        "ref": "https://stream.zeno.fm/nrmwrdmxywzuv",
+        "id": "rad-46b78430355a96e8"
       },
       {
         "title": "SWING RADIOTV",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27460?v=48be2d92847f",
+        "logo": "https://emisoras.ec/og/station/27460?v=fa3212e9ce44",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-179.surfernetwork.com/o20zy28jwrltv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJvMjB6eTI4andybHR2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkNUZlh1WC1DUW82SkNocWJiOEsweHciLCJpYXQiOjE3OTc1MjEwMDcsImV4cCI6MTc5NzUyMTA2N30.PnlChsEc9Li-9melEhBM-UH6GErXIi_DtHv6f5kqFsw",
-        "id": "rad-ad9d0a3bb4e8d5ea"
+        "ref": "https://stream.zeno.fm/o20zy28jwrltv",
+        "id": "rad-c494fec688c93e65"
       },
       {
         "title": "The Kingdom Online Radio",
@@ -2766,20 +2917,20 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-178.surfernetwork.com/wamfd5ybguhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ3YW1mZDV5Ymd1aHZ2IiwiaG9zdCI6InN0cmVhbS0xNzguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImFWMmpHLU5YUWVDRHVGZWsyaXNCNnciLCJpYXQiOjE3OTc1MjEwMTgsImV4cCI6MTc5NzUyMTA3OH0._cuEqI1HOjVErbsgcBFEvlXsWkUhs2sfyMeYdJOyky8",
-        "id": "rad-4a1a554664f983f9"
+        "ref": "https://stream.zeno.fm/wamfd5ybguhvv",
+        "id": "rad-466fec14fd0a9546"
       },
       {
         "title": "Tv Radio Cristiana Fiel",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/55917?v=bdaf19085b7f",
+        "logo": "https://emisoras.ec/og/station/55917?v=4afba0fcce1f",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-291.surfernetwork.com/arra48n9tv8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJhcnJhNDhuOXR2OHV2IiwiaG9zdCI6InN0cmVhbS0yOTEuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjFhSlJZTzFQUm15V3hpS1dyUjZ4SXciLCJpYXQiOjE3OTc1MjEwMDQsImV4cCI6MTc5NzUyMTA2NH0.tkNds98qFHqW-iysCNJC2XO5-S0rXuN-aMKXk9_pN4o",
-        "id": "rad-aafe0a4031d54564"
+        "ref": "https://stream.zeno.fm/arra48n9tv8uv",
+        "id": "rad-b30a205f5167f81e"
       },
       {
         "title": "Unemi Sounds",
@@ -2804,6 +2955,18 @@
         },
         "ref": "https://www.mistr3m.com:2020/stream/unionradio",
         "id": "rad-acbf2b5e7ab04423"
+      },
+      {
+        "title": "Urbana FM",
+        "tvg_id": "",
+        "kind": "live",
+        "logo": "https://emisoras.ec/og/station/27537?v=11634deb39fe",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+          "Referer": "https://emisoras.ec/"
+        },
+        "ref": "https://urbanafm.makrodigital.com/stream/urbanafm",
+        "id": "rad-8f0158944fe9cb5d"
       },
       {
         "title": "WILAR RTV",
@@ -2844,8 +3007,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-289.surfernetwork.com/lfonv1tnignuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJsZm9udjF0bmlnbnV2IiwiaG9zdCI6InN0cmVhbS0yODkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InR0el9XMjdwVDdpTUJlY09LdUtEZmciLCJpYXQiOjE3OTc1MjEwMDYsImV4cCI6MTc5NzUyMTA2Nn0.I0eyRIyVx0eA0JbhCPJ-v4l7MP1s9bi6Uuow4ZyKMU0",
-        "id": "rad-219b3d95ff9d4ff2"
+        "ref": "https://stream.zeno.fm/lfonv1tnignuv",
+        "id": "rad-66fe4db567337ea0"
       },
       {
         "title": "Activate Radio Ec",
@@ -2868,8 +3031,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-178.surfernetwork.com/8cexezyfqgntv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI4Y2V4ZXp5ZnFnbnR2IiwiaG9zdCI6InN0cmVhbS0xNzguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkpNOGxTcjVYU2lXeEJCQUJqWlViNGciLCJpYXQiOjE3OTc1MjA5OTEsImV4cCI6MTc5NzUyMTA1MX0.snEBA4kBKbAyFaqoaz2zRWA0YqkaWO9dV3QESmSYsWI",
-        "id": "rad-3425c4d80f390243"
+        "ref": "https://stream.zeno.fm/8cexezyfqgntv",
+        "id": "rad-7b51bb04a362cee2"
       },
       {
         "title": "Alterground Radio",
@@ -2896,18 +3059,6 @@
         "id": "rad-3270e1cb13c612e4"
       },
       {
-        "title": "ARMÓNICA FM",
-        "tvg_id": "",
-        "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27533?v=e3e8b3cefa3c",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-          "Referer": "https://emisoras.ec/"
-        },
-        "ref": "https://armonicafm.makrodigital.com:9570/stream",
-        "id": "rad-d88400c2ab6690cc"
-      },
-      {
         "title": "Arrieros Radio",
         "tvg_id": "",
         "kind": "live",
@@ -2916,26 +3067,14 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://streamingecuador.net:8035/stream",
-        "id": "rad-c980c7f71fc77045"
-      },
-      {
-        "title": "BBN Radio",
-        "tvg_id": "",
-        "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27347?v=e3b9149bd1ef",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-          "Referer": "https://emisoras.ec/"
-        },
-        "ref": "https://streamingecuador.net:8035/stream",
-        "id": "rad-c980c7f71fc77045"
+        "ref": "https://stream.zeno.fm/x13wkctzmwzuv",
+        "id": "rad-b70231b50970e73e"
       },
       {
         "title": "Be Full Radio",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27422?v=2836a8f5f8bb",
+        "logo": "https://emisoras.ec/og/station/27422?v=8c5bb62623e1",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -2959,7 +3098,7 @@
         "title": "BOOM Comunicación",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/97736?v=a0805db8729a",
+        "logo": "https://emisoras.ec/og/station/97736?v=bee45321872b",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -2971,13 +3110,13 @@
         "title": "Celebra La Vida Radio",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/55918?v=a51986429a81",
+        "logo": "https://emisoras.ec/og/station/55918?v=225547728240",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://radio35.virtualtronics.com/proxy/celebralavida?mp=/stream",
-        "id": "rad-f8e8fdfae9c1f3af"
+        "ref": "https://radio35.virtualtronics.com/proxy/celebralavida?mp=%2Fstream",
+        "id": "rad-d8b558dfc8f52b5e"
       },
       {
         "title": "Chicherito Mix",
@@ -2988,20 +3127,20 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-176.surfernetwork.com/4nvytkag84zuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI0bnZ5dGthZzg0enV2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ilp5QXJtd18tUWJLOURYc0FuLXpwTnciLCJpYXQiOjE3OTc1MjA5OTQsImV4cCI6MTc5NzUyMTA1NH0.YavWLUdwHlyiJEH9hXX5vx0FY3Zxsr1V0G97099KGeo",
-        "id": "rad-d2f2c829084b1ca4"
+        "ref": "https://stream.zeno.fm/4nvytkag84zuv",
+        "id": "rad-9b759c51b797979c"
       },
       {
         "title": "Chiscueth Radio",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/63349?v=df97721746bb",
+        "logo": "https://emisoras.ec/og/station/63349?v=80997a67e6da",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-291.surfernetwork.com/mwgvp8zhvxzvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJtd2d2cDh6aHZ4enZ2IiwiaG9zdCI6InN0cmVhbS0yOTEuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Inlsa3dSYmtBVGxxdkJxclJjaHFJVkEiLCJpYXQiOjE3OTc1MjEwMTIsImV4cCI6MTc5NzUyMTA3Mn0.51iMMD_io0444AKH3-Z1Zd3aAwhzK1s90PxOIZ8FG28",
-        "id": "rad-7eb68c16bc3f5b9a"
+        "ref": "https://stream.zeno.fm/mwgvp8zhvxzvv",
+        "id": "rad-f4c0dc6440df6e8e"
       },
       {
         "title": "Ciberadio",
@@ -3048,8 +3187,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-288.surfernetwork.com/mzn7jz9msiyuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJtem43ano5bXNpeXV2IiwiaG9zdCI6InN0cmVhbS0yODguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IlQzNzkyRHNEVGIyZ0dNa005RFJrSVEiLCJpYXQiOjE3OTc1MjEwMjgsImV4cCI6MTc5NzUyMTA4OH0.YZGqLB3UGf_qu9clj3DxbHqXptKgqUlXZ7_w5Jk-zc8",
-        "id": "rad-30b95bea49bd359d"
+        "ref": "https://stream.zeno.fm/mzn7jz9msiyuv",
+        "id": "rad-79d36d7e8fa4a7d4"
       },
       {
         "title": "Contigo FM",
@@ -3072,20 +3211,20 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://streamingecuador.net:8035/stream",
-        "id": "rad-c980c7f71fc77045"
+        "ref": "https://urbanafm.makrodigital.com/stream/urbanafm",
+        "id": "rad-8f0158944fe9cb5d"
       },
       {
         "title": "De la Cintura pa Abajo Bachata Clasica",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/106432?v=9c2d022da36b",
+        "logo": "https://emisoras.ec/og/station/106432?v=a7990931cf00",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-285.surfernetwork.com/6rytek21fkhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI2cnl0ZWsyMWZraHZ2IiwiaG9zdCI6InN0cmVhbS0yODUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IktjS3NBZzNDUzJtRlVMVFNfalJXLWciLCJpYXQiOjE3OTc1MjEwMDAsImV4cCI6MTc5NzUyMTA2MH0.Qsedkqr00XUwZFWBrys1MuLtnadmwlsiqS-F_q0Uc9s",
-        "id": "rad-46ab7f76c24aec4f"
+        "ref": "https://stream.zeno.fm/6rytek21fkhvv",
+        "id": "rad-f89b527168ba5acc"
       },
       {
         "title": "Ecos de Rumiñahui",
@@ -3132,8 +3271,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://streamingecuador.net:8035/stream",
-        "id": "rad-c980c7f71fc77045"
+        "ref": "https://urbanafm.makrodigital.com/stream/urbanafm",
+        "id": "rad-8f0158944fe9cb5d"
       },
       {
         "title": "Ecuavoley Radio",
@@ -3156,8 +3295,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://streamingecuador.net:8333/radiointipacha",
-        "id": "rad-398baf6883effb37"
+        "ref": "https://stream.zeno.fm/2eyj5m6bxnauv",
+        "id": "rad-59754262ed4b7578"
       },
       {
         "title": "El Virus Musical",
@@ -3168,8 +3307,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-177.surfernetwork.com/uymbha33ya0uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ1eW1iaGEzM3lhMHV2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IklRUU1Ud2lKVFBldTlhc0czWlBJNWciLCJpYXQiOjE3OTc1MjA5OTIsImV4cCI6MTc5NzUyMTA1Mn0.jYDD0OF2Zlkfpnp2DhDI-vRjMPV8-Hh28Z7pi9qdWiU",
-        "id": "rad-990e98756f91dbfe"
+        "ref": "https://stream.zeno.fm/uymbha33ya0uv",
+        "id": "rad-ecfcb716b2b2a8b1"
       },
       {
         "title": "Embalate Radio",
@@ -3192,8 +3331,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-289.surfernetwork.com/nd6bctalciovv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJuZDZiY3RhbGNpb3Z2IiwiaG9zdCI6InN0cmVhbS0yODkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImxKVGRFVmxNUWZPOEdJRG1uY0pwVlEiLCJpYXQiOjE3OTc1MjEwMjYsImV4cCI6MTc5NzUyMTA4Nn0.n5YNsaHs9egCD-xQmPb0q6XcJPO6sOQlKDbqU06GP1Y",
-        "id": "rad-1baf3ca6836b0073"
+        "ref": "https://stream.zeno.fm/nd6bctalciovv",
+        "id": "rad-256c181cdad85e7d"
       },
       {
         "title": "esRadioEcuador",
@@ -3216,8 +3355,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://27353.live.streamtheworld.com:443/ECUADOR_SC",
-        "id": "rad-e24eb4bc7befcac0"
+        "ref": "https://playerservices.streamtheworld.com/api/livestream-redirect/ECUADOR_SC",
+        "id": "rad-017a64989621bed6"
       },
       {
         "title": "Fayals Radio",
@@ -3228,8 +3367,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-176.surfernetwork.com/zfwr6gvbam8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ6ZndyNmd2YmFtOHV2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjdHdkV3bHBCVDhTVzJQTHJmZVcxSHciLCJpYXQiOjE3OTc1MjEwMTAsImV4cCI6MTc5NzUyMTA3MH0.50-e7gB698ejc1Nl72MrWWuAnoT7fwLG1UysVTIqHIQ",
-        "id": "rad-6c7aef81f55f3870"
+        "ref": "https://stream.zeno.fm/zfwr6gvbam8uv",
+        "id": "rad-16cfe6d190ae4df1"
       },
       {
         "title": "FB Radio 105.7",
@@ -3264,8 +3403,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://streamingecuador.net:8035/stream",
-        "id": "rad-c980c7f71fc77045"
+        "ref": "https://urbanafm.makrodigital.com/stream/urbanafm",
+        "id": "rad-8f0158944fe9cb5d"
       },
       {
         "title": "FM Mundo",
@@ -3283,7 +3422,7 @@
         "title": "HCJB",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27245?v=58fd37661c5f",
+        "logo": "https://emisoras.ec/og/station/27245?v=59134283e9ea",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -3295,7 +3434,7 @@
         "title": "HCJB Kichwa",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27526?v=5cbe72898bfd",
+        "logo": "https://emisoras.ec/og/station/27526?v=3c376b557a7f",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -3319,13 +3458,13 @@
         "title": "Ieanjesus",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/55876?v=878b1f6cd8a0",
+        "logo": "https://emisoras.ec/og/station/55876?v=8a39f6db50c7",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://streamingecuador.net:8035/stream",
-        "id": "rad-c980c7f71fc77045"
+        "ref": "https://urbanafm.makrodigital.com/stream/urbanafm",
+        "id": "rad-8f0158944fe9cb5d"
       },
       {
         "title": "Imantag Digital",
@@ -3336,8 +3475,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-178.surfernetwork.com/mlzqhoijbvqvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJtbHpxaG9pamJ2cXZ2IiwiaG9zdCI6InN0cmVhbS0xNzguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjZ2dVAza2JtUWFPMWlSa1VOZGhKV0EiLCJpYXQiOjE3OTc1MjEwMjgsImV4cCI6MTc5NzUyMTA4OH0.QFRsAlJXpwUi8D3b2Td5ff3x1iXWSFzravF0fcf3J50",
-        "id": "rad-579fdf098c793dd9"
+        "ref": "https://stream.zeno.fm/mlzqhoijbvqvv",
+        "id": "rad-39fff1e8fce0ea8f"
       },
       {
         "title": "JATZIRI",
@@ -3348,26 +3487,14 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-179.surfernetwork.com/ugklb5fu9qqtv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ1Z2tsYjVmdTlxcXR2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IlNfODdXRDFQUmFpcUNFOFhuT3ItM3ciLCJpYXQiOjE3OTc1MjEwMjgsImV4cCI6MTc5NzUyMTA4OH0.ka6dYajk9Tuiujy5AfUgVOZN6ovI3OrUEr50XZ7GKaQ",
-        "id": "rad-b754de4a88353e87"
-      },
-      {
-        "title": "JC Radio La Bruja",
-        "tvg_id": "",
-        "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27227?v=89114aa957d8",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-          "Referer": "https://emisoras.ec/"
-        },
-        "ref": "https://s7.yesstreaming.net:8040/stream",
-        "id": "rad-2cdde6214474a4fa"
+        "ref": "https://stream.zeno.fm/ugklb5fu9qqtv",
+        "id": "rad-4697364f75eafff2"
       },
       {
         "title": "JM Radio 88.9 FM",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27292?v=ef1cda0ff21c",
+        "logo": "https://emisoras.ec/og/station/27292?v=10f3c36dbd15",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -3396,8 +3523,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-176.surfernetwork.com/0qpn9hne21zuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIwcXBuOWhuZTIxenV2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjhFOHVrbVFZVGJpZ3ZUUk5RSk01WFEiLCJpYXQiOjE3OTc1MjEwMjEsImV4cCI6MTc5NzUyMTA4MX0.b-hBWbCAdZPw5qf1hQ6iDZCdikQBBY8VxP-uLhqY85Y",
-        "id": "rad-ee63eac7edb7324f"
+        "ref": "https://stream.zeno.fm/0qpn9hne21zuv",
+        "id": "rad-143a49a5169ada47"
       },
       {
         "title": "Jumbo Bachata Radio",
@@ -3408,20 +3535,20 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-177.surfernetwork.com/yvx6k8z94p8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ5dng2azh6OTRwOHV2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Im81b3g1VGV2UzBlNXhDcm5DUlhrcXciLCJpYXQiOjE3OTc1MjA5ODYsImV4cCI6MTc5NzUyMTA0Nn0.rh3uihjDe1rcL67wr1RzBvUVvtpcstRQt7tQfgfQVls",
-        "id": "rad-632843cd3c9ae7df"
+        "ref": "https://stream.zeno.fm/yvx6k8z94p8uv",
+        "id": "rad-e29fc68b201814ab"
       },
       {
         "title": "Jumbo Dance Radio",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/94513?v=003cbfddf87e",
+        "logo": "https://emisoras.ec/og/station/94513?v=112f372de45b",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-179.surfernetwork.com/nc3nsrd4acduv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJuYzNuc3JkNGFjZHV2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ik8zT2tQQ043UVdlUng3XzNvcVFhWUEiLCJpYXQiOjE3OTc1MjEwMDMsImV4cCI6MTc5NzUyMTA2M30.371-hnJt2Pn9TeC0A0gUcpNoQyJL8UufPiH_6rKbd_o",
-        "id": "rad-f68d3b06f0caf817"
+        "ref": "https://stream.zeno.fm/nc3nsrd4acduv",
+        "id": "rad-3c1e8c2c8a802756"
       },
       {
         "title": "Jumbo Office Radio",
@@ -3432,8 +3559,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-176.surfernetwork.com/0haxypg0smzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIwaGF4eXBnMHNtenV2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Imk0VUtCRkZyUTdhTWs4WW5tMFZMcXciLCJpYXQiOjE3OTc1MjEwMTUsImV4cCI6MTc5NzUyMTA3NX0.9HFaTl2QSQlL8osDFWtCkbESvTDt1GubmBbuq1v7Mzg",
-        "id": "rad-eeaaef1acea9777d"
+        "ref": "https://stream.zeno.fm/0haxypg0smzuv",
+        "id": "rad-0217b558ad2e2bd8"
       },
       {
         "title": "Jumbo Retro Radio",
@@ -3444,8 +3571,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-177.surfernetwork.com/ega7rgkjbv9vv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJlZ2E3cmdramJ2OXZ2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImFUc1R3T1F0U29xRnpIM0pNSnRwZWciLCJpYXQiOjE3OTc1MjEwMDQsImV4cCI6MTc5NzUyMTA2NH0.oM3crBJsYunhWAaHmgUzg0cYvH9lkhsnMTbUJAa4Uw0",
-        "id": "rad-c0892579b322fd9f"
+        "ref": "https://stream.zeno.fm/ega7rgkjbv9vv",
+        "id": "rad-d67b301c9d9465a6"
       },
       {
         "title": "Jumbo Salsa Radio",
@@ -3456,32 +3583,32 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-176.surfernetwork.com/1vk3wfcwvs8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIxdmszd2Zjd3ZzOHV2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Im8yamxmbk1KVDl1cjlTekdoTGJtSlEiLCJpYXQiOjE3OTc1MjEwMDEsImV4cCI6MTc5NzUyMTA2MX0.2rAi6_twJHR_BeT0MLnr4YxrcBL6fxTIj2IkEu-0OZ0",
-        "id": "rad-9f5fdba58fac63ed"
+        "ref": "https://stream.zeno.fm/1vk3wfcwvs8uv",
+        "id": "rad-257b6d7a0fae13fc"
       },
       {
         "title": "Jumbo Trance Radio",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/63371?v=896a76cbecd9",
+        "logo": "https://emisoras.ec/og/station/63371?v=74d0b76bc3be",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-175.surfernetwork.com/wgmg8kr5rm0uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ3Z21nOGtyNXJtMHV2IiwiaG9zdCI6InN0cmVhbS0xNzUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ijh6YWVybXZEVGxTdEZFY3lZQUk5SGciLCJpYXQiOjE3OTc1MjEwMTMsImV4cCI6MTc5NzUyMTA3M30.kRrojaKKSMm8WZ2W7GeldpA3mqtZ0TU8hy_mgx5Z9S8",
-        "id": "rad-9e50b35198de6f6f"
+        "ref": "https://stream.zeno.fm/wgmg8kr5rm0uv",
+        "id": "rad-4ef751b94cf6108a"
       },
       {
         "title": "JVA Radio Producciones Online",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/94573?v=5c5259cb91b6",
+        "logo": "https://emisoras.ec/og/station/94573?v=eaa23b4a06b2",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-175.surfernetwork.com/9rw2m1anbm0uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI5cncybTFhbmJtMHV2IiwiaG9zdCI6InN0cmVhbS0xNzUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjhuZ1hfQ0ozUUhhYVZMaEdIYjFFRFEiLCJpYXQiOjE3OTc1MjEwMjUsImV4cCI6MTc5NzUyMTA4NX0.TnH22i7_szHOAvfbM-G--Jbkbja_SUfxWOIS17Czndg",
-        "id": "rad-ac4bf6efed847971"
+        "ref": "https://stream.zeno.fm/9rw2m1anbm0uv",
+        "id": "rad-0459b24731f9aa59"
       },
       {
         "title": "La Bien Buena",
@@ -3492,8 +3619,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-179.surfernetwork.com/mtr6eppumudvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJtdHI2ZXBwdW11ZHZ2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InZ2bGJFX2h0VDZtWmV3VnZ6cWI0V0EiLCJpYXQiOjE3OTc1MjEwMDksImV4cCI6MTc5NzUyMTA2OX0.QJC4Zkyc2htR3b06oQ1594tnY2Kj2J-fjQP4N1w2QII",
-        "id": "rad-97173faaad4bf98f"
+        "ref": "https://stream.zeno.fm/mtr6eppumudvv",
+        "id": "rad-865bcfbf06e022e6"
       },
       {
         "title": "La Del Pueblo Fm",
@@ -3504,8 +3631,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://urbanafm.makrodigital.com/stream/urbanafm",
-        "id": "rad-8f0158944fe9cb5d"
+        "ref": "https://stream.zeno.fm/vvsebmxswhhvv",
+        "id": "rad-b75b88bd5718f118"
       },
       {
         "title": "La Dinastía Radio Online",
@@ -3516,8 +3643,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-176.surfernetwork.com/m77h9frrcv8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJtNzdoOWZycmN2OHV2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Imd0TUNVY1d0UXZxdmYxOFU4UU1uN3ciLCJpYXQiOjE3OTc1MjEwMTcsImV4cCI6MTc5NzUyMTA3N30.lWjC_C7a69_sX7AjiD1jpJ8UDQYRkUK-FgjonJ7q0Uk",
-        "id": "rad-2095fef56dbad8c7"
+        "ref": "https://stream.zeno.fm/m77h9frrcv8uv",
+        "id": "rad-4e2ad08f89054fb3"
       },
       {
         "title": "La Más Querida",
@@ -3535,7 +3662,7 @@
         "title": "La Pipol Online",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/54222?v=bff6b952fe32",
+        "logo": "https://emisoras.ec/og/station/54222?v=1413ff9491f8",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -3556,18 +3683,6 @@
         "id": "rad-b1d985aa4eab3c49"
       },
       {
-        "title": "La Radio de la Asamblea Nacional",
-        "tvg_id": "",
-        "kind": "live",
-        "logo": "https://emisoras.ec/og/station/52845?v=6bec27ea4d87",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-          "Referer": "https://emisoras.ec/"
-        },
-        "ref": "https://streamingecuador.net:8035/stream",
-        "id": "rad-c980c7f71fc77045"
-      },
-      {
         "title": "La Radio Quitus Fm",
         "tvg_id": "",
         "kind": "live",
@@ -3576,8 +3691,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-178.surfernetwork.com/k2he87htfa0uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJrMmhlODdodGZhMHV2IiwiaG9zdCI6InN0cmVhbS0xNzguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjEwc0NfZE1lVFRtVWFMbmpRSDZSekEiLCJpYXQiOjE3OTc1MjEwMTAsImV4cCI6MTc5NzUyMTA3MH0.vDekFAeEEVlAlSYQu9A5YKySy6kfXMeO-G3Wfi8WI00",
-        "id": "rad-8c458a3a044dbf30"
+        "ref": "https://stream.zeno.fm/k2he87htfa0uv",
+        "id": "rad-c5aa722bb7c0a927"
       },
       {
         "title": "La Radio Redonda",
@@ -3612,8 +3727,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-177.surfernetwork.com/f21dc102ququv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJmMjFkYzEwMnF1cXV2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InpYc0kwcC12UjZXanEzMUx2TTlYRGciLCJpYXQiOjE3OTc1MjEwMDEsImV4cCI6MTc5NzUyMTA2MX0.nhf8kJKldhnIyWOWgxVP5ujg4Dz7YJZ-2Zox2zDfPPE",
-        "id": "rad-f92a86796f838dbc"
+        "ref": "https://stream.zeno.fm/f21dc102ququv",
+        "id": "rad-787042ad1c4eda28"
       },
       {
         "title": "La Tuya 1110 AM",
@@ -3636,14 +3751,14 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://streamingecuador.net:8035/stream",
-        "id": "rad-c980c7f71fc77045"
+        "ref": "https://urbanafm.makrodigital.com/stream/urbanafm",
+        "id": "rad-8f0158944fe9cb5d"
       },
       {
         "title": "Librería Espiritual Radio",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/63393?v=6ac9092aae51",
+        "logo": "https://emisoras.ec/og/station/63393?v=a75f0e84f371",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -3667,7 +3782,7 @@
         "title": "LOS40 Ecuador",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27254?v=32a57d486aa2",
+        "logo": "https://emisoras.ec/og/station/27254?v=a89e7a4e0996",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -3676,22 +3791,10 @@
         "id": "rad-cd0e3660f1d3a7ab"
       },
       {
-        "title": "Mach Deportes",
-        "tvg_id": "",
-        "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27284?v=e7432d113317",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-          "Referer": "https://emisoras.ec/"
-        },
-        "ref": "https://streamingecuador.net:9170/stream",
-        "id": "rad-8af33a7ed595b1ed"
-      },
-      {
         "title": "Majestad FM",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27571?v=b09912322f9b",
+        "logo": "https://emisoras.ec/og/station/27571?v=81eef8fc83dc",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -3732,8 +3835,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-287.surfernetwork.com/r013gc5urfhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJyMDEzZ2M1dXJmaHZ2IiwiaG9zdCI6InN0cmVhbS0yODcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InVUWWVtdnZIUkdlMlNxaFRLeDNvQ3ciLCJpYXQiOjE3OTc1MjA5NzcsImV4cCI6MTc5NzUyMTAzN30.JoXPIpwCtvVmnboUa6U6MffDsXYJzyyLcAEEPIibav0",
-        "id": "rad-5d30e982b86abdc1"
+        "ref": "https://stream.zeno.fm/r013gc5urfhvv",
+        "id": "rad-9c11900d8278afc5"
       },
       {
         "title": "MusicArs Classic",
@@ -3744,14 +3847,14 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-281.surfernetwork.com/mrq5vk3hg0quv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJtcnE1dmszaGcwcXV2IiwiaG9zdCI6InN0cmVhbS0yODEuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InAwR3dfclE3VGMteWEzZUZnelNnUWciLCJpYXQiOjE3OTc1MjEwMTksImV4cCI6MTc5NzUyMTA3OX0.1sfW7J5Kr751Y-6CeeXCcA3XoUzPCQShvYcIFgaLlqU",
-        "id": "rad-acd1baf871a9497a"
+        "ref": "https://stream.zeno.fm/mrq5vk3hg0quv",
+        "id": "rad-b0c3c99859e48a22"
       },
       {
         "title": "Nuevo Tiempo Ecuador",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27299?v=c24a46116cd4",
+        "logo": "https://emisoras.ec/og/station/27299?v=34bafb4c45ad",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -3768,20 +3871,20 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-285.surfernetwork.com/9rjpk0brsu9uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI5cmpwazBicnN1OXV2IiwiaG9zdCI6InN0cmVhbS0yODUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ik5PWUU0VldsUXc2QXBSeDdBNHlvcXciLCJpYXQiOjE3OTc1MjEwMjIsImV4cCI6MTc5NzUyMTA4Mn0.iHJgjUJOOJfYx2sFQRilXyAwWNqABDVi5f7KjbW3wvs",
-        "id": "rad-a6afaaa084e0c6cf"
+        "ref": "https://stream.zeno.fm/9rjpk0brsu9uv",
+        "id": "rad-f85f47a7bb7b289c"
       },
       {
         "title": "Onda 8 Ecuador",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27444?v=2a68974dc4d1",
+        "logo": "https://emisoras.ec/og/station/27444?v=5430552778b8",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-178.surfernetwork.com/nw2pv6k9r2zuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJudzJwdjZrOXIyenV2IiwiaG9zdCI6InN0cmVhbS0xNzguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImJHMTc5ZUpDUjg2LTdUcEQ3bkNhQXciLCJpYXQiOjE3OTc1MjEwMTEsImV4cCI6MTc5NzUyMTA3MX0.YdGj7fmJFGTHTJoOq3E2KnlyUgPWkEYcuRdfBvK2_Wc",
-        "id": "rad-053c1a69e5ff19d1"
+        "ref": "https://stream.zeno.fm/nw2pv6k9r2zuv",
+        "id": "rad-cdf3875c544e64e8"
       },
       {
         "title": "Pati Pati Cumbia 24/7",
@@ -3792,8 +3895,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-281.surfernetwork.com/7cm28ptuhxhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI3Y20yOHB0dWh4aHZ2IiwiaG9zdCI6InN0cmVhbS0yODEuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InIyb3ZEaEs1UnZHWGtiMDVQaTdQRHciLCJpYXQiOjE3OTc1MjEwMjcsImV4cCI6MTc5NzUyMTA4N30.X1UAi85g7IEu7_LcZ57j2QVCFFCfrEYvmQz4Gt1yaLg",
-        "id": "rad-835e7aae550ca303"
+        "ref": "https://stream.zeno.fm/7cm28ptuhxhvv",
+        "id": "rad-6b7f444e8d2d8b2b"
       },
       {
         "title": "Pon Salsa y todo Norte",
@@ -3804,8 +3907,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-285.surfernetwork.com/eft72w1vrnhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJlZnQ3MncxdnJuaHZ2IiwiaG9zdCI6InN0cmVhbS0yODUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjBzVXIzejRjUmlTT2JvX3lkV3F6bEEiLCJpYXQiOjE3OTc1MjA5OTcsImV4cCI6MTc5NzUyMTA1N30.GpQ0icM0gpCjEcyBXr6lHOBXTlxvGW8XkG0TjdGuGMc",
-        "id": "rad-88f86b74f298ac56"
+        "ref": "https://stream.zeno.fm/eft72w1vrnhvv",
+        "id": "rad-bc56d8ffd3e2e690"
       },
       {
         "title": "Ponte Once Radio",
@@ -3828,20 +3931,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-179.surfernetwork.com/azpt3y4w1uquv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJhenB0M3k0dzF1cXV2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjNINlZ0ZjJmVGVPeVdVNUhjREgycFEiLCJpYXQiOjE3OTc1MjEwMTgsImV4cCI6MTc5NzUyMTA3OH0.AOKQL2KwC8xhxIdB55EGJA4ce2R2Sq6G8k1a2IjZdVc",
-        "id": "rad-6c0f0fdad541238b"
-      },
-      {
-        "title": "Pública FM",
-        "tvg_id": "",
-        "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27283?v=10b87d7d9ad1",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-          "Referer": "https://emisoras.ec/"
-        },
-        "ref": "https://comep.radioca.st/stream",
-        "id": "rad-4b16b8b83183b1b0"
+        "ref": "https://stream.zeno.fm/azpt3y4w1uquv",
+        "id": "rad-536a9a6d59e2dbe5"
       },
       {
         "title": "Quiteña Stereo",
@@ -3864,8 +3955,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-178.surfernetwork.com/ub4z17htfa0uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ1YjR6MTdodGZhMHV2IiwiaG9zdCI6InN0cmVhbS0xNzguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IlJWVk92YnpJUkdlRzg2a05qT1lndWciLCJpYXQiOjE3OTc1MjEwMjAsImV4cCI6MTc5NzUyMTA4MH0.JrawXO7wK2aL4QdLofV_IAOY1eJilApQUANp8smFgdY",
-        "id": "rad-09db9f5403342ad6"
+        "ref": "https://stream.zeno.fm/ub4z17htfa0uv",
+        "id": "rad-6813c26d39ce0dcc"
       },
       {
         "title": "Radio América Estéreo",
@@ -3907,7 +3998,7 @@
         "title": "Radio Católica Nacional (RCN Católica)",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27371?v=abddf8358d70",
+        "logo": "https://emisoras.ec/og/station/27371?v=8ed3cf31275e",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -3924,8 +4015,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://streamingecuador.net:8035/stream",
-        "id": "rad-c980c7f71fc77045"
+        "ref": "https://urbanafm.makrodigital.com/stream/urbanafm",
+        "id": "rad-8f0158944fe9cb5d"
       },
       {
         "title": "Radio Centro Ecuador 97.7 FM",
@@ -3948,8 +4039,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-176.surfernetwork.com/f5h0rxddn98uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJmNWgwcnhkZG45OHV2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjM4ZERrb0FkUTlTQnYybElpNTJmb1EiLCJpYXQiOjE3OTc1MjA5OTYsImV4cCI6MTc5NzUyMTA1Nn0.ZXb0YBEfzVgcwwOKckvjxi1sfskswUMD0v4arKf0qr0",
-        "id": "rad-bcaaafb8e926df2c"
+        "ref": "https://stream.zeno.fm/f5h0rxddn98uv",
+        "id": "rad-0f3acab58491ac67"
       },
       {
         "title": "Radio Cobertura FM 104.1",
@@ -3972,8 +4063,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-179.surfernetwork.com/9zh4yhnaqy8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI5emg0eWhuYXF5OHV2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjdHQWN2NWh6UlB1SXZwWGxCR1FWZ2ciLCJpYXQiOjE3OTc1MjEwMjksImV4cCI6MTc5NzUyMTA4OX0.Y008Oi0VvY5V01fTxJc_T4A5wGAM-dh7TMNSViXa4sI",
-        "id": "rad-72b440ef5e869443"
+        "ref": "https://stream.zeno.fm/9zh4yhnaqy8uv",
+        "id": "rad-e14a7c1028a29873"
       },
       {
         "title": "Radio Dimensión Ecuador",
@@ -3984,8 +4075,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://streamingecuador.net:8035/stream",
-        "id": "rad-c980c7f71fc77045"
+        "ref": "https://urbanafm.makrodigital.com/stream/urbanafm",
+        "id": "rad-8f0158944fe9cb5d"
       },
       {
         "title": "Radio DJ Ecuador",
@@ -3996,8 +4087,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-179.surfernetwork.com/948ac9bmzrhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI5NDhhYzlibXpyaHZ2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InNLYmVibW4wUUd5elJLYmdQX2g0Z1EiLCJpYXQiOjE3OTc1MjA5ODgsImV4cCI6MTc5NzUyMTA0OH0.UPkIDXuSRe-6RGom-MGR-EHjuA8SViTv2QWMBk3J7Nc",
-        "id": "rad-ed54f9b627e6d9e7"
+        "ref": "https://stream.zeno.fm/948ac9bmzrhvv",
+        "id": "rad-805c738ad60cfb90"
       },
       {
         "title": "Radio DJ's Retro \"La Radio Retro\"",
@@ -4063,7 +4154,7 @@
         "title": "Radio ESPE",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27407?v=03fa99ff9a67",
+        "logo": "https://emisoras.ec/og/station/27407?v=795abcdc4664",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -4080,14 +4171,14 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://streamingecuador.net:8035/stream",
-        "id": "rad-c980c7f71fc77045"
+        "ref": "https://urbanafm.makrodigital.com/stream/urbanafm",
+        "id": "rad-8f0158944fe9cb5d"
       },
       {
         "title": "Radio Francisco Estéreo",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27255?v=ecdd9ce2464b",
+        "logo": "https://emisoras.ec/og/station/27255?v=feafcc6b8000",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -4099,7 +4190,7 @@
         "title": "Radio Futura",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27295?v=8ce4d6d0ef2d",
+        "logo": "https://emisoras.ec/og/station/27295?v=436dc321d7f3",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -4116,8 +4207,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-175.surfernetwork.com/mz3kc7x2kv8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJtejNrYzd4Mmt2OHV2IiwiaG9zdCI6InN0cmVhbS0xNzUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjVqeGJhS3YwVE82bk9pZGE3d3NHLXciLCJpYXQiOjE3OTc1MjEwMjIsImV4cCI6MTc5NzUyMTA4Mn0.CWwCJ0wwCHJXmUoOCrZTpFN5KOg-imZt6t9Mi5LVgX4",
-        "id": "rad-d8fc33f08aa2dba6"
+        "ref": "https://stream.zeno.fm/mz3kc7x2kv8uv",
+        "id": "rad-07e1db423082b6a7"
       },
       {
         "title": "Radio Gitana 94.9 FM",
@@ -4180,18 +4271,6 @@
         "id": "rad-df58ea8e5db61c19"
       },
       {
-        "title": "Radio La Metro Stereo",
-        "tvg_id": "",
-        "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27274?v=2732019a9d3c",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-          "Referer": "https://emisoras.ec/"
-        },
-        "ref": "https://ddycmnicl95kp.cloudfront.net/live/5atd83cxm3is/master.m3u8",
-        "id": "rad-1487a608616bb9a0"
-      },
-      {
         "title": "Radio La Nueva Única 94.5 FM",
         "tvg_id": "",
         "kind": "live",
@@ -4224,8 +4303,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://streamingecuador.net:8035/stream",
-        "id": "rad-c980c7f71fc77045"
+        "ref": "https://stream.zeno.fm/btsr9wat7bhvv",
+        "id": "rad-2358ed40a8e6c269"
       },
       {
         "title": "Radio La Poderosa de Cañar",
@@ -4236,8 +4315,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-179.surfernetwork.com/baevvbz8e2zuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJiYWV2dmJ6OGUyenV2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IlVMbFVEalAyUU9hampVd3ZEV20tRlEiLCJpYXQiOjE3OTc1MjA5OTMsImV4cCI6MTc5NzUyMTA1M30.4Jh06PFNzjpKWfqIrSkSGbtg0zJcXutctEvzKemvPFQ",
-        "id": "rad-f7726dc849970615"
+        "ref": "https://stream.zeno.fm/baevvbz8e2zuv",
+        "id": "rad-205680515881dff8"
       },
       {
         "title": "Radio La Red 102.1 FM",
@@ -4272,8 +4351,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://radio30.virtualtronics.com/proxy/radiolavida?mp=/stream",
-        "id": "rad-60c0a3d0131b510d"
+        "ref": "https://radio30.virtualtronics.com/proxy/radiolavida?mp=%2Fstream",
+        "id": "rad-6aa98fc2103a56d2"
       },
       {
         "title": "Radio La Voz del Valle",
@@ -4296,14 +4375,14 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-176.surfernetwork.com/pfbebfeamzzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJwZmJlYmZlYW16enV2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkJfNGtsTUJoVHN5ZURQQTRUUlNyd0EiLCJpYXQiOjE3OTc1MjA5ODgsImV4cCI6MTc5NzUyMTA0OH0.8G6I2d6OegkPO0O6R2W96htX5dMC9Y5-sjxJevyjsmY",
-        "id": "rad-aff5563b274811fa"
+        "ref": "https://stream.zeno.fm/pfbebfeamzzuv",
+        "id": "rad-b47895a049a04471"
       },
       {
         "title": "Radio Latina (La Primera)",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27298?v=c0c247e21bd4",
+        "logo": "https://emisoras.ec/og/station/27298?v=def8cbb89622",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -4320,8 +4399,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://streamingecuador.net:8035/stream",
-        "id": "rad-c980c7f71fc77045"
+        "ref": "https://stream.zeno.fm/ydopbydmr8stv",
+        "id": "rad-5f1e032c09b71331"
       },
       {
         "title": "Radio Marañón",
@@ -4334,18 +4413,6 @@
         },
         "ref": "https://as100.globalhost1.com:8056/stream",
         "id": "rad-a8a6432e8f0308d1"
-      },
-      {
-        "title": "Radio María Ecuador",
-        "tvg_id": "",
-        "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27437?v=f0d7517d100d",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-          "Referer": "https://emisoras.ec/"
-        },
-        "ref": "https://dreamsiteradiocp4.com/proxy/rmequador2?mp=/stream",
-        "id": "rad-5f0a8ed1ca89dfc7"
       },
       {
         "title": "Radio Mas Ecuador",
@@ -4363,7 +4430,7 @@
         "title": "Radio Memoria EC",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/63399?v=919982f0fd82",
+        "logo": "https://emisoras.ec/og/station/63399?v=94d300a3c084",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -4428,8 +4495,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-178.surfernetwork.com/6za6a1mbh0hvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI2emE2YTFtYmgwaHZ2IiwiaG9zdCI6InN0cmVhbS0xNzguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjFLTW80a285UnN1S3J2U00zYy03bUEiLCJpYXQiOjE3OTc1MjEwMTMsImV4cCI6MTc5NzUyMTA3M30.oVQvb9BYwGjs4Ce-_ryO3YNpA8mebvqLngVMxBo2Zj4",
-        "id": "rad-7d589c3f5817331c"
+        "ref": "https://stream.zeno.fm/6za6a1mbh0hvv",
+        "id": "rad-e19f0238e86821a9"
       },
       {
         "title": "Radio Nuevo Amanecer 87.7 FM",
@@ -4468,18 +4535,6 @@
         "id": "rad-c33dac26df8ed5a0"
       },
       {
-        "title": "Radio Platinum",
-        "tvg_id": "",
-        "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27300?v=8de766ea37b4",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-          "Referer": "https://emisoras.ec/"
-        },
-        "ref": "https://streamingecuador.com:8160/radioplatinum",
-        "id": "rad-80191e76ebfc6411"
-      },
-      {
         "title": "Radio Play Internacional",
         "tvg_id": "",
         "kind": "live",
@@ -4488,8 +4543,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://streamingecuador.net:8035/stream",
-        "id": "rad-c980c7f71fc77045"
+        "ref": "https://urbanafm.makrodigital.com/stream/urbanafm",
+        "id": "rad-8f0158944fe9cb5d"
       },
       {
         "title": "Radio Popcorn",
@@ -4500,8 +4555,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://streamingecuador.net:8035/stream",
-        "id": "rad-c980c7f71fc77045"
+        "ref": "https://stream.zeno.fm/8vdx4f0bu68uv",
+        "id": "rad-90d66abe16ce118b"
       },
       {
         "title": "Radio Quito",
@@ -4536,8 +4591,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-176.surfernetwork.com/a9aenqsy6k0uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJhOWFlbnFzeTZrMHV2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IldUalVQblIzUnRlSktGSGQyRWNKbkEiLCJpYXQiOjE3OTc1MjA5ODAsImV4cCI6MTc5NzUyMTA0MH0.dqFlrTAgI2RhW_a0tuwBfkUPxtWJO8WWjx8EbkIqV5Y",
-        "id": "rad-7e88a00da2d54026"
+        "ref": "https://stream.zeno.fm/a9aenqsy6k0uv",
+        "id": "rad-34ee6da57003d6ed"
       },
       {
         "title": "Radio Recuerdos Plus",
@@ -4548,14 +4603,14 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-178.surfernetwork.com/fvlnsbhe0zitv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJmdmxuc2JoZTB6aXR2IiwiaG9zdCI6InN0cmVhbS0xNzguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Imh0VlhYbEtJUkVXYTBFNVpRQ0tZOGciLCJpYXQiOjE3OTc1MjA5OTAsImV4cCI6MTc5NzUyMTA1MH0.xWkvoSSRV7yLldHW75r8nZmdf4KcF0NsHeCOLr1InF8",
-        "id": "rad-31aaaaa6b7a0de7d"
+        "ref": "https://stream.zeno.fm/fvlnsbhe0zitv",
+        "id": "rad-09a25247b76009ec"
       },
       {
         "title": "Radio Rockett",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/78606?v=2e4b77cb535b",
+        "logo": "https://emisoras.ec/og/station/78606?v=40bca239cef3",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -4579,25 +4634,13 @@
         "title": "Radio Serenidad",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27353?v=2da4e1806a67",
+        "logo": "https://emisoras.ec/og/station/27353?v=c52d0d99fb6f",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
         "ref": "https://usa3.lhdserver.es:8103/stream",
         "id": "rad-f0f627cf797a9742"
-      },
-      {
-        "title": "Radio Sonorama",
-        "tvg_id": "",
-        "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27219?v=caecaa2d90b0",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-          "Referer": "https://emisoras.ec/"
-        },
-        "ref": "https://radio.kapchosting.com/8080/stream",
-        "id": "rad-a94719d807db2f9d"
       },
       {
         "title": "Radio Sucesos 101.7 FM",
@@ -4644,20 +4687,20 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-178.surfernetwork.com/sqdxmrmed8zuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJzcWR4bXJtZWQ4enV2IiwiaG9zdCI6InN0cmVhbS0xNzguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjlHZkVaaFhhUnNPZXBJVHMyYTBGV1EiLCJpYXQiOjE3OTc1MjA5ODksImV4cCI6MTc5NzUyMTA0OX0.zZQ-RFu0kmHcf40DMOF48ruj35hKeB_2TKhPY6hAgWY",
-        "id": "rad-b284a0795806f8ae"
+        "ref": "https://stream.zeno.fm/sqdxmrmed8zuv",
+        "id": "rad-f6365575e808c881"
       },
       {
         "title": "Radio Tambo Mix",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27486?v=96a49ea8a784",
+        "logo": "https://emisoras.ec/og/station/27486?v=728ddb925d70",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-178.surfernetwork.com/gey7t9er11zuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJnZXk3dDllcjExenV2IiwiaG9zdCI6InN0cmVhbS0xNzguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImNPUldBemdyUTFPUzRCLXgtc01BTlEiLCJpYXQiOjE3OTc1MjEwMjUsImV4cCI6MTc5NzUyMTA4NX0.zXCZiozZWk3sqavDaUzUM9GiHuk2p9THTFQq5GriMyo",
-        "id": "rad-1e26a30616de41fa"
+        "ref": "https://stream.zeno.fm/gey7t9er11zuv",
+        "id": "rad-cf8fc52ef1c223fc"
       },
       {
         "title": "Radio Universitaria",
@@ -4668,20 +4711,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://streamingecuador.net:8035/stream",
-        "id": "rad-c980c7f71fc77045"
-      },
-      {
-        "title": "Radio Vigía FM",
-        "tvg_id": "",
-        "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27529?v=f86467f1294b",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-          "Referer": "https://emisoras.ec/"
-        },
-        "ref": "https://sonicpanel.zonaradio.net/8148/stream",
-        "id": "rad-57a23922dd1d8b9b"
+        "ref": "https://urbanafm.makrodigital.com/stream/urbanafm",
+        "id": "rad-8f0158944fe9cb5d"
       },
       {
         "title": "Radio VIP FM",
@@ -4692,20 +4723,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://streamingecuador.net:8035/stream",
-        "id": "rad-c980c7f71fc77045"
-      },
-      {
-        "title": "Radio Zaracay",
-        "tvg_id": "",
-        "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27249?v=8a524603d955",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-          "Referer": "https://emisoras.ec/"
-        },
-        "ref": "https://stream-283.surfernetwork.com/as3xhhc0ts8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJhczN4aGhjMHRzOHV2IiwiaG9zdCI6InN0cmVhbS0yODMuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IlBCUUpMOEtmU0tpcmdHcEhUOFhNSVEiLCJpYXQiOjE3OTc1MjA5NzMsImV4cCI6MTc5NzUyMTAzM30.ESYlLGDEY1SkRKYJunN50oeLXqjQaN4KkSnS96VuNrg",
-        "id": "rad-3e17e39c2b4c54c5"
+        "ref": "https://urbanafm.makrodigital.com/stream/urbanafm",
+        "id": "rad-8f0158944fe9cb5d"
       },
       {
         "title": "RadioAlexis Stereo",
@@ -4716,8 +4735,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-178.surfernetwork.com/wx5z6n80mp8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ3eDV6Nm44MG1wOHV2IiwiaG9zdCI6InN0cmVhbS0xNzguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IlZZYmVjeUZHVGc2MXlTYWVpakp2aGciLCJpYXQiOjE3OTc1MjEwMjMsImV4cCI6MTc5NzUyMTA4M30.CK7YkC45EsFhspWgu0bAbQknLppKX05hRPmiya0xc-s",
-        "id": "rad-159bbfe2b3622242"
+        "ref": "https://stream.zeno.fm/wx5z6n80mp8uv",
+        "id": "rad-f714af0a74bfa0d7"
       },
       {
         "title": "RCS. Quito",
@@ -4728,8 +4747,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://streamingecuador.net:8035/stream",
-        "id": "rad-c980c7f71fc77045"
+        "ref": "https://urbanafm.makrodigital.com/stream/urbanafm",
+        "id": "rad-8f0158944fe9cb5d"
       },
       {
         "title": "Red Aleluya Ecuador",
@@ -4752,8 +4771,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-175.surfernetwork.com/4g1gwrq0etzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI0ZzFnd3JxMGV0enV2IiwiaG9zdCI6InN0cmVhbS0xNzUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjVXaXR3MmNTVFZ1OWFfblNGSy0wa0EiLCJpYXQiOjE3OTc1MjEwMTUsImV4cCI6MTc5NzUyMTA3NX0.wqwS2YqRAA5HeETu3flv126IKF96ZZCeuYCR-fA_ZBw",
-        "id": "rad-e02507edf769b9d9"
+        "ref": "https://stream.zeno.fm/4g1gwrq0etzuv",
+        "id": "rad-5b21b8148879b792"
       },
       {
         "title": "Rosate con Bachata Éxitos 2026",
@@ -4764,8 +4783,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-281.surfernetwork.com/qftkt1yc5uhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJxZnRrdDF5YzV1aHZ2IiwiaG9zdCI6InN0cmVhbS0yODEuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImV0cnI2MlB5UTRDVDlMNmFCYzhnVVEiLCJpYXQiOjE3OTc1MjEwMjAsImV4cCI6MTc5NzUyMTA4MH0.xtyF7HWtr9l2lVvpnCPHUCSkOgJSYvf0G5-_d_wkECk",
-        "id": "rad-8399bc94c15df0cf"
+        "ref": "https://stream.zeno.fm/qftkt1yc5uhvv",
+        "id": "rad-26cf71ed902cc936"
       },
       {
         "title": "Sabbath Radio",
@@ -4776,14 +4795,14 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://streamingecuador.net:8035/stream",
-        "id": "rad-c980c7f71fc77045"
+        "ref": "https://stream.zeno.fm/meqf8p58608uv",
+        "id": "rad-349331e95607c607"
       },
       {
         "title": "Salzuca Radio",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/63511?v=e7e95d0f9c0e",
+        "logo": "https://emisoras.ec/og/station/63511?v=2f93c851b75d",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -4800,20 +4819,20 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-176.surfernetwork.com/y9wf27ev7whvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ5OXdmMjdldjd3aHZ2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Im1yUzdHVWRGUW1tM3I4NTdoclFuRWciLCJpYXQiOjE3OTc1MjEwMDksImV4cCI6MTc5NzUyMTA2OX0.f90_By2w9zEyFR8stTsLrh5-cxbbZok3hxBDAgSHsAg",
-        "id": "rad-6c7717c37c3594b9"
+        "ref": "https://stream.zeno.fm/y9wf27ev7whvv",
+        "id": "rad-0890991da305c9bc"
       },
       {
         "title": "Stacion FM",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27519?v=10e4407d493b",
+        "logo": "https://emisoras.ec/og/station/27519?v=9a9f9a796178",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-178.surfernetwork.com/in6jhrugkm6vv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJpbjZqaHJ1Z2ttNnZ2IiwiaG9zdCI6InN0cmVhbS0xNzguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InVnUDNyZFBoUUYyTlo3ZXhZNEhLRlEiLCJpYXQiOjE3OTc1MjA5OTQsImV4cCI6MTc5NzUyMTA1NH0.irzj7TBgEVWMgZbqG87fR4aaJURKc2lVJttGlzOJak8",
-        "id": "rad-420eedcbfb0c9bfb"
+        "ref": "https://stream.zeno.fm/in6jhrugkm6vv",
+        "id": "rad-2ac707f1f491309b"
       },
       {
         "title": "Swing Latino Ec",
@@ -4824,8 +4843,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-176.surfernetwork.com/qmcefxgmerruv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJxbWNlZnhnbWVycnV2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IlBhbTNJUlRkUjY2a3pSUEpvUmp6U1EiLCJpYXQiOjE3OTc1MjA5OTksImV4cCI6MTc5NzUyMTA1OX0.DPUZYvZx96vGbPNtB9_c26-oPkP0q732VrH3zKKcBjM",
-        "id": "rad-06b8ab884185b8be"
+        "ref": "https://stream.zeno.fm/qmcefxgmerruv",
+        "id": "rad-8c9347ee9016a753"
       },
       {
         "title": "Taki Nina Radio",
@@ -4836,8 +4855,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://streamingecuador.net:8035/stream",
-        "id": "rad-c980c7f71fc77045"
+        "ref": "https://urbanafm.makrodigital.com/stream/urbanafm",
+        "id": "rad-8f0158944fe9cb5d"
       },
       {
         "title": "Tropical FM",
@@ -4848,20 +4867,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-179.surfernetwork.com/u9gpaxkua0hvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ1OWdwYXhrdWEwaHZ2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InloTThMd2VSUlJhMFIxdEgzZklXSGciLCJpYXQiOjE3OTc1MjEwMjgsImV4cCI6MTc5NzUyMTA4OH0.ni09vMM88NxBYkBsfdb9Qe4jQEuwYXIP9DvjCfy9ekQ",
-        "id": "rad-7bd7f474e12a530a"
-      },
-      {
-        "title": "Urbana FM",
-        "tvg_id": "",
-        "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27537?v=11634deb39fe",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-          "Referer": "https://emisoras.ec/"
-        },
-        "ref": "https://urbanafm.makrodigital.com/stream/urbanafm",
-        "id": "rad-8f0158944fe9cb5d"
+        "ref": "https://stream.zeno.fm/u9gpaxkua0hvv",
+        "id": "rad-5cc9fb589d5d4a0c"
       },
       {
         "title": "Urgente Radio",
@@ -4872,8 +4879,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-176.surfernetwork.com/dndv9ubf408uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJkbmR2OXViZjQwOHV2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ik1MMHFhLWFKUlgtTGVFMU1hNURKRWciLCJpYXQiOjE3OTc1MjEwMTgsImV4cCI6MTc5NzUyMTA3OH0.iiiJQchHIPDO_O4JtVDRZ4tDTduw5CZQEavIX04iYDY",
-        "id": "rad-e33cdf082993ca06"
+        "ref": "https://stream.zeno.fm/dndv9ubf408uv",
+        "id": "rad-64decfa6edd05be3"
       },
       {
         "title": "Vanidad FM",
@@ -4891,7 +4898,7 @@
         "title": "Variedades - MEGARADIO",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/100651?v=52d4992234f2",
+        "logo": "https://emisoras.ec/og/station/100651?v=d0a350e56414",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -4908,8 +4915,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://streamingecuador.net:8035/stream",
-        "id": "rad-c980c7f71fc77045"
+        "ref": "https://stream.zeno.fm/3z6xlwccgoytv",
+        "id": "rad-dccf1bd77c64f427"
       },
       {
         "title": "Variedades - SALSOTECA",
@@ -4920,20 +4927,20 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://streamingecuador.net:8035/stream",
-        "id": "rad-c980c7f71fc77045"
+        "ref": "https://stream.zeno.fm/mlaa4olwrd8tv",
+        "id": "rad-f7e4e7e896370f69"
       },
       {
         "title": "Variedades Radio Djs",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/63518?v=ebea3c82e18e",
+        "logo": "https://emisoras.ec/og/station/63518?v=2e17fc7fc195",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-176.surfernetwork.com/zz82ye5qhkhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ6ejgyeWU1cWhraHZ2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjQ0S1NTckNjUTFlZDR4NXVOSHdnZGciLCJpYXQiOjE3OTc1MjA5OTgsImV4cCI6MTc5NzUyMTA1OH0.mhmBartfWpbhw3SmY5DXdFcS6_fJ7gkgv7iiXCaY34g",
-        "id": "rad-9851a98271e69b7d"
+        "ref": "https://stream.zeno.fm/zz82ye5qhkhvv",
+        "id": "rad-45b0ed2480d7993a"
       },
       {
         "title": "Ya Nadaff Radio",
@@ -4951,25 +4958,25 @@
         "title": "Yha!!radio",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/63524?v=63435d587aa1",
+        "logo": "https://emisoras.ec/og/station/63524?v=b2b7d74c088e",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://streamingecuador.net:8035/stream",
-        "id": "rad-c980c7f71fc77045"
+        "ref": "https://stream.zeno.fm/q6nhwyxewzzuv",
+        "id": "rad-b9e9a7a8b274f355"
       },
       {
         "title": "YK3 RADIO OFC",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/63522?v=09747314816e",
+        "logo": "https://emisoras.ec/og/station/63522?v=f98dfdade250",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream-179.surfernetwork.com/tt66zernks8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ0dDY2emVybmtzOHV2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ii14LWUtbWFOVHF5c3NRc1pLVTRBbkEiLCJpYXQiOjE3OTc1MjEwMjgsImV4cCI6MTc5NzUyMTA4OH0.UKvYXUdtlaHtAqSEsSuGO5kDr2uvfSSZc7qyW8Smv4A",
-        "id": "rad-eae2e7a119937af3"
+        "ref": "https://stream.zeno.fm/tt66zernks8uv",
+        "id": "rad-b6c2e469c3131f0e"
       },
       {
         "title": "Zona Mega Radio",
@@ -5004,8 +5011,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://streamingecuador.net:8035/stream",
-        "id": "rad-c980c7f71fc77045"
+        "ref": "https://urbanafm.makrodigital.com/stream/urbanafm",
+        "id": "rad-8f0158944fe9cb5d"
       }
     ]
   }
