@@ -285,17 +285,6 @@
         "id": "ch-bb6a510c8feb7d9f"
       },
       {
-        "title": "Infinita TV (1080p)",
-        "tvg_id": "InfinitaTV.ec@SD",
-        "kind": "live",
-        "logo": "https://i.imgur.com/1nHxdkR.png",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
-        },
-        "ref": "https://s2.tvdatta.com:3753/hybrid/play.m3u8",
-        "id": "ch-12ff46b963b644b9"
-      },
-      {
         "title": "La Perla Radio TV (720p) [Not 24/7]",
         "tvg_id": "LaPerlaRadioTV.ec@SD",
         "kind": "live",
@@ -825,6 +814,17 @@
         "id": "ch-9e77d1bba7ae36a6"
       },
       {
+        "title": "Radio Rocafuerte TV (1080p)",
+        "tvg_id": "RadioRocafuerteTV.ec@SD",
+        "kind": "live",
+        "logo": "https://i.imgur.com/GPoIN7H.png",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+        },
+        "ref": "https://online.hechosecuador.com:5443/WebRTCApp/streams/Rocafuerte.m3u8",
+        "id": "ch-184540de9490a69e"
+      },
+      {
         "title": "Radio Punto Rojo 89.7 FM Guayaquil (1080p)",
         "tvg_id": "RadioPuntoRojo897FMGuayaquil.ec@SD",
         "kind": "live",
@@ -900,6 +900,17 @@
         },
         "ref": "https://webcato.laouy.win/canal/index.m3u8",
         "id": "ch-56c823f0b33f2cb2"
+      },
+      {
+        "title": "REY TV Canal 39 (720p)",
+        "tvg_id": "REYTVCanal39.ec@HD",
+        "kind": "live",
+        "logo": "https://i.imgur.com/Vsa29Jx.jpeg",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+        },
+        "ref": "https://cloudvideo.servers10.com:8081/8064/index.m3u8",
+        "id": "ch-fde8946f41af1627"
       }
     ]
   },
@@ -911,7 +922,7 @@
         "title": "CEVYS Radio",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/63346?v=8c9b240e1da4",
+        "logo": "https://emisoras.ec/og/station/63346?v=a8303d214415",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -971,7 +982,7 @@
         "title": "Indoamérica Radio",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/63365?v=8f982ebca655",
+        "logo": "https://emisoras.ec/og/station/63365?v=d3079b165e12",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -1031,7 +1042,7 @@
         "title": "Pública FM",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27283?v=10b87d7d9ad1",
+        "logo": "https://emisoras.ec/og/station/27283?v=90d7c2b5d434",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -1043,7 +1054,7 @@
         "title": "Radio Alegría 98.5 FM",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27329?v=b15f4bec45f4",
+        "logo": "https://emisoras.ec/og/station/27329?v=898b67e24e8c",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -1055,19 +1066,19 @@
         "title": "Radio Ambato",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27313?v=afc8ced8e33e",
+        "logo": "https://emisoras.ec/og/station/27313?v=58b936435910",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://rr5100.globalhost1.com/8502/stream",
-        "id": "rad-ebcc6f26ef7aa516"
+        "ref": "https://rr5100.globalhost1.com/8140/;",
+        "id": "rad-f30644fc520d9c61"
       },
       {
         "title": "Radio Amor 96.9 FM",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27340?v=a4b79fb8829f",
+        "logo": "https://emisoras.ec/og/station/27340?v=d31d77ae200a",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -1079,7 +1090,7 @@
         "title": "Radio Bandida 89.7 FM",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/63422?v=6094fb651671",
+        "logo": "https://emisoras.ec/og/station/63422?v=c3f460ca763b",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -1091,7 +1102,7 @@
         "title": "Radio Bonita FM",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27363?v=295645561232",
+        "logo": "https://emisoras.ec/og/station/27363?v=c840c9d2fe07",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -1115,7 +1126,7 @@
         "title": "Radio Caracol 91.3 FM",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27348?v=424adc56ae00",
+        "logo": "https://emisoras.ec/og/station/27348?v=4bae73e2c2f4",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -1127,7 +1138,7 @@
         "title": "Radio Celeste 107.3 FM",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/63427?v=001de4350d25",
+        "logo": "https://emisoras.ec/og/station/63427?v=650034c9c8f6",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -1139,7 +1150,7 @@
         "title": "Radio Centro Ambato",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27327?v=cd5ac3aecd91",
+        "logo": "https://emisoras.ec/og/station/27327?v=87c3f89f5ade",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -1151,7 +1162,7 @@
         "title": "Radio Centro Ambato 1.130 AM",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/111697?v=7f22b325f860",
+        "logo": "https://emisoras.ec/og/station/111697?v=eaf74c69a024",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -1163,7 +1174,7 @@
         "title": "Radio Colosal",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27214?v=5fa7bb3e99c3",
+        "logo": "https://emisoras.ec/og/station/27214?v=6505ac26beca",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -1175,7 +1186,7 @@
         "title": "Radio Continental",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27213?v=9bdc06100994",
+        "logo": "https://emisoras.ec/og/station/27213?v=106288dbe995",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -1187,7 +1198,7 @@
         "title": "Radio Diblu",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27232?v=4c7b8194b11f",
+        "logo": "https://emisoras.ec/og/station/27232?v=87032d7f91a8",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -1199,7 +1210,7 @@
         "title": "Radio Dorado Deportes",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/110813?v=31dc13f7f0aa",
+        "logo": "https://emisoras.ec/og/station/110813?v=a7e8c724ed25",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -1223,7 +1234,7 @@
         "title": "Radio La Voz del Santuario",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27408?v=482d695b54a7",
+        "logo": "https://emisoras.ec/og/station/27408?v=9e6e65457937",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -1235,7 +1246,7 @@
         "title": "Radio Líder Ambato",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/63459?v=ef9f70b1ecc2",
+        "logo": "https://emisoras.ec/og/station/63459?v=3b29ef4374ae",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -1247,7 +1258,7 @@
         "title": "Radio María Ecuador",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27437?v=13fb8017605d",
+        "logo": "https://emisoras.ec/og/station/27437?v=6118154ff3c4",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -1259,7 +1270,7 @@
         "title": "Radio Mera",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/110816?v=da8364b9cae6",
+        "logo": "https://emisoras.ec/og/station/110816?v=1073920ce036",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -1271,7 +1282,7 @@
         "title": "Radio Nueva Revelación 102.5 FM",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/63471?v=6779da8eb5a9",
+        "logo": "https://emisoras.ec/og/station/63471?v=407a250776a8",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -1283,13 +1294,13 @@
         "title": "Radio Olímpica",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27412?v=55e498126e38",
+        "logo": "https://emisoras.ec/og/station/27412?v=af44448c9c8f",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://canelaradio.makrodigital.com/stream/canelaradiomacas",
-        "id": "rad-39a9f1f08a2347f8"
+        "ref": "https://ecuamedios.net/9314/;",
+        "id": "rad-9bdfaa49e0288e0d"
       },
       {
         "title": "Radio Panamericana Tu Pana",
@@ -1307,7 +1318,7 @@
         "title": "Radio Paz y Bien",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/63476?v=e52f032c327e",
+        "logo": "https://emisoras.ec/og/station/63476?v=e5c94ed24c9b",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -1355,7 +1366,7 @@
         "title": "Radio Turbo FM",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27466?v=dc54d7580c93",
+        "logo": "https://emisoras.ec/og/station/27466?v=f11050141500",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -1439,19 +1450,19 @@
         "title": "Retumba FM",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/110812?v=1c44e1079b68",
+        "logo": "https://emisoras.ec/og/station/110812?v=b70e0a0ca72b",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://rr5100.globalhost1.com/8122/stream",
-        "id": "rad-d554a30ab9e3923f"
+        "ref": "https://panel.innovatestream.pe:10839/stream",
+        "id": "rad-85b9a89dd4ae3270"
       },
       {
         "title": "Rumba 88.9 FM",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27331?v=7b8e3e5223f2",
+        "logo": "https://emisoras.ec/og/station/27331?v=e98bcb9b295d",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -1475,7 +1486,7 @@
         "title": "Stereo Fiesta",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27339?v=2725b28b909a",
+        "logo": "https://emisoras.ec/og/station/27339?v=e10fbe6774d9",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -1487,19 +1498,19 @@
         "title": "UTC Radio FM",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/110811?v=c4fa2a120968",
+        "logo": "https://emisoras.ec/og/station/110811?v=2ad34214beda",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://stream.zeno.fm/jwci6c8jb5qtv",
-        "id": "rad-5d579de5742b0e3d"
+        "ref": "https://radio.cedia.org.ec/utc-radio",
+        "id": "rad-7d35dc18832dba3d"
       },
       {
         "title": "UTC Radio On Line",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/111920?v=4eec8a88a5f3",
+        "logo": "https://emisoras.ec/og/station/111920?v=b50c9a4cf8d3",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -1511,7 +1522,7 @@
         "title": "Visión Andina Rimay",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/110810?v=f2756210aba8",
+        "logo": "https://emisoras.ec/og/station/110810?v=d89994b2c6d7",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -1553,7 +1564,7 @@
         "title": "Akari Radio",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27351?v=30f0db9b8108",
+        "logo": "https://emisoras.ec/og/station/27351?v=2c52f7ce61f0",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -1584,18 +1595,6 @@
         },
         "ref": "https://armonicafm.makrodigital.com:9570/stream",
         "id": "rad-d88400c2ab6690cc"
-      },
-      {
-        "title": "BBN Radio",
-        "tvg_id": "",
-        "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27347?v=28bcea4a1bd6",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-          "Referer": "https://emisoras.ec/"
-        },
-        "ref": "https://canelaradio.makrodigital.com/stream/canelaradioquito",
-        "id": "rad-2e808ceb576466e3"
       },
       {
         "title": "Bellísima 100.1 FM",
@@ -1637,7 +1636,7 @@
         "title": "Colegasec",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/85501?v=3212f38478bd",
+        "logo": "https://emisoras.ec/og/station/85501?v=1160a542bda0",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -1649,7 +1648,7 @@
         "title": "CRE Satelital",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/52844?v=1f1b807846ae",
+        "logo": "https://emisoras.ec/og/station/52844?v=11684fbcaf23",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -1721,7 +1720,7 @@
         "title": "FenixMar Radio",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27584?v=78380e650e31",
+        "logo": "https://emisoras.ec/og/station/27584?v=506b83c847d5",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -1745,7 +1744,7 @@
         "title": "Huellas De Fe",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/89863?v=526b2868a96a",
+        "logo": "https://emisoras.ec/og/station/89863?v=6a747d73ef97",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -1769,7 +1768,7 @@
         "title": "Jolubur Radio Stereo",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/63369?v=0ef4c1bc06d3",
+        "logo": "https://emisoras.ec/og/station/63369?v=a4234df26d3d",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -1781,7 +1780,7 @@
         "title": "KCH FM",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27540?v=2800ed56ab0a",
+        "logo": "https://emisoras.ec/og/station/27540?v=dcc8e915b086",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -1793,7 +1792,7 @@
         "title": "La 96.9",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/51153?v=814c74fb5be6",
+        "logo": "https://emisoras.ec/og/station/51153?v=829a6914b17c",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -1805,7 +1804,7 @@
         "title": "La Otra Guayaquil 94.9 FM",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27221?v=e41eb528e389",
+        "logo": "https://emisoras.ec/og/station/27221?v=1e0c98fe5d2a",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -1817,7 +1816,7 @@
         "title": "La Propia FM Online",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/91036?v=3b5401531257",
+        "logo": "https://emisoras.ec/og/station/91036?v=7b1612f25e7d",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -1829,7 +1828,7 @@
         "title": "La Radio Redonda",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27478?v=81b49751e61d",
+        "logo": "https://emisoras.ec/og/station/27478?v=77ce0ad7990f",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -1841,7 +1840,7 @@
         "title": "La Senda de la Vida",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27234?v=423b5897f657",
+        "logo": "https://emisoras.ec/og/station/27234?v=9d563c8cfb9f",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -1877,7 +1876,7 @@
         "title": "Mach Deportes",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27284?v=e7432d113317",
+        "logo": "https://emisoras.ec/og/station/27284?v=3eed5db80df4",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -1985,7 +1984,7 @@
         "title": "Radio América Estéreo Guayaquil",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27224?v=7ad5dba1f730",
+        "logo": "https://emisoras.ec/og/station/27224?v=c8a486f394c2",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -2009,7 +2008,7 @@
         "title": "Radio Atalaya 680 AM",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27222?v=49accf9ee707",
+        "logo": "https://emisoras.ec/og/station/27222?v=26b92ce5702f",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -2021,7 +2020,7 @@
         "title": "Radio Burbuja",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/110871?v=2f72644a04a7",
+        "logo": "https://emisoras.ec/og/station/110871?v=8e2d01671e25",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -2057,19 +2056,19 @@
         "title": "Radio Centro 101.3 FM",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27277?v=4bf8d92a27f2",
+        "logo": "https://emisoras.ec/og/station/27277?v=ef8eed682cca",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://videostreampro.gethostmonkey.com/LiveApp/streams/radiocentro.m3u8",
-        "id": "rad-a4f389fa29be9b31"
+        "ref": "https://audiostreampro.gethostmonkey.com/centrostream",
+        "id": "rad-b2cd09bd00e7b2d0"
       },
       {
         "title": "Radio City",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27236?v=ccb3b21d8825",
+        "logo": "https://emisoras.ec/og/station/27236?v=2377f645df93",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -2081,7 +2080,7 @@
         "title": "Radio Comunidad Católica Los Amigos de Jesus",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27420?v=44864142b673",
+        "logo": "https://emisoras.ec/og/station/27420?v=a39abcf9b83b",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -2162,22 +2161,10 @@
         "id": "rad-4f69212b912c6b64"
       },
       {
-        "title": "Radio Ecuantena",
-        "tvg_id": "",
-        "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27279?v=e0d1009626c7",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-          "Referer": "https://emisoras.ec/"
-        },
-        "ref": "https://online.radioecuantena.com/transmision.mp3",
-        "id": "rad-bd0d8e331eaa0d21"
-      },
-      {
         "title": "Radio Elite 99.7 FM",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27280?v=833e199374f3",
+        "logo": "https://emisoras.ec/og/station/27280?v=4c5bf5d14c1b",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -2201,7 +2188,7 @@
         "title": "Radio Estrella 92.1 FM",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27336?v=b0860326d16d",
+        "logo": "https://emisoras.ec/og/station/27336?v=9400519cb42d",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -2213,7 +2200,7 @@
         "title": "Radio Face Ecuador",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27484?v=68bc789c65a7",
+        "logo": "https://emisoras.ec/og/station/27484?v=367c0b3124c4",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -2225,7 +2212,7 @@
         "title": "Radio Filadelfia",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27544?v=9b42c5f71ce7",
+        "logo": "https://emisoras.ec/og/station/27544?v=86b571cf0f0b",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -2237,7 +2224,7 @@
         "title": "Radio Forever 92.5 FM",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27270?v=409906152508",
+        "logo": "https://emisoras.ec/og/station/27270?v=234c1b1a9cea",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -2249,7 +2236,7 @@
         "title": "Radio Fuego",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/106905?v=22c58dcee051",
+        "logo": "https://emisoras.ec/og/station/106905?v=874738901b87",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -2261,7 +2248,7 @@
         "title": "Radio Fuerza Torera",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/63443?v=7d845daf1b24",
+        "logo": "https://emisoras.ec/og/station/63443?v=0fc2e59ffdba",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -2297,7 +2284,7 @@
         "title": "Radio HCJB2",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27223?v=1c30563e3c4f",
+        "logo": "https://emisoras.ec/og/station/27223?v=921e50d91d6b",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -2309,7 +2296,7 @@
         "title": "Radio Huancavilca",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27390?v=896824faacd0",
+        "logo": "https://emisoras.ec/og/station/27390?v=a61e16d886e9",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -2321,7 +2308,7 @@
         "title": "Radio i99",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27272?v=dfe985689301",
+        "logo": "https://emisoras.ec/og/station/27272?v=1a9279249cfd",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -2333,7 +2320,7 @@
         "title": "Radio Jesús Fuente de Vida",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27435?v=96e4f90c3fce",
+        "logo": "https://emisoras.ec/og/station/27435?v=253b5fd6a3fe",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -2366,18 +2353,6 @@
         "id": "rad-1487a608616bb9a0"
       },
       {
-        "title": "Radio La Mia Stereo Online",
-        "tvg_id": "",
-        "kind": "live",
-        "logo": "https://emisoras.ec/og/station/91238?v=63bb9c8eb230",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-          "Referer": "https://emisoras.ec/"
-        },
-        "ref": "https://canelaradio.makrodigital.com/stream/canelaradioguayaquil",
-        "id": "rad-1bdee9eec6c52522"
-      },
-      {
         "title": "Radio La Moza",
         "tvg_id": "",
         "kind": "live",
@@ -2393,7 +2368,7 @@
         "title": "Radio LA TUYA",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27541?v=9baeef3f4496",
+        "logo": "https://emisoras.ec/og/station/27541?v=c4ec57502251",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -2417,7 +2392,7 @@
         "title": "Radio La Verídica",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/110817?v=7260880d196f",
+        "logo": "https://emisoras.ec/og/station/110817?v=3258acd371e8",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -2429,7 +2404,7 @@
         "title": "Radio La Voz de María",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/52840?v=5c35d5767c0f",
+        "logo": "https://emisoras.ec/og/station/52840?v=d8894633e7c5",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -2465,7 +2440,7 @@
         "title": "Radio Morena 640 AM",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27322?v=0f5a1d852981",
+        "logo": "https://emisoras.ec/og/station/27322?v=e197f43519b4",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -2489,7 +2464,7 @@
         "title": "Radio Nacional del Ecuador Guayaquil",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27604?v=863d9b1950b8",
+        "logo": "https://emisoras.ec/og/station/27604?v=73ca94837f7d",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -2501,7 +2476,7 @@
         "title": "Radio Onda Positiva 94.1 FM",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27230?v=36beba466eda",
+        "logo": "https://emisoras.ec/og/station/27230?v=12b7d16577de",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -2549,7 +2524,7 @@
         "title": "Radio Platinum",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27300?v=43d4bf24b77a",
+        "logo": "https://emisoras.ec/og/station/27300?v=8de766ea37b4",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -2585,7 +2560,7 @@
         "title": "Radio Que Buena FM",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27590?v=76583f066adb",
+        "logo": "https://emisoras.ec/og/station/27590?v=3bb55986dc44",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -2645,7 +2620,7 @@
         "title": "Radio San Giovani",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/63485?v=9081ff08cff4",
+        "logo": "https://emisoras.ec/og/station/63485?v=2d974ee75573",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -2657,7 +2632,7 @@
         "title": "Radio Satelital 95.1 FM",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/63486?v=6db239f2b6d1",
+        "logo": "https://emisoras.ec/og/station/63486?v=50df40f4ac81",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -2669,7 +2644,7 @@
         "title": "Radio Sin Fronteras",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27244?v=ee033725c8cf",
+        "logo": "https://emisoras.ec/og/station/27244?v=2c2b7371997d",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -2681,7 +2656,7 @@
         "title": "Radio Sonido X",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/116988?v=91e3ab898165",
+        "logo": "https://emisoras.ec/og/station/116988?v=8c93b56a417a",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -2693,7 +2668,7 @@
         "title": "Radio Sonorama",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27219?v=d4e6b9c91b3c",
+        "logo": "https://emisoras.ec/og/station/27219?v=31ed6f530af1",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -2705,7 +2680,7 @@
         "title": "Radio Sucre",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27247?v=2e7ea7a447fc",
+        "logo": "https://emisoras.ec/og/station/27247?v=74717d319012",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -2717,7 +2692,7 @@
         "title": "Radio Tendencia Digital",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27508?v=cd6be6a10d93",
+        "logo": "https://emisoras.ec/og/station/27508?v=49b0748850c2",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -2753,7 +2728,7 @@
         "title": "Radio Turbo Guayaquil",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27522?v=11c15c23ff0c",
+        "logo": "https://emisoras.ec/og/station/27522?v=d38054a1ca7a",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -2765,7 +2740,7 @@
         "title": "Radio Tía Ecuador",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27425?v=70981b0202dd",
+        "logo": "https://emisoras.ec/og/station/27425?v=ffba9365c746",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -2789,7 +2764,7 @@
         "title": "Radio Universal 1080 AM",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27287?v=48b63956dc1c",
+        "logo": "https://emisoras.ec/og/station/27287?v=34dc4f40fecb",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -2801,7 +2776,7 @@
         "title": "Radio Vega Mega 89.5 FM",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/63519?v=0f3125793d35",
+        "logo": "https://emisoras.ec/og/station/63519?v=af3591d6c5b5",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -2813,7 +2788,7 @@
         "title": "Radio Vigía FM",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27529?v=4f0d86560684",
+        "logo": "https://emisoras.ec/og/station/27529?v=f86467f1294b",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -2837,7 +2812,7 @@
         "title": "Radio Z1",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27285?v=467146d3a478",
+        "logo": "https://emisoras.ec/og/station/27285?v=4614340b370c",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -2861,7 +2836,7 @@
         "title": "Radio Águila",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27543?v=546337729b3e",
+        "logo": "https://emisoras.ec/og/station/27543?v=b13d4c782254",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -2873,13 +2848,13 @@
         "title": "Radioactiva",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27585?v=8dde8264437b",
+        "logo": "https://emisoras.ec/og/station/27585?v=2a4d06e769bd",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://grupomundodigital.com:8673/stream",
-        "id": "rad-d5b9ac5e067340d7"
+        "ref": "https://smartstreamec.com/8028/activa",
+        "id": "rad-627b627a925b3d73"
       },
       {
         "title": "RCS. Guayas",
@@ -2897,7 +2872,7 @@
         "title": "RTP 96.5 FM",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27370?v=8f2b1a364ef0",
+        "logo": "https://emisoras.ec/og/station/27370?v=555d01aca527",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -2921,7 +2896,7 @@
         "title": "SWING RADIOTV",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27460?v=fa3212e9ce44",
+        "logo": "https://emisoras.ec/og/station/27460?v=48be2d92847f",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -2945,7 +2920,7 @@
         "title": "Tv Radio Cristiana Fiel",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/55917?v=4afba0fcce1f",
+        "logo": "https://emisoras.ec/og/station/55917?v=bdaf19085b7f",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -2969,7 +2944,7 @@
         "title": "Unión Radio 580 AM",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27542?v=56aa3c538c5a",
+        "logo": "https://emisoras.ec/og/station/27542?v=d2bc0f2c47e2",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -3005,7 +2980,7 @@
         "title": "WQ Radio",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27233?v=de4a54ef57d9",
+        "logo": "https://emisoras.ec/og/station/27233?v=7ad71f6e9ee6",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -3068,22 +3043,10 @@
         "id": "rad-02fb7d009669372f"
       },
       {
-        "title": "Antisana FM Estéreo",
-        "tvg_id": "",
-        "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27506?v=a55130af4a98",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-          "Referer": "https://emisoras.ec/"
-        },
-        "ref": "https://antisana.moxapps.shop/stream",
-        "id": "rad-3270e1cb13c612e4"
-      },
-      {
         "title": "Arrieros Radio",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/63342?v=8a05613f93a5",
+        "logo": "https://emisoras.ec/og/station/63342?v=5924c88fcec7",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -3119,7 +3082,7 @@
         "title": "BOOM Comunicación",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/97736?v=bee45321872b",
+        "logo": "https://emisoras.ec/og/station/97736?v=a0805db8729a",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -3131,7 +3094,7 @@
         "title": "Celebra La Vida Radio",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/55918?v=225547728240",
+        "logo": "https://emisoras.ec/og/station/55918?v=d7ac3965e9b3",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -3155,7 +3118,7 @@
         "title": "Chiscueth Radio",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/63349?v=df97721746bb",
+        "logo": "https://emisoras.ec/og/station/63349?v=80997a67e6da",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -3167,7 +3130,7 @@
         "title": "Ciberadio",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27546?v=51c25a0bc8b4",
+        "logo": "https://emisoras.ec/og/station/27546?v=681247349286",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -3215,7 +3178,7 @@
         "title": "Contigo FM",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27538?v=072b9de293f6",
+        "logo": "https://emisoras.ec/og/station/27538?v=d31b4c508a53",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -3224,22 +3187,10 @@
         "id": "rad-99c344156d2618b2"
       },
       {
-        "title": "Cultura FM",
-        "tvg_id": "",
-        "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27535?v=293c53f5847c",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-          "Referer": "https://emisoras.ec/"
-        },
-        "ref": "https://streamingecuador.com/stream/americaestereo",
-        "id": "rad-676ccfdb9c894cb3"
-      },
-      {
         "title": "De la Cintura pa Abajo Bachata Clasica",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/106432?v=a7990931cf00",
+        "logo": "https://emisoras.ec/og/station/106432?v=9c2d022da36b",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -3251,7 +3202,7 @@
         "title": "Ecos de Rumiñahui",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27289?v=dace6fbbbddd",
+        "logo": "https://emisoras.ec/og/station/27289?v=4ad952a85ca2",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -3275,7 +3226,7 @@
         "title": "ECUAMIX FM",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/55871?v=c19d7d1084f5",
+        "logo": "https://emisoras.ec/og/station/55871?v=c42cbca3c99e",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -3287,7 +3238,7 @@
         "title": "Ecuatorial FM",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27488?v=c3a252b28a8a",
+        "logo": "https://emisoras.ec/og/station/27488?v=c4953a7d57f3",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -3323,7 +3274,7 @@
         "title": "El Virus Musical",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/91615?v=9adcec922ea8",
+        "logo": "https://emisoras.ec/og/station/91615?v=46f5e45ea4b0",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -3359,7 +3310,7 @@
         "title": "esRadioEcuador",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/52851?v=a18a1a7f0997",
+        "logo": "https://emisoras.ec/og/station/52851?v=09115a2ae0f7",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -3395,7 +3346,7 @@
         "title": "FB Radio 105.7",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27293?v=55171f1e3580",
+        "logo": "https://emisoras.ec/og/station/27293?v=63d6ee32c7bf",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -3424,14 +3375,14 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://streamingecuador.com/stream/americaestereo",
-        "id": "rad-676ccfdb9c894cb3"
+        "ref": "https://canelaradio.makrodigital.com/stream/canelaradioquito",
+        "id": "rad-2e808ceb576466e3"
       },
       {
         "title": "FM Mundo",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27290?v=df0dd31c7258",
+        "logo": "https://emisoras.ec/og/station/27290?v=40db03c48473",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -3443,7 +3394,7 @@
         "title": "HCJB",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27245?v=71ea3723f54e",
+        "logo": "https://emisoras.ec/og/station/27245?v=4fc6e40dffa8",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -3455,7 +3406,7 @@
         "title": "HCJB Kichwa",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27526?v=07a91af26871",
+        "logo": "https://emisoras.ec/og/station/27526?v=8bb187683ea3",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -3467,7 +3418,7 @@
         "title": "Hot 106 Radio Fuego",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27291?v=10623f1c6d46",
+        "logo": "https://emisoras.ec/og/station/27291?v=6363b2ae6657",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -3479,7 +3430,7 @@
         "title": "Ieanjesus",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/55876?v=8a39f6db50c7",
+        "logo": "https://emisoras.ec/og/station/55876?v=878b1f6cd8a0",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -3515,7 +3466,7 @@
         "title": "JM Radio 88.9 FM",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27292?v=ef1cda0ff21c",
+        "logo": "https://emisoras.ec/og/station/27292?v=a6da4a4584a1",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -3539,7 +3490,7 @@
         "title": "JP Radio HD",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/63367?v=cf9398d62957",
+        "logo": "https://emisoras.ec/og/station/63367?v=ea83ed608616",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -3575,7 +3526,7 @@
         "title": "Jumbo Office Radio",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/63370?v=08147dedb9c2",
+        "logo": "https://emisoras.ec/og/station/63370?v=6080fe16b168",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -3623,7 +3574,7 @@
         "title": "JVA Radio Producciones Online",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/94573?v=c7aac305b3e6",
+        "logo": "https://emisoras.ec/og/station/94573?v=e740b58007f0",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -3683,7 +3634,7 @@
         "title": "La Pipol Online",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/54222?v=bff6b952fe32",
+        "logo": "https://emisoras.ec/og/station/54222?v=1413ff9491f8",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -3695,7 +3646,7 @@
         "title": "La Poderosa 92.9 FM",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27530?v=0bed0ac6735f",
+        "logo": "https://emisoras.ec/og/station/27530?v=f6f1f466197c",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -3707,7 +3658,7 @@
         "title": "La Radio Quitus Fm",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/111924?v=d2bde9bb25ad",
+        "logo": "https://emisoras.ec/og/station/111924?v=5d4c86250eb7",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -3719,7 +3670,7 @@
         "title": "La Radio Redonda",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27273?v=8157d7dfa662",
+        "logo": "https://emisoras.ec/og/station/27273?v=8813d99bec83",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -3731,7 +3682,7 @@
         "title": "La Tienda Radio",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27432?v=40cfa2d502a7",
+        "logo": "https://emisoras.ec/og/station/27432?v=01af9ff39f55",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -3755,7 +3706,7 @@
         "title": "La Tuya 1110 AM",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/50990?v=cc0cd2cddf78",
+        "logo": "https://emisoras.ec/og/station/50990?v=0b9e7e5145e3",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -3772,14 +3723,14 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://streamingecuador.com/stream/americaestereo",
-        "id": "rad-676ccfdb9c894cb3"
+        "ref": "https://canelaradio.makrodigital.com/stream/canelaradioquito",
+        "id": "rad-2e808ceb576466e3"
       },
       {
         "title": "Librería Espiritual Radio",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/63393?v=a75f0e84f371",
+        "logo": "https://emisoras.ec/og/station/63393?v=6ac9092aae51",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -3803,7 +3754,7 @@
         "title": "LOS40 Ecuador",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27254?v=a89e7a4e0996",
+        "logo": "https://emisoras.ec/og/station/27254?v=32a57d486aa2",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -3815,7 +3766,7 @@
         "title": "Majestad FM",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27571?v=81eef8fc83dc",
+        "logo": "https://emisoras.ec/og/station/27571?v=bfaa2dfb8981",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -3827,7 +3778,7 @@
         "title": "Maniática Radio",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/107274?v=45908674d2b4",
+        "logo": "https://emisoras.ec/og/station/107274?v=d23ebf65fe70",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -3875,7 +3826,7 @@
         "title": "Nuevo Tiempo Ecuador",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27299?v=34bafb4c45ad",
+        "logo": "https://emisoras.ec/og/station/27299?v=c24a46116cd4",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -3894,18 +3845,6 @@
         },
         "ref": "https://stream.zeno.fm/9rjpk0brsu9uv",
         "id": "rad-f85f47a7bb7b289c"
-      },
-      {
-        "title": "Onda 8 Ecuador",
-        "tvg_id": "",
-        "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27444?v=5430552778b8",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-          "Referer": "https://emisoras.ec/"
-        },
-        "ref": "https://stream.zeno.fm/nw2pv6k9r2zuv",
-        "id": "rad-cdf3875c544e64e8"
       },
       {
         "title": "Pati Pati Cumbia 24/7",
@@ -3935,7 +3874,7 @@
         "title": "Ponte Once Radio",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/63414?v=6bdc6e546f72",
+        "logo": "https://emisoras.ec/og/station/63414?v=b1928a9c0faa",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -3995,7 +3934,7 @@
         "title": "Radio Andina Ecuador Online Digital",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/98537?v=40e63a75ae9a",
+        "logo": "https://emisoras.ec/og/station/98537?v=7e10b2c2df0e",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -4007,7 +3946,7 @@
         "title": "Radio Canela",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27378?v=d0cbc4ece15b",
+        "logo": "https://emisoras.ec/og/station/27378?v=b382a7607fba",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -4019,7 +3958,7 @@
         "title": "Radio Católica Nacional (RCN Católica)",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27371?v=8ed3cf31275e",
+        "logo": "https://emisoras.ec/og/station/27371?v=abddf8358d70",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -4036,14 +3975,14 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://streamingecuador.com/stream/americaestereo",
-        "id": "rad-676ccfdb9c894cb3"
+        "ref": "https://canelaradio.makrodigital.com/stream/canelaradioquito",
+        "id": "rad-2e808ceb576466e3"
       },
       {
         "title": "Radio Centro Ecuador 97.7 FM",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27570?v=41def0b8a452",
+        "logo": "https://emisoras.ec/og/station/27570?v=0c7d0810edd5",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -4055,7 +3994,7 @@
         "title": "Radio Chone Online lá Poderosa",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/63428?v=dda3e67d6fc5",
+        "logo": "https://emisoras.ec/og/station/63428?v=e6c4c046f4ff",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -4067,7 +4006,7 @@
         "title": "Radio Cobertura FM 104.1",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27495?v=514948b10a7f",
+        "logo": "https://emisoras.ec/og/station/27495?v=a1ce65b73fe1",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -4091,7 +4030,7 @@
         "title": "Radio Dimensión Ecuador",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/97009?v=f3f3ad9ce321",
+        "logo": "https://emisoras.ec/og/station/97009?v=e85b433775e3",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -4139,7 +4078,7 @@
         "title": "Radio El Tiempo",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/110803?v=50cb6ce05a03",
+        "logo": "https://emisoras.ec/og/station/110803?v=27e33920ebad",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -4151,7 +4090,7 @@
         "title": "Radio EnergíaFM",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27443?v=1938896df570",
+        "logo": "https://emisoras.ec/og/station/27443?v=18954156212e",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -4175,7 +4114,7 @@
         "title": "Radio ESPE",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27407?v=b53ad21bd721",
+        "logo": "https://emisoras.ec/og/station/27407?v=beebaf2264bc",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -4199,7 +4138,7 @@
         "title": "Radio Francisco Estéreo",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27255?v=feafcc6b8000",
+        "logo": "https://emisoras.ec/og/station/27255?v=ecdd9ce2464b",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -4211,7 +4150,7 @@
         "title": "Radio Futura",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27295?v=8ce4d6d0ef2d",
+        "logo": "https://emisoras.ec/og/station/27295?v=436dc321d7f3",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -4235,7 +4174,7 @@
         "title": "Radio Gitana 94.9 FM",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27296?v=814604d66f3d",
+        "logo": "https://emisoras.ec/og/station/27296?v=f2133ca9327b",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -4283,7 +4222,7 @@
         "title": "Radio Karisma FM",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/55881?v=441c2a866640",
+        "logo": "https://emisoras.ec/og/station/55881?v=de837195a884",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -4307,7 +4246,7 @@
         "title": "Radio La Otra FM",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27321?v=83a5180581c3",
+        "logo": "https://emisoras.ec/og/station/27321?v=0a05536de188",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -4343,7 +4282,7 @@
         "title": "Radio La Red 102.1 FM",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27250?v=1bcfabe25453",
+        "logo": "https://emisoras.ec/og/station/27250?v=3ede568ed576",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -4355,7 +4294,7 @@
         "title": "Radio La Rumbera 99.7 FM",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27534?v=60ef7ccbf46e",
+        "logo": "https://emisoras.ec/og/station/27534?v=02e1abde7925",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -4391,7 +4330,7 @@
         "title": "Radio Latin Beat",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/63392?v=e8aee9b28b2b",
+        "logo": "https://emisoras.ec/og/station/63392?v=5c10954a4b74",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -4403,7 +4342,7 @@
         "title": "Radio Latina (La Primera)",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27298?v=def8cbb89622",
+        "logo": "https://emisoras.ec/og/station/27298?v=c0c247e21bd4",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -4451,7 +4390,7 @@
         "title": "Radio Memoria EC",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/63399?v=919982f0fd82",
+        "logo": "https://emisoras.ec/og/station/63399?v=94d300a3c084",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -4487,7 +4426,7 @@
         "title": "Radio Mundo Deportivo",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/55909?v=a841678c5bbd",
+        "logo": "https://emisoras.ec/og/station/55909?v=4d99ebea5adf",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -4511,7 +4450,7 @@
         "title": "Radio Music Station FM",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/63465?v=b59a2a638531",
+        "logo": "https://emisoras.ec/og/station/63465?v=d1583e037fb1",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -4547,7 +4486,7 @@
         "title": "Radio Pichincha",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27523?v=b3a5e0e0d17f",
+        "logo": "https://emisoras.ec/og/station/27523?v=1384809f12d8",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -4559,7 +4498,7 @@
         "title": "Radio Play Internacional",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27406?v=7008ccf8b9f4",
+        "logo": "https://emisoras.ec/og/station/27406?v=db9663b7c03c",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -4583,7 +4522,7 @@
         "title": "Radio Quito",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27251?v=5bc7120f9496",
+        "logo": "https://emisoras.ec/og/station/27251?v=651121de9fca",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -4631,7 +4570,7 @@
         "title": "Radio Rockett",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/78606?v=2e4b77cb535b",
+        "logo": "https://emisoras.ec/og/station/78606?v=40bca239cef3",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -4643,7 +4582,7 @@
         "title": "Radio Sensación 800 AM",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27539?v=265a777cf52e",
+        "logo": "https://emisoras.ec/og/station/27539?v=34fac905edfb",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -4667,7 +4606,7 @@
         "title": "Radio Sucesos 101.7 FM",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27252?v=9fad8a9cecf3",
+        "logo": "https://emisoras.ec/og/station/27252?v=428b9b7ec470",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -4679,7 +4618,7 @@
         "title": "Radio Super K 1200 AM",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27429?v=4c7be968c77d",
+        "logo": "https://emisoras.ec/og/station/27429?v=90fdbf3702b4",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -4703,7 +4642,7 @@
         "title": "RADIO Tambillo FM",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27510?v=f97fa6e559a4",
+        "logo": "https://emisoras.ec/og/station/27510?v=057dd590456a",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -4715,25 +4654,13 @@
         "title": "Radio Tambo Mix",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27486?v=2c28cdf69d9d",
+        "logo": "https://emisoras.ec/og/station/27486?v=b5f6ea992de9",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
         "ref": "https://stream.zeno.fm/gey7t9er11zuv",
         "id": "rad-cf8fc52ef1c223fc"
-      },
-      {
-        "title": "Radio Universitaria",
-        "tvg_id": "",
-        "kind": "live",
-        "logo": "https://emisoras.ec/og/station/52843?v=9619d804429d",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-          "Referer": "https://emisoras.ec/"
-        },
-        "ref": "https://canelaradio.makrodigital.com/stream/canelaradioquito",
-        "id": "rad-2e808ceb576466e3"
       },
       {
         "title": "Radio VIP FM",
@@ -4768,8 +4695,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://canelaradio.makrodigital.com/stream/canelaradioquito",
-        "id": "rad-2e808ceb576466e3"
+        "ref": "https://stream-284.surfernetwork.com/p6dy80yt6s8uv",
+        "id": "rad-5cd0a743b47dc6d6"
       },
       {
         "title": "Red Aleluya Ecuador",
@@ -4823,7 +4750,7 @@
         "title": "Salzuca Radio",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/63511?v=e6bfdb93114b",
+        "logo": "https://emisoras.ec/og/station/63511?v=2f93c851b75d",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -4847,7 +4774,7 @@
         "title": "Stacion FM",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27519?v=9a9f9a796178",
+        "logo": "https://emisoras.ec/og/station/27519?v=10e4407d493b",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -4859,7 +4786,7 @@
         "title": "Swing Latino Ec",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27333?v=649eb62695c1",
+        "logo": "https://emisoras.ec/og/station/27333?v=a9f032a7e1e5",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -4876,14 +4803,14 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://streamingecuador.com/stream/americaestereo",
-        "id": "rad-676ccfdb9c894cb3"
+        "ref": "https://stream2.mcvhost.com/taki-nina-radio",
+        "id": "rad-53e81c64f029d733"
       },
       {
         "title": "Tropical FM",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/63517?v=cbfb9729f9b0",
+        "logo": "https://emisoras.ec/og/station/63517?v=fd1fea7ed1ab",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -4895,7 +4822,7 @@
         "title": "Urgente Radio",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27556?v=efcf1d26e886",
+        "logo": "https://emisoras.ec/og/station/27556?v=f350afe57e20",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -4919,7 +4846,7 @@
         "title": "Variedades - MEGARADIO",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/100651?v=1443cdfe2dbe",
+        "logo": "https://emisoras.ec/og/station/100651?v=d59edee63ae5",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -4931,7 +4858,7 @@
         "title": "Variedades - REGGAE RADIO",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/100650?v=46be77bd9b5b",
+        "logo": "https://emisoras.ec/og/station/100650?v=e063827ebc0b",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -4955,7 +4882,7 @@
         "title": "Variedades Radio Djs",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/63518?v=2e17fc7fc195",
+        "logo": "https://emisoras.ec/og/station/63518?v=ebea3c82e18e",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -4979,7 +4906,7 @@
         "title": "Yha!!radio",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/63524?v=63435d587aa1",
+        "logo": "https://emisoras.ec/og/station/63524?v=b2b7d74c088e",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -4991,7 +4918,7 @@
         "title": "YK3 RADIO OFC",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/63522?v=f98dfdade250",
+        "logo": "https://emisoras.ec/og/station/63522?v=09747314816e",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -5003,7 +4930,7 @@
         "title": "Zona Mega Radio",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/87677?v=7943c66437a9",
+        "logo": "https://emisoras.ec/og/station/87677?v=f7f04bb12b17",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -5015,7 +4942,7 @@
         "title": "Área Deportiva 99.3 FM",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://emisoras.ec/og/station/27288?v=3ef295657943",
+        "logo": "https://emisoras.ec/og/station/27288?v=eadd1b60a855",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
@@ -5032,8 +4959,8 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "Referer": "https://emisoras.ec/"
         },
-        "ref": "https://canelaradio.makrodigital.com/stream/canelaradioquito",
-        "id": "rad-2e808ceb576466e3"
+        "ref": "https://radiostreaming.pro/8080/;",
+        "id": "rad-7a6d365330735628"
       }
     ]
   }
