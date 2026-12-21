@@ -241,6 +241,17 @@
         "id": "ch-933b11fe2209cf44"
       },
       {
+        "title": "Radio FM Mundo Quito (1080p)",
+        "tvg_id": "RadioFMMundoQuito.ec@SD",
+        "kind": "live",
+        "logo": "https://i.imgur.com/1nNnYQO.png",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+        },
+        "ref": "https://video2.makrodigital.com/fmmundo/fmmundo/playlist.m3u8",
+        "id": "ch-1311ab8791e6fced"
+      },
+      {
         "title": "Gamavision (1080p)",
         "tvg_id": "Gamavision.ec@SD",
         "kind": "live",
@@ -283,6 +294,28 @@
         },
         "ref": "https://cloud37.ecuatel.com/iglesia2020/Stream1/playlist.m3u8",
         "id": "ch-bb6a510c8feb7d9f"
+      },
+      {
+        "title": "Infinita TV (1080p)",
+        "tvg_id": "InfinitaTV.ec@SD",
+        "kind": "live",
+        "logo": "https://i.imgur.com/1nHxdkR.png",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+        },
+        "ref": "https://s2.tvdatta.com:3753/hybrid/play.m3u8",
+        "id": "ch-12ff46b963b644b9"
+      },
+      {
+        "title": "Radio La Nueva 97.7 FM Tulcan (1080p)",
+        "tvg_id": "RadioLaNueva977FMTulcan.ec@SD",
+        "kind": "live",
+        "logo": "https://i.imgur.com/19FN4Lp.png",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+        },
+        "ref": "https://sv72.ecuaradiotv.net/lanuevatv/live/playlist.m3u8",
+        "id": "ch-eb3e0c492b05c5e6"
       },
       {
         "title": "La Perla Radio TV (720p) [Not 24/7]",
@@ -418,17 +451,6 @@
         "id": "ch-66d807b4904d4ee1"
       },
       {
-        "title": "Planeta Channel [Not 24/7]",
-        "tvg_id": "PlanetaChannel.ec@SD",
-        "kind": "live",
-        "logo": "https://i.imgur.com/XyBKaXI.png",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
-        },
-        "ref": "https://vs20.live.opencaster.com/planetachannel_089eff6d/index.m3u8",
-        "id": "ch-054d007144a635ac"
-      },
-      {
         "title": "Puruwa TV (1080p)",
         "tvg_id": "PuruwaTV.ec@SD",
         "kind": "live",
@@ -493,17 +515,6 @@
         },
         "ref": "http://157.100.248.242:8080/RTSHD/index.m3u8",
         "id": "ch-1d5d4861e2ef9a80"
-      },
-      {
-        "title": "RTV Riobamba (720p) [Not 24/7]",
-        "tvg_id": "RTV.ec@SD",
-        "kind": "live",
-        "logo": "https://i.imgur.com/DzxGHRZ.png",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
-        },
-        "ref": "https://sv72.ecuaradiotv.net/rtvhd/live/manifest.m3u8",
-        "id": "ch-fc137872384b05ba"
       },
       {
         "title": "Sono Onda TV (720p)",
@@ -768,17 +779,6 @@
         },
         "ref": "https://canalsur.streamseguro.com/hls/canalsur-master.m3u8",
         "id": "ch-06e7588145e01317"
-      },
-      {
-        "title": "Ecua Stereo Radio TV (720p)",
-        "tvg_id": "EcuaStereoRadioTV.ec@SD",
-        "kind": "live",
-        "logo": "https://i.imgur.com/tnFZY5O.png",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
-        },
-        "ref": "https://video.misistemareseller.com:3027/live/ecuastereotvlive.m3u8",
-        "id": "ch-d7bbb59ee7b1d005"
       },
       {
         "title": "Nortvision (720p)",
