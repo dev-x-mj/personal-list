@@ -18,45 +18,15 @@ IPTV_API_LOGOS = "https://iptv-org.github.io/api/logos.json"
 USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
 
 ARCHIVO_PROPIOS = "mis_canales.m3u"
+ARCHIVO_EXTRA = "extra_list.m3u"
 
-MIS_CANALES_RESPALDO = """
-#EXTINF:-1 tvg-id="DragonBall_24/7_1" tvg-name="DB/Z" tvg-logo="https://www.vertvcable.com/wp-content/uploads/2026/07/dagonballz.jpg" group-title="24/7 y más (Experimental)",Dragon Ball/DBZ 24/7
-https://183.bozztv.com/giatv/giatv-dball/dball/playlist.m3u8
-
-#EXTINF:-1 tvg-id="simpsons_1" tvg-name="simpsons" tvg-logo="" group-title="24/7 y más (Experimental)",Los Simpsons 24/7
-https://live20.bozztv.com/akamaissh101/ssh101/simplat/playlist.m3u8
-
-#EXTINF:-1 tvg-id="simpsons_2" tvg-name="simpsons" tvg-logo="" group-title="24/7 y más (Experimental)",Los Simpsons 24/7 (Op.2)
-https://lbgo.bozztv.com/ssh101/ssh101/simptestnews/playlist.m3u8
-
-#EXTINF:-1 tvg-id="caricaturas_1" tvg-name="caricaturas" tvg-logo="" group-title="24/7 y más (Experimental)",Caricaturas 24/7
-https://lbgo.bozztv.com/ssh101/ssh101/tvwxfxxgo/playlist.m3u8
-
-#EXTINF:-1 tvg-id="chavo_1" tvg-name="Chavo8" tvg-logo="" group-title="24/7 y más (Experimental)",Chavo del 8 24/7
-https://live20.bozztv.com/giatvplayout7/giatv-211465/playlist.m3u8
-
-#EXTINF:-1 tvg-id="chespirito_1" tvg-name="Chespirito" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/93/Chespirito_Cut_1617889980592.png" group-title="24/7 y más (Experimental)",Chespirito 24/7
-https://live20.bozztv.com/giatvplayout7/giatv-211111/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Locomotion_1" tvg-name="locomotion" tvg-logo="https://ibb.co/8gBHbjMs" group-title="24/7 y más (Experimental)",Locomotion
-http://146.19.49.197:81/live/loco_hi/index.m3u8
-
-#EXTINF:-1 tvg-id="magickids" tvg-name="Magic Kids" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d6/Logomagic96.png" group-title="24/7 y más (Experimental)",Magic Kids
-https://kiiroilabs.ddns.net/magickids/stream/stream.m3u8
-
-#EXTINF:-1 tvg-id="Espn_1" tvg-name="ESPN" tvg-logo="http://cdn.iconscout.com/icon/free/png-512/free-espn-logo-icon-svg-download-png-461787.png" group-title="Deportes",ESPN
-http://190.61.101.11:7050/play/a09k/index.m3u8?hls
-
-#EXTINF:-1 tvg-id="Espn2" tvg-name="ESPN_2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/960px-ESPN2_logo.svg.png" group-title="Deportes",ESPN 2
-http://190.61.101.11:7050/play/a05c/index.m3u8?hls
-"""
 
 def encontrar_ejecutable():
     for herramienta in ["ffprobe", "ffmpeg"]:
         ruta = shutil.which(herramienta)
         if ruta:
             return herramienta, ruta
-            
+
     rutas_posibles = [
         r"C:\ffmpeg\bin\ffprobe.exe",
         r"C:\ffmpeg\bin\ffmpeg.exe",
@@ -69,10 +39,12 @@ def encontrar_ejecutable():
             ejecutable = encontrados[0]
             tipo = "ffprobe" if "ffprobe" in ejecutable.lower() else "ffmpeg"
             return tipo, ejecutable
-            
+
     return None, None
 
+
 TIPO_HERRAMIENTA, RUTA_FFMPEG = encontrar_ejecutable()
+
 
 def normalize_text(text):
     if not text:
@@ -82,6 +54,7 @@ def normalize_text(text):
     text = re.sub(r'\(.*?\)', '', text)
     text = re.sub(r'\b(hd|fhd|sd|uhd|4k|tv|ec|ecuador|24/7|canal)\b', '', text)
     return re.sub(r'[^a-z0-9]', '', text)
+
 
 def fetch_text(url):
     print(f"Descargando {url}...")
@@ -93,14 +66,15 @@ def fetch_text(url):
         print(f"  -> Error descargando {url}: {e}")
         return ""
 
+
 def cargar_base_logos():
     print("Cargando logos desde la API oficial de iptv-org...")
     raw_logos = fetch_text(IPTV_API_LOGOS)
     raw_channels = fetch_text(IPTV_API_CHANNELS)
-    
+
     logos_por_id = {}
     logos_por_nombre = {}
-    
+
     if raw_logos:
         try:
             for item in json.loads(raw_logos):
@@ -125,14 +99,15 @@ def cargar_base_logos():
                         logos_por_nombre[norm] = logo_url
         except Exception as e:
             print(f"  -> Error leyendo channels.json: {e}")
-            
+
     print(f"  -> {len(logos_por_id)} logos por ID y {len(logos_por_nombre)} por nombre listos.")
     return logos_por_id, logos_por_nombre
+
 
 def buscar_logo(tvg_id, nombre, logo_actual, logos_id, logos_nombre, es_radio=False):
     if logo_actual and logo_actual.strip().startswith("http") and logo_actual.strip() != DEFAULT_LOGO:
         return logo_actual.strip()
-        
+
     # Si es radio y no trajo logo, no cruzar con canales de TV para evitar logos equivocados
     if es_radio:
         return DEFAULT_LOGO
@@ -141,44 +116,45 @@ def buscar_logo(tvg_id, nombre, logo_actual, logos_id, logos_nombre, es_radio=Fa
         id_clean = tvg_id.lower().split('@')[0].strip()
         if id_clean in logos_id:
             return logos_id[id_clean]
-            
+
     norm = normalize_text(nombre)
     if norm in logos_nombre:
         return logos_nombre[norm]
-        
+
     if len(norm) >= 4:
         for key_nombre, url_logo in logos_nombre.items():
             if len(key_nombre) >= 4 and (norm in key_nombre or key_nombre in norm):
                 return url_logo
-                
+
     return DEFAULT_LOGO
+
 
 def parse_m3u(lines, logos_id, logos_nombre, override_group=None, es_radio=False):
     items = []
     current_item = None
-    
+
     for line in lines:
         line = line.strip()
         if not line:
             continue
-            
+
         if line.startswith("#EXTINF:"):
             tvg_id_match = re.search(r'tvg-id="([^"]*)"', line)
             logo_match = re.search(r'tvg-logo="([^"]*)"', line)
             group_match = re.search(r'group-title="([^"]*)"', line)
-            
+
             name = line.split(',')[-1].strip() or "Canal Desconocido"
             tvg_id = tvg_id_match.group(1) if tvg_id_match else ""
             raw_logo = logo_match.group(1) if logo_match else ""
-            
+
             logo = buscar_logo(tvg_id, name, raw_logo, logos_id, logos_nombre, es_radio=es_radio)
-            
+
             if override_group:
                 group = override_group
             else:
                 base_group = group_match.group(1).strip() if group_match else ("General" if es_radio else "Canales Propios")
                 group = f"{base_group} (Radios)" if es_radio else base_group
-            
+
             current_item = {
                 "title": name,
                 "tvg_id": tvg_id,
@@ -187,13 +163,13 @@ def parse_m3u(lines, logos_id, logos_nombre, override_group=None, es_radio=False
                 "_groupName": group,
                 "headers": {}
             }
-            
+
         elif line.startswith("#EXTVLCOPT:") and current_item:
             if "http-user-agent=" in line.lower():
                 current_item["headers"]["User-Agent"] = line.split("=", 1)[1].strip()
             elif "http-referrer=" in line.lower():
                 current_item["headers"]["Referer"] = line.split("=", 1)[1].strip()
-                
+
         elif line.startswith("http") and current_item:
             if "|" in line:
                 base_url, params = line.split("|", 1)
@@ -203,16 +179,17 @@ def parse_m3u(lines, logos_id, logos_nombre, override_group=None, es_radio=False
                         current_item["headers"][k] = v
             else:
                 base_url = line
-                
+
             if "User-Agent" not in current_item["headers"]:
                 current_item["headers"]["User-Agent"] = USER_AGENT
-                
+
             current_item["ref"] = base_url.strip()
             current_item["id"] = ("rad-" if es_radio else "ch-") + hashlib.sha1(base_url.encode('utf-8')).hexdigest()[:16]
             items.append(current_item)
             current_item = None
-            
+
     return items
+
 
 def verificar_stream_video(canal):
     if not RUTA_FFMPEG:
@@ -221,7 +198,7 @@ def verificar_stream_video(canal):
     url = canal["ref"]
     ua = canal["headers"].get("User-Agent", USER_AGENT)
     referer = canal["headers"].get("Referer", "")
-    
+
     headers_str = f"User-Agent: {ua}\r\n"
     if referer:
         headers_str += f"Referer: {referer}\r\n"
@@ -237,11 +214,11 @@ def verificar_stream_video(canal):
             RUTA_FFMPEG, "-v", "error", "-headers", headers_str,
             "-rw_timeout", "8000000", "-i", url, "-t", "1", "-f", "null", "-"
         ]
-    
+
     try:
         res = subprocess.run(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE, timeout=12)
         valido = ("video" in res.stdout.decode('utf-8', errors='ignore')) if TIPO_HERRAMIENTA == "ffprobe" else (res.returncode == 0)
-            
+
         if valido:
             print(f"  [ACTIVO] {canal['title']}")
             return canal
@@ -255,11 +232,12 @@ def verificar_stream_video(canal):
         print(f"  [ERROR] {canal['title']} -> Eliminado")
         return None
 
+
 def filtrar_canales_activos(canales, max_workers=12):
     if not RUTA_FFMPEG:
         print("\n[AVISO] No se encontró ffprobe/ffmpeg en el sistema. Se omitirá el filtro de video.")
         return canales
-        
+
     print(f"\nVerificando señal de video con {TIPO_HERRAMIENTA} en {len(canales)} canales de TV...")
     activos = []
     with concurrent.futures.ThreadPoolExecutor(max_workers=max_workers) as executor:
@@ -268,7 +246,8 @@ def filtrar_canales_activos(canales, max_workers=12):
                 activos.append(r)
     return activos
 
-def generar_addon_stremio(catalogo_final, base_dir="addon"):
+
+def generar_addon_stremio(catalogo_final, base_dir="addon", addon_id="org.ecuador.iptv.clean", addon_name="TV+"):
     if os.path.exists(base_dir):
         shutil.rmtree(base_dir)
 
@@ -329,7 +308,7 @@ def generar_addon_stremio(catalogo_final, base_dir="addon"):
             with open(f"{base_dir}/stream/tv/{stremio_id}.json", "w", encoding="utf-8") as f:
                 json.dump({"streams": [stream_obj]}, f, ensure_ascii=False)
 
-        encoded_genre = urllib.parse.quote(grupo)
+        encoded_genre = urllib.parse.quote(grupo, safe="")
         with open(f"{base_dir}/catalog/tv/ecuador_tv/genre={encoded_genre}.json", "w", encoding="utf-8") as f:
             json.dump({"metas": metas_categoria}, f, ensure_ascii=False)
 
@@ -337,10 +316,10 @@ def generar_addon_stremio(catalogo_final, base_dir="addon"):
         json.dump({"metas": todas_las_metas}, f, ensure_ascii=False)
 
     manifest = {
-        "id": "org.ecuador.iptv.clean",
-        "version": "1.0.0",
-        "name": "Ecuador TV & Radios",
-        "description": "Canales de TV verificados con FFmpeg y radios de Ecuador.",
+        "id": addon_id,
+        "version": "1.2.0",
+        "name": addon_name,
+        "description": "Canales de TV verificados con FFmpeg.",
         "logo": DEFAULT_LOGO,
         "resources": ["catalog", "meta", "stream"],
         "types": ["tv"],
@@ -349,7 +328,7 @@ def generar_addon_stremio(catalogo_final, base_dir="addon"):
             {
                 "type": "tv",
                 "id": "ecuador_tv",
-                "name": "TV & Radios EC",
+                "name": addon_name,
                 "extra": [
                     {
                         "name": "genre",
@@ -363,27 +342,69 @@ def generar_addon_stremio(catalogo_final, base_dir="addon"):
     with open(f"{base_dir}/manifest.json", "w", encoding="utf-8") as f:
         json.dump(manifest, f, ensure_ascii=False, indent=2)
 
-    print(f"[OK] Addon de Stremio/Nuvio generado en '{base_dir}/manifest.json' con {len(todas_las_metas)} canales.")
+    print(f"[OK] Addon '{addon_name}' generado en '{base_dir}/manifest.json' con {len(todas_las_metas)} canales.")
+
+
+def agrupar_por_categorias(lista_items):
+    categorias = {}
+    for item in lista_items:
+        # Hacemos una copia para no borrar _groupName del objeto original
+        copia = dict(item)
+        grupo = copia.pop("_groupName")
+        group_id = re.sub(
+            r'[^a-z0-9]', '-',
+            unicodedata.normalize('NFKD', grupo.lower()).encode('ASCII', 'ignore').decode('utf-8')
+        ).strip('-')
+
+        if group_id not in categorias:
+            categorias[group_id] = {"id": group_id, "title": grupo, "items": []}
+        categorias[group_id]["items"].append(copia)
+    return list(categorias.values())
+
+
+def guardar_m3u(catalogo, nombre_archivo):
+    with open(nombre_archivo, "w", encoding="utf-8") as f:
+        f.write('#EXTM3U url-tvg="https://iptv-org.github.io/epg/guides/ec.xml"\n')
+        for cat in catalogo:
+            grupo = cat["title"]
+            for canal in cat["items"]:
+                tvg_id = canal["tvg_id"] if canal["tvg_id"] else canal["id"]
+                ua = canal["headers"].get("User-Agent", USER_AGENT)
+                ref = canal["headers"].get("Referer", "")
+
+                f.write(f'#EXTINF:-1 tvg-id="{tvg_id}" tvg-logo="{canal["logo"]}" group-title="{grupo}",{canal["title"]}\n')
+                f.write(f'#EXTVLCOPT:http-user-agent={ua}\n')
+                if ref:
+                    f.write(f'#EXTVLCOPT:http-referrer={ref}\n')
+                f.write(f'{canal["ref"]}\n')
+
 
 def main():
     logos_id, logos_nombre = cargar_base_logos()
     canales_tv = []
-    
-    # 1. Canales propios
+
+    # 1. Canales propios (estables)
     if os.path.exists(ARCHIVO_PROPIOS):
         print(f"Leyendo canales propios desde {ARCHIVO_PROPIOS}...")
         with open(ARCHIVO_PROPIOS, "r", encoding="utf-8") as f:
             lineas_propios = f.read().splitlines()
+        canales_tv.extend(parse_m3u(lineas_propios, logos_id, logos_nombre))
     else:
-        print("Leyendo canales propios integrados...")
-        lineas_propios = MIS_CANALES_RESPALDO.strip().splitlines()
-        
-    canales_tv.extend(parse_m3u(lineas_propios, logos_id, logos_nombre))
-    
+        print(f"[AVISO] No se encontró {ARCHIVO_PROPIOS}.")
+
+    # 1.5 Canales de prueba (extra_list.m3u)
+    if os.path.exists(ARCHIVO_EXTRA):
+        print(f"Leyendo canales de prueba desde {ARCHIVO_EXTRA}...")
+        with open(ARCHIVO_EXTRA, "r", encoding="utf-8") as f:
+            lineas_extra = f.read().splitlines()
+        canales_tv.extend(parse_m3u(lineas_extra, logos_id, logos_nombre))
+    else:
+        print(f"[INFO] No se encontró {ARCHIVO_EXTRA}, omitiendo.")
+
     # 2. Canales de TV Ecuador (iptv-org)
     lineas_ec = fetch_text(ECUADOR_URL).splitlines()
     canales_tv.extend(parse_m3u(lineas_ec, logos_id, logos_nombre, override_group="Ecuador"))
-    
+
     # 3. Filtrar señal de video únicamente en canales de TV
     canales_vivos = filtrar_canales_activos(canales_tv, max_workers=12)
     print(f"\nResultado TV: {len(canales_vivos)} de {len(canales_tv)} canales tienen video activo.")
@@ -393,40 +414,37 @@ def main():
     radios_ec = parse_m3u(lineas_radios, logos_id, logos_nombre, es_radio=True)
     print(f"Radios cargadas: {len(radios_ec)} emisoras integradas.")
 
-    # Unir todo en el orden deseado: Propios -> TV Ecuador -> Radios Ecuador
-    todos_los_items = canales_vivos + radios_ec
-    
-    categorias = {}
-    for item in todos_los_items:
-        grupo = item.pop("_groupName")
-        group_id = re.sub(r'[^a-z0-9]', '-', unicodedata.normalize('NFKD', grupo.lower()).encode('ASCII', 'ignore').decode('utf-8')).strip('-')
-        
-        if group_id not in categorias:
-            categorias[group_id] = {"id": group_id, "title": grupo, "items": []}
-        categorias[group_id]["items"].append(item)
-        
-    catalogo_final = list(categorias.values())
-    
+    # 5. Crear los dos catálogos separados de raíz
+    catalogo_completo = agrupar_por_categorias(canales_vivos + radios_ec)
+    catalogo_solo_tv = agrupar_por_categorias(canales_vivos)
+
+    # 6. Guardar JSON y M3U Completo (TV + Radios)
     with open("catalogo.json", "w", encoding="utf-8") as f:
-        json.dump(catalogo_final, f, ensure_ascii=False, indent=2)
-        
-    with open("ecuador_completo.m3u", "w", encoding="utf-8") as f:
-        f.write('#EXTM3U url-tvg="https://iptv-org.github.io/epg/guides/ec.xml"\n')
-        for cat in catalogo_final:
-            grupo = cat["title"]
-            for canal in cat["items"]:
-                tvg_id = canal["tvg_id"] if canal["tvg_id"] else canal["id"]
-                ua = canal["headers"].get("User-Agent", USER_AGENT)
-                ref = canal["headers"].get("Referer", "")
-                
-                f.write(f'#EXTINF:-1 tvg-id="{tvg_id}" tvg-logo="{canal["logo"]}" group-title="{grupo}",{canal["title"]}\n')
-                f.write(f'#EXTVLCOPT:http-user-agent={ua}\n')
-                if ref:
-                    f.write(f'#EXTVLCOPT:http-referrer={ref}\n')
-                f.write(f'{canal["ref"]}\n')
-                
-    print("[OK] Archivos 'catalogo.json' y 'ecuador_completo.m3u' generados con TV y Radios.")
-    generar_addon_stremio(catalogo_final)
+        json.dump(catalogo_completo, f, ensure_ascii=False, indent=2)
+    guardar_m3u(catalogo_completo, "ecuador_completo.m3u")
+
+    # 7. Guardar JSON y M3U Solo TV (incluye propios, extra_list e iptv-org; excluye radios de audio puro)
+    with open("catalogo_tv.json", "w", encoding="utf-8") as f:
+        json.dump(catalogo_solo_tv, f, ensure_ascii=False, indent=2)
+    guardar_m3u(catalogo_solo_tv, "tv_ecuador.m3u")
+
+    print("[OK] Generados: 'ecuador_completo.m3u' (Todo) y 'tv_ecuador.m3u' (Solo TV).")
+
+    # 8. Generar ambos addons de Stremio/Nuvio
+    generar_addon_stremio(
+        catalogo_completo,
+        base_dir="addon",
+        addon_id="org.ecuador.iptv.full",
+        addon_name="TV Plus (Con Radios)"
+    )
+
+    generar_addon_stremio(
+        catalogo_solo_tv,
+        base_dir="addon-tv",
+        addon_id="org.ecuador.iptv.solo",
+        addon_name="TV Plus (Solo TV)"
+    )
+
 
 if __name__ == "__main__":
     main()

@@ -2,7 +2,7 @@ name: Actualizar Lista IPTV Ecuador
 
 on:
   schedule:
-    # Se ejecuta 2 veces al día: 13:00 UTC (8:00 AM Ecuador) y 01:00 UTC (8:00 PM Ecuador)
+    # Se ejecuta 2 veces al día
     - cron: '0 1,13 * * *'
   # Permite ejecutarlo manualmente desde la pestaña "Actions" en GitHub
   workflow_dispatch:
@@ -35,7 +35,7 @@ jobs:
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
-          git add -A catalogo.json ecuador_completo.m3u addon/
+          git add -A catalogo.json catalogo_tv.json ecuador_completo.m3u tv_ecuador.m3u addon/ addon-tv/
           git diff --quiet && git diff --staged --quiet || (git commit -m "Actualización automática de canales activos y addon" && git push)
 
       - name: Purgar caché en jsDelivr CDN
@@ -43,5 +43,8 @@ jobs:
           sleep 5
           curl -s "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/addon/manifest.json" > /dev/null
           curl -s "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/addon/catalog/tv/ecuador_tv.json" > /dev/null
+          curl -s "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/addon-tv/manifest.json" > /dev/null
+          curl -s "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/addon-tv/catalog/tv/ecuador_tv.json" > /dev/null
           curl -s "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/ecuador_completo.m3u" > /dev/null
+          curl -s "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/tv_ecuador.m3u" > /dev/null
           curl -s "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/catalogo.json" > /dev/null
