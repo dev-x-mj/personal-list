@@ -126,6 +126,28 @@
     "title": "Ecuador",
     "items": [
       {
+        "title": "Teleamazonas HD",
+        "tvg_id": "",
+        "kind": "live",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Logoteleamazonas.png",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+        },
+        "ref": "http://192.141.98.91:8000/play/a1nh/index.m3u8",
+        "id": "ch-c7eb8149db222c45"
+      },
+      {
+        "title": "Teleamazonas HD [Opc.2]",
+        "tvg_id": "",
+        "kind": "live",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Logoteleamazonas.png",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+        },
+        "ref": "http://177.53.152.117:8000/play/a01k/index.m3u8",
+        "id": "ch-8079ddc92444435f"
+      },
+      {
         "title": "Radio America Estereo Guayaquil (360p)",
         "tvg_id": "RadioAmericaEstereoGuayaquil.ec@SD",
         "kind": "live",
@@ -818,17 +840,6 @@
         },
         "ref": "https://video.compuwebecuador.com:3672/live/onlineeclive.m3u8",
         "id": "ch-9e77d1bba7ae36a6"
-      },
-      {
-        "title": "UTV (1080p) [Geo-blocked]",
-        "tvg_id": "UTV.ec@SD",
-        "kind": "live",
-        "logo": "https://i.imgur.com/KcdrOFh.jpg",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
-        },
-        "ref": "https://streaming.utn.edu.ec/hls/canal1.m3u8",
-        "id": "ch-4452847f0c5ad59b"
       },
       {
         "title": "Radio Punto Rojo 89.7 FM Guayaquil (1080p)",

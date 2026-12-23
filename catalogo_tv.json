@@ -94,9 +94,59 @@
     ]
   },
   {
+    "id": "24-7-y-mas--experimental",
+    "title": "24/7 y más (Experimental)",
+    "items": [
+      {
+        "title": "Locomotion",
+        "tvg_id": "Locomotion_1",
+        "kind": "live",
+        "logo": "https://ibb.co/8gBHbjMs",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+        },
+        "ref": "http://146.19.49.197:81/live/loco_hi/index.m3u8",
+        "id": "ch-928bdb134b2e195c"
+      },
+      {
+        "title": "Magic Kids",
+        "tvg_id": "magickids",
+        "kind": "live",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Logomagic96.png",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+        },
+        "ref": "https://kiiroilabs.ddns.net/magickids/stream/stream.m3u8",
+        "id": "ch-5e5c8d2a9fa16292"
+      }
+    ]
+  },
+  {
     "id": "ecuador",
     "title": "Ecuador",
     "items": [
+      {
+        "title": "Teleamazonas HD",
+        "tvg_id": "",
+        "kind": "live",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Logoteleamazonas.png",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+        },
+        "ref": "http://192.141.98.91:8000/play/a1nh/index.m3u8",
+        "id": "ch-c7eb8149db222c45"
+      },
+      {
+        "title": "Teleamazonas HD [Opc.2]",
+        "tvg_id": "",
+        "kind": "live",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Logoteleamazonas.png",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+        },
+        "ref": "http://177.53.152.117:8000/play/a01k/index.m3u8",
+        "id": "ch-8079ddc92444435f"
+      },
       {
         "title": "Radio America Estereo Guayaquil (360p)",
         "tvg_id": "RadioAmericaEstereoGuayaquil.ec@SD",
@@ -272,6 +322,17 @@
         },
         "ref": "https://gaviotatv.streamseguro.com:3195/live/gaviotatvlive.m3u8",
         "id": "ch-9e0228549bb55386"
+      },
+      {
+        "title": "Hechos Ecuador (1080p) [Not 24/7]",
+        "tvg_id": "HechosEcuador.ec@SD",
+        "kind": "live",
+        "logo": "https://i.imgur.com/koMQZNX.png",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+        },
+        "ref": "https://online.hechosecuador.com:5443/WebRTCApp/streams/hechosecuador.m3u8",
+        "id": "ch-18fda7111d59db9c"
       },
       {
         "title": "IeanJesus Ecuador (720p)",
