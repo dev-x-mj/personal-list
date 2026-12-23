@@ -1,8 +1,8 @@
 {
-  "id": "org.ecuador.iptv.clean",
-  "version": "1.0.0",
-  "name": "Ecuador TV & Radios",
-  "description": "Canales de TV verificados con FFmpeg y radios de Ecuador.",
+  "id": "org.ecuador.iptv.full",
+  "version": "1.2.0",
+  "name": "TV Plus (Con Radios)",
+  "description": "Canales de TV verificados con FFmpeg.",
   "logo": "https://i.ibb.co/kszxTgHm/B74-D2-F54-1693-4-DB5-AB5-F-80-AA15987-B7-A.png",
   "resources": [
     "catalog",
@@ -19,7 +19,7 @@
     {
       "type": "tv",
       "id": "ecuador_tv",
-      "name": "TV & Radios EC",
+      "name": "TV Plus (Con Radios)",
       "extra": [
         {
           "name": "genre",
