@@ -556,6 +556,17 @@
         "id": "ch-40d3a19ab5ca84ee"
       },
       {
+        "title": "RTS (720p)",
+        "tvg_id": "RTS.ec@SD",
+        "kind": "live",
+        "logo": "https://i.imgur.com/PML8cJA.png",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+        },
+        "ref": "http://157.100.248.242:8080/RTSHD/index.m3u8",
+        "id": "ch-1d5d4861e2ef9a80"
+      },
+      {
         "title": "RTV Riobamba (720p) [Not 24/7]",
         "tvg_id": "RTV.ec@SD",
         "kind": "live",
@@ -611,6 +622,17 @@
         "id": "ch-502ce794608c49eb"
       },
       {
+        "title": "Teleamazonas (720p)",
+        "tvg_id": "Teleamazonas.ec@Quito",
+        "kind": "live",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Teleamazonas_Logo.png/960px-Teleamazonas_Logo.png",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+        },
+        "ref": "http://157.100.248.242:8080/TeleamazonasHD/index.m3u8",
+        "id": "ch-c82d4593a45db6c7"
+      },
+      {
         "title": "Telemar (720p)",
         "tvg_id": "Telemar.ec@SD",
         "kind": "live",
@@ -653,6 +675,17 @@
         },
         "ref": "https://cdn.mycloudstream.io/hls/live/broadcast/uwcedjt2/index.m3u8",
         "id": "ch-e6b5197b0dfeec8f"
+      },
+      {
+        "title": "TVC (720p)",
+        "tvg_id": "TVC.ec@SD",
+        "kind": "live",
+        "logo": "https://i.imgur.com/k6h5Cz2.png",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+        },
+        "ref": "http://157.100.248.242:8080/TVCHD/index.m3u8",
+        "id": "ch-d2820291e70eac8a"
       },
       {
         "title": "TvOro (1080p)",

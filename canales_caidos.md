@@ -1,9 +1,9 @@
 # Reporte de Canales Caídos
 
-- **Última revisión:** 2026-12-23 18:54:58 UTC
+- **Última revisión:** 2026-12-23 19:27:34 UTC
 - **Total evaluados:** 117
-- **Activos:** 84
-- **Caídos:** 33
+- **Activos:** 87
+- **Caídos:** 30
 
 | Canal | Categoría | Motivo | URL |
 | :--- | :--- | :--- | :--- |
@@ -24,15 +24,12 @@
 | Marca TV (1080p) | Ecuador | `SIN VIDEO` | http://200.7.219.221:8088/live/livetv/index.m3u8 |
 | Mario Pinto TV (720p) [Not 24/7] | Ecuador | `SIN VIDEO` | https://eu1.servers10.com:8081/8028/index.m3u8 |
 | Multicanal Catamayo (720p) [Not 24/7] | Ecuador | `SIN VIDEO` | https://multicanal.streamseguro.com:5443/LiveApp/streams/streaming.m3u8 |
-| RTS (720p) | Ecuador | `SIN VIDEO` | http://157.100.248.242:8080/RTSHD/index.m3u8 |
 | RTU (1080p) [Not 24/7] | Ecuador | `SIN VIDEO` | https://video1.makrodigital.com/rtu/rtu/chunks.m3u8?nimblesessionid= |
 | Studio + TV (720p) | Ecuador | `SIN VIDEO` | https://cloudvideo.servers10.com:8081/8184/index.m3u8 |
 | Teleamazonas (1080p) | Ecuador | `SIN VIDEO` | https://teleamazonas-live.cdn.vustreams.com/live/fd4ab346-b4e3-4628-abf0-b5a1bc192428/live.isml/playlist.m3u8 |
-| Teleamazonas (720p) | Ecuador | `SIN VIDEO` | http://157.100.248.242:8080/TeleamazonasHD/index.m3u8 |
 | Teleamazonas Quito (1080p) [Geo-blocked] | Ecuador | `SIN VIDEO` | https://teleamazonas-live.cdn.vustreams.com/live/fd4ab346-b4e3-4628-abf0-b5a1bc192428/live.isml/fd4ab346-b4e3-4628-abf0-b5a1bc192428.m3u8 |
 | Telerama (240p) [Not 24/7] | Ecuador | `SIN VIDEO` | https://play.once.net.ec/telerama/live.tv/538.m3u8 |
 | Telesucesos (720p) [Not 24/7] | Ecuador | `SIN VIDEO` | https://ticsbalancer.ticsecuador.com.ec:4444/TeleSucesos/streams/UIO-HD_adaptive.m3u8 |
-| TVC (720p) | Ecuador | `SIN VIDEO` | http://157.100.248.242:8080/TVCHD/index.m3u8 |
 | UEBI TV Online (720p) [Not 24/7] | Ecuador | `SIN VIDEO` | https://ventaxtv.com:3575/live/uebilive.m3u8 |
 | UNIANDES TV (720p) [Not 24/7] | Ecuador | `SIN VIDEO` | https://video.compuwebecuador.com:3323/live/uniandeslive.m3u8 |
 | Zaracay TV (1080p) [Not 24/7] | Ecuador | `SIN VIDEO` | https://video2.makrodigital.com/zaracay/zaracay/playlist.m3u8 |
