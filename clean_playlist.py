@@ -9,6 +9,7 @@ import concurrent.futures
 import shutil
 import glob
 import os
+from datetime import datetime
 
 DEFAULT_LOGO = "https://i.ibb.co/kszxTgHm/B74-D2-F54-1693-4-DB5-AB5-F-80-AA15987-B7-A.png"
 ECUADOR_URL = "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ec.m3u"
@@ -193,7 +194,7 @@ def parse_m3u(lines, logos_id, logos_nombre, override_group=None, es_radio=False
 
 def verificar_stream_video(canal):
     if not RUTA_FFMPEG:
-        return canal
+        return canal, None
 
     url = canal["ref"]
     ua = canal["headers"].get("User-Agent", USER_AGENT)
@@ -221,30 +222,58 @@ def verificar_stream_video(canal):
 
         if valido:
             print(f"  [ACTIVO] {canal['title']}")
-            return canal
+            return canal, None
         else:
             print(f"  [SIN VIDEO] {canal['title']} -> Eliminado")
-            return None
+            return None, {"canal": canal, "motivo": "SIN VIDEO"}
     except subprocess.TimeoutExpired:
         print(f"  [TIMEOUT] {canal['title']} -> Eliminado")
-        return None
+        return None, {"canal": canal, "motivo": "TIMEOUT"}
     except Exception:
         print(f"  [ERROR] {canal['title']} -> Eliminado")
-        return None
+        return None, {"canal": canal, "motivo": "ERROR"}
 
 
 def filtrar_canales_activos(canales, max_workers=12):
     if not RUTA_FFMPEG:
         print("\n[AVISO] No se encontró ffprobe/ffmpeg en el sistema. Se omitirá el filtro de video.")
-        return canales
+        return canales, []
 
     print(f"\nVerificando señal de video con {TIPO_HERRAMIENTA} en {len(canales)} canales de TV...")
     activos = []
+    caidos = []
     with concurrent.futures.ThreadPoolExecutor(max_workers=max_workers) as executor:
-        for r in executor.map(verificar_stream_video, canales):
-            if r is not None:
-                activos.append(r)
-    return activos
+        for activo, caido in executor.map(verificar_stream_video, canales):
+            if activo is not None:
+                activos.append(activo)
+            elif caido is not None:
+                caidos.append(caido)
+    return activos, caidos
+
+
+def guardar_reporte_caidos(caidos, total_evaluados, nombre_archivo="canales_caidos.md"):
+    fecha = datetime.now().strftime("%Y-%m-%d %H:%M:%S UTC")
+    with open(nombre_archivo, "w", encoding="utf-8") as f:
+        f.write("# Reporte de Canales Caídos\n\n")
+        f.write(f"- **Última revisión:** {fecha}\n")
+        f.write(f"- **Total evaluados:** {total_evaluados}\n")
+        f.write(f"- **Activos:** {total_evaluados - len(caidos)}\n")
+        f.write(f"- **Caídos:** {len(caidos)}\n\n")
+
+        if not caidos:
+            f.write("✅ ¡Todos los canales revisados están funcionando!\n")
+        else:
+            f.write("| Canal | Categoría | Motivo | URL |\n")
+            f.write("| :--- | :--- | :--- | :--- |\n")
+            for item in caidos:
+                c = item["canal"]
+                nombre = c["title"].replace("|", "/")
+                grupo = c.get("_groupName", "Sin categoría").replace("|", "/")
+                motivo = item["motivo"]
+                url = c["ref"]
+                f.write(f"| {nombre} | {grupo} | `{motivo}` | {url} |\n")
+
+    print(f"[OK] Reporte generado en '{nombre_archivo}' ({len(caidos)} canales caídos).")
 
 
 def generar_addon_stremio(catalogo_final, base_dir="addon", addon_id="org.ecuador.iptv.clean", addon_name="TV+"):
@@ -406,8 +435,11 @@ def main():
     canales_tv.extend(parse_m3u(lineas_ec, logos_id, logos_nombre, override_group="Ecuador"))
 
     # 3. Filtrar señal de video únicamente en canales de TV
-    canales_vivos = filtrar_canales_activos(canales_tv, max_workers=12)
+    canales_vivos, canales_caidos = filtrar_canales_activos(canales_tv, max_workers=12)
     print(f"\nResultado TV: {len(canales_vivos)} de {len(canales_tv)} canales tienen video activo.")
+
+    # 3.5 Guardar reporte en Markdown
+    guardar_reporte_caidos(canales_caidos, len(canales_tv), "canales_caidos.md")
 
     # 4. Cargar Radios de Ecuador (con sufijo "(Radios)" en cada provincia)
     lineas_radios = fetch_text(RADIOS_EC_URL).splitlines()
@@ -435,14 +467,14 @@ def main():
         catalogo_completo,
         base_dir="addon",
         addon_id="org.ecuador.iptv.full",
-        addon_name="TV Plus (Con Radios)"
+        addon_name="TV PLUS (Con Radios)"
     )
 
     generar_addon_stremio(
         catalogo_solo_tv,
         base_dir="addon-tv",
         addon_id="org.ecuador.iptv.solo",
-        addon_name="TV Plus (Solo TV)"
+        addon_name="TV PLUS"
     )
 
 
