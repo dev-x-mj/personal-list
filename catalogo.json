@@ -142,6 +142,17 @@
         "id": "ch-9d2e4e4d67354519"
       },
       {
+        "title": "Radio Antena Uno Cuenca (360p)",
+        "tvg_id": "RadioAntenaUnoCuenca.ec@SD",
+        "kind": "live",
+        "logo": "https://i.imgur.com/PCN6iZJ.png",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+        },
+        "ref": "https://tvdatta.com:3578/live/antenaunolive.m3u8",
+        "id": "ch-9151213d8ab59ee0"
+      },
+      {
         "title": "Asomavisión (614p)",
         "tvg_id": "Asomavision.ec@SD",
         "kind": "live",
@@ -261,17 +272,6 @@
         },
         "ref": "https://gaviotatv.streamseguro.com:3195/live/gaviotatvlive.m3u8",
         "id": "ch-9e0228549bb55386"
-      },
-      {
-        "title": "Hechos Ecuador (1080p) [Not 24/7]",
-        "tvg_id": "HechosEcuador.ec@SD",
-        "kind": "live",
-        "logo": "https://i.imgur.com/koMQZNX.png",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
-        },
-        "ref": "https://online.hechosecuador.com:5443/WebRTCApp/streams/hechosecuador.m3u8",
-        "id": "ch-18fda7111d59db9c"
       },
       {
         "title": "IeanJesus Ecuador (720p)",
@@ -416,17 +416,6 @@
         },
         "ref": "https://stream.oromar.tv/hls/camriva/index.m3u8",
         "id": "ch-66d807b4904d4ee1"
-      },
-      {
-        "title": "Planeta Channel [Not 24/7]",
-        "tvg_id": "PlanetaChannel.ec@SD",
-        "kind": "live",
-        "logo": "https://i.imgur.com/XyBKaXI.png",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
-        },
-        "ref": "https://vs20.live.opencaster.com/planetachannel_089eff6d/index.m3u8",
-        "id": "ch-054d007144a635ac"
       },
       {
         "title": "Puruwa TV (1080p)",
@@ -812,17 +801,6 @@
         },
         "ref": "https://video.compuwebecuador.com:3672/live/onlineeclive.m3u8",
         "id": "ch-9e77d1bba7ae36a6"
-      },
-      {
-        "title": "Radio Rocafuerte TV (1080p)",
-        "tvg_id": "RadioRocafuerteTV.ec@SD",
-        "kind": "live",
-        "logo": "https://i.imgur.com/GPoIN7H.png",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
-        },
-        "ref": "https://online.hechosecuador.com:5443/WebRTCApp/streams/Rocafuerte.m3u8",
-        "id": "ch-184540de9490a69e"
       },
       {
         "title": "Radio Punto Rojo 89.7 FM Guayaquil (1080p)",
