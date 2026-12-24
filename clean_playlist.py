@@ -18,8 +18,38 @@ IPTV_API_CHANNELS = "https://iptv-org.github.io/api/channels.json"
 IPTV_API_LOGOS = "https://iptv-org.github.io/api/logos.json"
 USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
 
+# Cabeceras personalizadas por dominio (se aplican si la URL coincide y no fueron definidas en el M3U)
+DOMAIN_HEADERS = {
+    "odysee.live": {
+        "Origin": "https://odysee.com",
+        "Referer": "https://odysee.com/",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+    },
+    "odysee.com": {
+        "Origin": "https://odysee.com",
+        "Referer": "https://odysee.com/",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+    },
+}
+
 ARCHIVO_PROPIOS = "mis_canales.m3u"
 ARCHIVO_EXTRA = "extra_list.m3u"
+
+
+def aplicar_headers_por_dominio(url, headers):
+    """Inyecta cabeceras definidas en DOMAIN_HEADERS sin sobrescribir las ya existentes."""
+    host = urllib.parse.urlparse(url).hostname or ""
+    host = host.lower()
+    existing_keys_lower = {k.lower() for k in headers.keys()}
+
+    for dominio, dom_headers in DOMAIN_HEADERS.items():
+        if host == dominio or host.endswith(f".{dominio}"):
+            for k, v in dom_headers.items():
+                if k.lower() not in existing_keys_lower:
+                    headers[k] = v
+                    existing_keys_lower.add(k.lower())
+            break
+    return headers
 
 
 def encontrar_ejecutable():
@@ -166,10 +196,24 @@ def parse_m3u(lines, logos_id, logos_nombre, override_group=None, es_radio=False
             }
 
         elif line.startswith("#EXTVLCOPT:") and current_item:
-            if "http-user-agent=" in line.lower():
+            lower_line = line.lower()
+            if "http-user-agent=" in lower_line:
                 current_item["headers"]["User-Agent"] = line.split("=", 1)[1].strip()
-            elif "http-referrer=" in line.lower():
+            elif "http-referrer=" in lower_line:
                 current_item["headers"]["Referer"] = line.split("=", 1)[1].strip()
+            elif "http-origin=" in lower_line:
+                current_item["headers"]["Origin"] = line.split("=", 1)[1].strip()
+
+        elif line.startswith("#EXTHTTP:") and current_item:
+            raw_json = line.split(":", 1)[1].strip()
+            try:
+                parsed_headers = json.loads(raw_json)
+                if isinstance(parsed_headers, dict):
+                    for k, v in parsed_headers.items():
+                        if isinstance(k, str) and v is not None:
+                            current_item["headers"][k.strip()] = str(v).strip()
+            except Exception as e:
+                print(f"  -> Aviso: #EXTHTTP inválido en '{current_item['title']}': {e}")
 
         elif line.startswith("http") and current_item:
             if "|" in line:
@@ -177,14 +221,17 @@ def parse_m3u(lines, logos_id, logos_nombre, override_group=None, es_radio=False
                 for param in params.split("&"):
                     if "=" in param:
                         k, v = param.split("=", 1)
-                        current_item["headers"][k] = v
+                        current_item["headers"][k.strip()] = v.strip()
             else:
                 base_url = line
 
-            if "User-Agent" not in current_item["headers"]:
+            base_url = base_url.strip()
+            aplicar_headers_por_dominio(base_url, current_item["headers"])
+
+            if not any(k.lower() == "user-agent" for k in current_item["headers"]):
                 current_item["headers"]["User-Agent"] = USER_AGENT
 
-            current_item["ref"] = base_url.strip()
+            current_item["ref"] = base_url
             current_item["id"] = ("rad-" if es_radio else "ch-") + hashlib.sha1(base_url.encode('utf-8')).hexdigest()[:16]
             items.append(current_item)
             current_item = None
@@ -197,12 +244,11 @@ def verificar_stream_video(canal):
         return canal, None
 
     url = canal["ref"]
-    ua = canal["headers"].get("User-Agent", USER_AGENT)
-    referer = canal["headers"].get("Referer", "")
+    headers = dict(canal.get("headers", {}))
+    if not any(k.lower() == "user-agent" for k in headers):
+        headers["User-Agent"] = USER_AGENT
 
-    headers_str = f"User-Agent: {ua}\r\n"
-    if referer:
-        headers_str += f"Referer: {referer}\r\n"
+    headers_str = "".join(f"{k}: {v}\r\n" for k, v in headers.items() if v)
 
     if TIPO_HERRAMIENTA == "ffprobe":
         cmd = [
@@ -398,13 +444,17 @@ def guardar_m3u(catalogo, nombre_archivo):
             grupo = cat["title"]
             for canal in cat["items"]:
                 tvg_id = canal["tvg_id"] if canal["tvg_id"] else canal["id"]
-                ua = canal["headers"].get("User-Agent", USER_AGENT)
-                ref = canal["headers"].get("Referer", "")
+                headers = dict(canal.get("headers", {}))
+                ua = headers.get("User-Agent", USER_AGENT)
+                ref = headers.get("Referer", "")
+                extras = {k: v for k, v in headers.items() if k.lower() not in ("user-agent", "referer") and v}
 
                 f.write(f'#EXTINF:-1 tvg-id="{tvg_id}" tvg-logo="{canal["logo"]}" group-title="{grupo}",{canal["title"]}\n')
                 f.write(f'#EXTVLCOPT:http-user-agent={ua}\n')
                 if ref:
                     f.write(f'#EXTVLCOPT:http-referrer={ref}\n')
+                if extras:
+                    f.write(f'#EXTHTTP:{json.dumps(headers, ensure_ascii=False)}\n')
                 f.write(f'{canal["ref"]}\n')
 
 
