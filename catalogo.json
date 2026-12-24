@@ -109,6 +109,30 @@
         "id": "ch-d706bae67c9c6107"
       },
       {
+        "title": "Retromagico",
+        "tvg_id": "",
+        "kind": "live",
+        "logo": "https://www.appcreator24.com/srv/imgs/gen/2774379_ico.png?v=7",
+        "headers": {
+          "Origin": "https://odysee.com",
+          "Referer": "https://odysee.com/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
+        },
+        "ref": "https://cloud.odysee.live/content/6547e8628a67060604d524174ede3aa43efd3cbb/master.m3u8",
+        "id": "ch-55b1788de2ab2551"
+      },
+      {
+        "title": "Retromagico (Extra)",
+        "tvg_id": "",
+        "kind": "live",
+        "logo": "https://www.appcreator24.com/srv/imgs/gen/2774379_ico.png?v=7",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+        },
+        "ref": "https://183.giatvcdn.com/giatv/giatv-retromagicochnl/retromagicochnl/playlist.m3u8",
+        "id": "ch-dc31b5c086694b27"
+      },
+      {
         "title": "Locomotion Plus",
         "tvg_id": "Locomotion_2",
         "kind": "live",
@@ -170,15 +194,15 @@
         "id": "ch-8079ddc92444435f"
       },
       {
-        "title": "TVC (720p)",
+        "title": "TVC (Extra)",
         "tvg_id": "TVC.ec@SD",
         "kind": "live",
         "logo": "https://i.imgur.com/k6h5Cz2.png",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
         },
-        "ref": "http://157.100.248.242:8080/TVCHD/index.m3u8",
-        "id": "ch-d2820291e70eac8a"
+        "ref": "https://d20vw2nliscnu1.cloudfront.net/0_3/index.m3u8",
+        "id": "ch-6a9419d2de1ffe14"
       },
       {
         "title": "Radio America Estereo Guayaquil (360p)",
@@ -664,17 +688,6 @@
         },
         "ref": "http://157.100.248.242:8080/TeleamazonasHD/index.m3u8",
         "id": "ch-c82d4593a45db6c7"
-      },
-      {
-        "title": "Telemar (720p)",
-        "tvg_id": "Telemar.ec@SD",
-        "kind": "live",
-        "logo": "https://i.imgur.com/0vX9oJF.png",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
-        },
-        "ref": "https://cloudpro.servidoresdestream.com:8081/8020/index.m3u8",
-        "id": "ch-752a19c99eb23410"
       },
       {
         "title": "TV Color Canal 36 (720p)",

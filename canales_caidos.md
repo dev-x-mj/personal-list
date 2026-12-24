@@ -1,13 +1,12 @@
 # Reporte de Canales Caídos
 
-- **Última revisión:** 2026-12-24 01:22:15 UTC
-- **Total evaluados:** 121
-- **Activos:** 90
+- **Última revisión:** 2026-12-24 02:04:09 UTC
+- **Total evaluados:** 122
+- **Activos:** 91
 - **Caídos:** 31
 
 | Canal | Categoría | Motivo | URL |
 | :--- | :--- | :--- | :--- |
-| Retromagico | Extra | `SIN VIDEO` | https://cloud.odysee.live/content/6547e8628a67060604d524174ede3aa43efd3cbb/master.m3u8 |
 | Dragon Ball/DBZ 24/7 | 24/7 y más (Experimental) | `SIN VIDEO` | https://183.bozztv.com/giatv/giatv-dball/dball/playlist.m3u8 |
 | Los Simpsons 24/7 | 24/7 y más (Experimental) | `SIN VIDEO` | https://live20.bozztv.com/akamaissh101/ssh101/simplat/playlist.m3u8 |
 | Los Simpsons 24/7 (Op.2) | 24/7 y más (Experimental) | `SIN VIDEO` | https://lbgo.bozztv.com/ssh101/ssh101/simptestnews/playlist.m3u8 |
@@ -29,6 +28,7 @@
 | Studio + TV (720p) | Ecuador | `SIN VIDEO` | https://cloudvideo.servers10.com:8081/8184/index.m3u8 |
 | Teleamazonas (1080p) | Ecuador | `SIN VIDEO` | https://teleamazonas-live.cdn.vustreams.com/live/fd4ab346-b4e3-4628-abf0-b5a1bc192428/live.isml/playlist.m3u8 |
 | Teleamazonas Quito (1080p) [Geo-blocked] | Ecuador | `SIN VIDEO` | https://teleamazonas-live.cdn.vustreams.com/live/fd4ab346-b4e3-4628-abf0-b5a1bc192428/live.isml/fd4ab346-b4e3-4628-abf0-b5a1bc192428.m3u8 |
+| Telemar (720p) | Ecuador | `SIN VIDEO` | https://cloudpro.servidoresdestream.com:8081/8020/index.m3u8 |
 | Telerama (240p) [Not 24/7] | Ecuador | `SIN VIDEO` | https://play.once.net.ec/telerama/live.tv/538.m3u8 |
 | Telesucesos (720p) [Not 24/7] | Ecuador | `SIN VIDEO` | https://ticsbalancer.ticsecuador.com.ec:4444/TeleSucesos/streams/UIO-HD_adaptive.m3u8 |
 | UEBI TV Online (720p) [Not 24/7] | Ecuador | `SIN VIDEO` | https://ventaxtv.com:3575/live/uebilive.m3u8 |
