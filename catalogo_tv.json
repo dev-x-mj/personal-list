@@ -94,14 +94,36 @@
     ]
   },
   {
-    "id": "24-7-y-mas--experimental",
-    "title": "24/7 y más (Experimental)",
+    "id": "extra",
+    "title": "Extra",
     "items": [
+      {
+        "title": "Neo Go Go Play",
+        "tvg_id": "",
+        "kind": "live",
+        "logo": "https://static.wikia.nocookie.net/logopedia/images/b/ba/Gogoplay_TV.jpg/revision/latest?cb=20250327151718",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+        },
+        "ref": "https://183.giatvcdn.com/giatv/giatv-NEOGOGOPLAY/NEOGOGOPLAY/playlist.m3u8",
+        "id": "ch-d706bae67c9c6107"
+      },
+      {
+        "title": "Locomotion Plus",
+        "tvg_id": "Locomotion_2",
+        "kind": "live",
+        "logo": "https://i.ibb.co/tph9zbBK/locomotion.jpg",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+        },
+        "ref": "https://janimotion.com/hls/janimotion/index.m3u8",
+        "id": "ch-a1ca429e13a5e876"
+      },
       {
         "title": "Locomotion",
         "tvg_id": "Locomotion_1",
         "kind": "live",
-        "logo": "https://ibb.co/8gBHbjMs",
+        "logo": "https://i.ibb.co/tph9zbBK/locomotion.jpg",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
         },
@@ -146,6 +168,17 @@
         },
         "ref": "http://177.53.152.117:8000/play/a01k/index.m3u8",
         "id": "ch-8079ddc92444435f"
+      },
+      {
+        "title": "TVC (720p)",
+        "tvg_id": "TVC.ec@SD",
+        "kind": "live",
+        "logo": "https://i.imgur.com/k6h5Cz2.png",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+        },
+        "ref": "http://157.100.248.242:8080/TVCHD/index.m3u8",
+        "id": "ch-d2820291e70eac8a"
       },
       {
         "title": "Radio America Estereo Guayaquil (360p)",

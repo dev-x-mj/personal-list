@@ -1,12 +1,13 @@
 # Reporte de Canales Caídos
 
-- **Última revisión:** 2026-12-23 19:27:34 UTC
-- **Total evaluados:** 117
-- **Activos:** 87
-- **Caídos:** 30
+- **Última revisión:** 2026-12-24 01:22:15 UTC
+- **Total evaluados:** 121
+- **Activos:** 90
+- **Caídos:** 31
 
 | Canal | Categoría | Motivo | URL |
 | :--- | :--- | :--- | :--- |
+| Retromagico | Extra | `SIN VIDEO` | https://cloud.odysee.live/content/6547e8628a67060604d524174ede3aa43efd3cbb/master.m3u8 |
 | Dragon Ball/DBZ 24/7 | 24/7 y más (Experimental) | `SIN VIDEO` | https://183.bozztv.com/giatv/giatv-dball/dball/playlist.m3u8 |
 | Los Simpsons 24/7 | 24/7 y más (Experimental) | `SIN VIDEO` | https://live20.bozztv.com/akamaissh101/ssh101/simplat/playlist.m3u8 |
 | Los Simpsons 24/7 (Op.2) | 24/7 y más (Experimental) | `SIN VIDEO` | https://lbgo.bozztv.com/ssh101/ssh101/simptestnews/playlist.m3u8 |
