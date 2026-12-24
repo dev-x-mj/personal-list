@@ -101,7 +101,7 @@
         "title": "Neo Go Go Play",
         "tvg_id": "",
         "kind": "live",
-        "logo": "https://static.wikia.nocookie.net/logopedia/images/b/ba/Gogoplay_TV.jpg/revision/latest?cb=20250327151718",
+        "logo": "https://static.wikia.nocookie.net/logopedia/images/b/ba/Gogoplay_TV.jpg",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
         },
@@ -114,9 +114,9 @@
         "kind": "live",
         "logo": "https://www.appcreator24.com/srv/imgs/gen/2774379_ico.png?v=7",
         "headers": {
-          "Origin": "https://odysee.com",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
           "Referer": "https://odysee.com/",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
+          "Origin": "https://odysee.com"
         },
         "ref": "https://cloud.odysee.live/content/6547e8628a67060604d524174ede3aa43efd3cbb/master.m3u8",
         "id": "ch-55b1788de2ab2551"
@@ -479,6 +479,17 @@
         },
         "ref": "http://iptv.makrodigitaltv.makrodigital.com:8081/makrodigitaltelevision/iptv/playlist.m3u8",
         "id": "ch-5948f5e0780adc27"
+      },
+      {
+        "title": "Marca TV (1080p)",
+        "tvg_id": "MarcaTV.ec@SD",
+        "kind": "live",
+        "logo": "https://i.imgur.com/ez1NxwJ.jpg",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+        },
+        "ref": "http://200.7.219.221:8088/live/livetv/index.m3u8",
+        "id": "ch-64a5a32b6ee7f99d"
       },
       {
         "title": "Maxivision Canal 8 (1080p)",

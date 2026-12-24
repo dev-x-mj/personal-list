@@ -1,9 +1,9 @@
 # Reporte de Canales Caídos
 
-- **Última revisión:** 2026-12-24 02:04:09 UTC
+- **Última revisión:** 2026-12-24 02:17:27 UTC
 - **Total evaluados:** 122
-- **Activos:** 91
-- **Caídos:** 31
+- **Activos:** 92
+- **Caídos:** 30
 
 | Canal | Categoría | Motivo | URL |
 | :--- | :--- | :--- | :--- |
@@ -21,7 +21,6 @@
 | Inti TV (1080p) [Not 24/7] | Ecuador | `SIN VIDEO` | https://5e2f36bc1c433.streamlock.net/inti/inti-network.stream/.m3u8 |
 | MakroDigital Television (1080p) | Ecuador | `SIN VIDEO` | http://205.235.6.29:8000/play/a0wp/index.m3u8 |
 | Manavisión (480p) | Ecuador | `SIN VIDEO` | https://play.once.net.ec/play/Ily2oYdd3E1fi9wK2zORoRovFU9P5xM0g3CNVK2MT0M/.m3u8 |
-| Marca TV (1080p) | Ecuador | `SIN VIDEO` | http://200.7.219.221:8088/live/livetv/index.m3u8 |
 | Mario Pinto TV (720p) [Not 24/7] | Ecuador | `SIN VIDEO` | https://eu1.servers10.com:8081/8028/index.m3u8 |
 | Multicanal Catamayo (720p) [Not 24/7] | Ecuador | `SIN VIDEO` | https://multicanal.streamseguro.com:5443/LiveApp/streams/streaming.m3u8 |
 | RTU (1080p) [Not 24/7] | Ecuador | `SIN VIDEO` | https://video1.makrodigital.com/rtu/rtu/chunks.m3u8?nimblesessionid= |
