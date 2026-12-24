@@ -24,3 +24,12 @@ https://cdn.40mediagroup.com/live/c7eds/ENT_Classics/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:-1 tvg-logo="https://www.40mediagroup.com/channels/ent-life.webp" group-title="ENT-Pack",ENT Life
 https://cdn.40mediagroup.com/live/c7eds/ENT_Life/SA_LIVE_hls_enc/master.m3u8
 
+#EXTINF:-1 tvg-name="Neo Go Go Play" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/ba/Gogoplay_TV.jpg/revision/latest?cb=20250327151718" group-title="Extra",Neo Go Go Play
+https://183.giatvcdn.com/giatv/giatv-NEOGOGOPLAY/NEOGOGOPLAY/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Retromagico" tvg-logo="https://www.appcreator24.com/srv/imgs/gen/2774379_ico.png?v=7" group-title="Extra",Retromagico
+https://cloud.odysee.live/content/6547e8628a67060604d524174ede3aa43efd3cbb/master.m3u8
+
+#EXTINF:-1 tvg-id="Locomotion_2" tvg-name="locomotion" tvg-logo="https://i.ibb.co/tph9zbBK/locomotion.jpg" group-title="Extra",Locomotion Plus
+https://janimotion.com/hls/janimotion/index.m3u8
+

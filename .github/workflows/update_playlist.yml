@@ -3,7 +3,7 @@ name: Actualizar Lista IPTV Ecuador
 on:
   schedule:
     # Se ejecuta 2 veces al día
-    - cron: '0 1,13 * * *'
+    - cron: '23 6 * * *'
   # Permite ejecutarlo manualmente desde la pestaña "Actions" en GitHub
   workflow_dispatch:
 
