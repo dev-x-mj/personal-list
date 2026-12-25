@@ -40,3 +40,5 @@ http://177.53.152.117:8000/play/a01k/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
 https://d20vw2nliscnu1.cloudfront.net/0_3/index.m3u8
 
+#EXTINF:-1 tvg-id="UNIANDESTV.ec@SD",UNIANDES TV (Extra) [Not 24/7]
+https://video.compuwebecuador.com:3323/stream/play.m3u8
