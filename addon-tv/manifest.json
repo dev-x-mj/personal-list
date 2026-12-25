@@ -26,7 +26,8 @@
           "options": [
             "ENT-Pack",
             "Extra",
-            "Ecuador"
+            "Ecuador",
+            "Canales Propios"
           ],
           "isRequired": false
         }
