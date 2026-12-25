@@ -133,17 +133,6 @@
         "id": "ch-dc31b5c086694b27"
       },
       {
-        "title": "Locomotion",
-        "tvg_id": "Locomotion_1",
-        "kind": "live",
-        "logo": "https://i.ibb.co/tph9zbBK/locomotion.jpg",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
-        },
-        "ref": "http://146.19.49.197:81/live/loco_hi/index.m3u8",
-        "id": "ch-928bdb134b2e195c"
-      },
-      {
         "title": "Magic Kids",
         "tvg_id": "magickids",
         "kind": "live",
@@ -381,6 +370,17 @@
         "id": "ch-9e0228549bb55386"
       },
       {
+        "title": "Hechos Ecuador (1080p) [Not 24/7]",
+        "tvg_id": "HechosEcuador.ec@SD",
+        "kind": "live",
+        "logo": "https://i.imgur.com/koMQZNX.png",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+        },
+        "ref": "https://online.hechosecuador.com:5443/WebRTCApp/streams/hechosecuador.m3u8",
+        "id": "ch-18fda7111d59db9c"
+      },
+      {
         "title": "IeanJesus Ecuador (720p)",
         "tvg_id": "IeanJesusEcuador.ec@SD",
         "kind": "live",
@@ -525,17 +525,6 @@
         "id": "ch-66d807b4904d4ee1"
       },
       {
-        "title": "Planeta Channel [Not 24/7]",
-        "tvg_id": "PlanetaChannel.ec@SD",
-        "kind": "live",
-        "logo": "https://i.imgur.com/XyBKaXI.png",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
-        },
-        "ref": "https://vs20.live.opencaster.com/planetachannel_089eff6d/index.m3u8",
-        "id": "ch-054d007144a635ac"
-      },
-      {
         "title": "Puruwa TV (1080p)",
         "tvg_id": "PuruwaTV.ec@SD",
         "kind": "live",
@@ -602,17 +591,6 @@
         "id": "ch-40d3a19ab5ca84ee"
       },
       {
-        "title": "RTS (720p)",
-        "tvg_id": "RTS.ec@SD",
-        "kind": "live",
-        "logo": "https://i.imgur.com/PML8cJA.png",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
-        },
-        "ref": "http://157.100.248.242:8080/RTSHD/index.m3u8",
-        "id": "ch-1d5d4861e2ef9a80"
-      },
-      {
         "title": "RTV Riobamba (720p) [Not 24/7]",
         "tvg_id": "RTV.ec@SD",
         "kind": "live",
@@ -635,17 +613,6 @@
         "id": "ch-3485acee81259596"
       },
       {
-        "title": "Studio + TV (1080p)",
-        "tvg_id": "StudioPlusTV.ec@HD",
-        "kind": "live",
-        "logo": "https://carjocosa.space/studio/logo.png",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
-        },
-        "ref": "https://vd01.streaminghd.net.ar:3113/hybrid/play.m3u8",
-        "id": "ch-c828da0728d73f9f"
-      },
-      {
         "title": "TC Television",
         "tvg_id": "TCTelevision.ec@SD",
         "kind": "live",
@@ -666,17 +633,6 @@
         },
         "ref": "http://45.224.97.181:9999/Teleamazonas/index.m3u8",
         "id": "ch-502ce794608c49eb"
-      },
-      {
-        "title": "Teleamazonas (720p)",
-        "tvg_id": "Teleamazonas.ec@Quito",
-        "kind": "live",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Teleamazonas_Logo.png/960px-Teleamazonas_Logo.png",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
-        },
-        "ref": "http://157.100.248.242:8080/TeleamazonasHD/index.m3u8",
-        "id": "ch-c82d4593a45db6c7"
       },
       {
         "title": "Telemar (720p)",
@@ -721,17 +677,6 @@
         },
         "ref": "https://cdn.mycloudstream.io/hls/live/broadcast/uwcedjt2/index.m3u8",
         "id": "ch-e6b5197b0dfeec8f"
-      },
-      {
-        "title": "TVC (720p)",
-        "tvg_id": "TVC.ec@SD",
-        "kind": "live",
-        "logo": "https://i.imgur.com/k6h5Cz2.png",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
-        },
-        "ref": "http://157.100.248.242:8080/TVCHD/index.m3u8",
-        "id": "ch-d2820291e70eac8a"
       },
       {
         "title": "TvOro (1080p)",
