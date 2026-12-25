@@ -133,17 +133,6 @@
         "id": "ch-dc31b5c086694b27"
       },
       {
-        "title": "Locomotion Plus",
-        "tvg_id": "Locomotion_2",
-        "kind": "live",
-        "logo": "https://i.ibb.co/tph9zbBK/locomotion.jpg",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
-        },
-        "ref": "https://janimotion.com/hls/janimotion/index.m3u8",
-        "id": "ch-a1ca429e13a5e876"
-      },
-      {
         "title": "Locomotion",
         "tvg_id": "Locomotion_1",
         "kind": "live",
@@ -203,6 +192,17 @@
         },
         "ref": "https://d20vw2nliscnu1.cloudfront.net/0_3/index.m3u8",
         "id": "ch-6a9419d2de1ffe14"
+      },
+      {
+        "title": "UNIANDES TV (Extra)",
+        "tvg_id": "UNIANDESTV.ec@SD",
+        "kind": "live",
+        "logo": "https://uniandestv.com/images/LOGO-UNIANDES-TV.png",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+        },
+        "ref": "https://video.compuwebecuador.com:3323/stream/play.m3u8",
+        "id": "ch-a048d1b0a2fe5381"
       },
       {
         "title": "Radio America Estereo Guayaquil (360p)",
@@ -379,17 +379,6 @@
         },
         "ref": "https://gaviotatv.streamseguro.com:3195/live/gaviotatvlive.m3u8",
         "id": "ch-9e0228549bb55386"
-      },
-      {
-        "title": "Hechos Ecuador (1080p) [Not 24/7]",
-        "tvg_id": "HechosEcuador.ec@SD",
-        "kind": "live",
-        "logo": "https://i.imgur.com/koMQZNX.png",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
-        },
-        "ref": "https://online.hechosecuador.com:5443/WebRTCApp/streams/hechosecuador.m3u8",
-        "id": "ch-18fda7111d59db9c"
       },
       {
         "title": "IeanJesus Ecuador (720p)",
@@ -1029,23 +1018,6 @@
         },
         "ref": "https://cloudvideo.servers10.com:8081/8064/index.m3u8",
         "id": "ch-fde8946f41af1627"
-      }
-    ]
-  },
-  {
-    "id": "canales-propios",
-    "title": "Canales Propios",
-    "items": [
-      {
-        "title": "UNIANDES TV (Extra) [Not 24/7]",
-        "tvg_id": "UNIANDESTV.ec@SD",
-        "kind": "live",
-        "logo": "https://i.imgur.com/1rluyB7.png",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
-        },
-        "ref": "https://video.compuwebecuador.com:3323/stream/play.m3u8",
-        "id": "ch-a048d1b0a2fe5381"
       }
     ]
   }

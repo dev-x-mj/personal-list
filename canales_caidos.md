@@ -1,12 +1,13 @@
 # Reporte de Canales Caídos
 
-- **Última revisión:** 2026-12-25 02:18:10 UTC
+- **Última revisión:** 2026-12-25 02:24:27 UTC
 - **Total evaluados:** 123
-- **Activos:** 93
-- **Caídos:** 30
+- **Activos:** 91
+- **Caídos:** 32
 
 | Canal | Categoría | Motivo | URL |
 | :--- | :--- | :--- | :--- |
+| Locomotion Plus | Extra | `SIN VIDEO` | https://janimotion.com/hls/janimotion/index.m3u8 |
 | Dragon Ball/DBZ 24/7 | 24/7 y más (Experimental) | `SIN VIDEO` | https://183.bozztv.com/giatv/giatv-dball/dball/playlist.m3u8 |
 | Los Simpsons 24/7 | 24/7 y más (Experimental) | `SIN VIDEO` | https://live20.bozztv.com/akamaissh101/ssh101/simplat/playlist.m3u8 |
 | Los Simpsons 24/7 (Op.2) | 24/7 y más (Experimental) | `SIN VIDEO` | https://lbgo.bozztv.com/ssh101/ssh101/simptestnews/playlist.m3u8 |
@@ -18,6 +19,7 @@
 | Duende Tv (720p) [Not 24/7] | Ecuador | `SIN VIDEO` | https://live.fansplay.tv/livestreams/21.GdPGZIRcwzZ9vgE5.m3u8 |
 | Durán TV (480p) [Not 24/7] | Ecuador | `SIN VIDEO` | https://cloudvideo.servers10.com:8081/8074/index.m3u8 |
 | Gamavisión (720p) [Not 24/7] | Ecuador | `SIN VIDEO` | https://stream.esradioecuador.com/hls/stream.m3u8 |
+| Hechos Ecuador (1080p) [Not 24/7] | Ecuador | `SIN VIDEO` | https://online.hechosecuador.com:5443/WebRTCApp/streams/hechosecuador.m3u8 |
 | Inti TV (1080p) [Not 24/7] | Ecuador | `SIN VIDEO` | https://5e2f36bc1c433.streamlock.net/inti/inti-network.stream/.m3u8 |
 | Loreto TV (720p) | Ecuador | `SIN VIDEO` | https://loretotv.moxapps.shop/live/QFM7KYOlxWd47ybXB3Z1u2P13Py1/index.m3u8 |
 | MakroDigital Television (1080p) | Ecuador | `SIN VIDEO` | http://205.235.6.29:8000/play/a0wp/index.m3u8 |
