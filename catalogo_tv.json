@@ -109,6 +109,19 @@
         "id": "ch-d706bae67c9c6107"
       },
       {
+        "title": "Retromagico",
+        "tvg_id": "",
+        "kind": "live",
+        "logo": "https://www.appcreator24.com/srv/imgs/gen/2774379_ico.png?v=7",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+          "Referer": "https://odysee.com/",
+          "Origin": "https://odysee.com"
+        },
+        "ref": "https://cloud.odysee.live/content/6547e8628a67060604d524174ede3aa43efd3cbb/master.m3u8",
+        "id": "ch-55b1788de2ab2551"
+      },
+      {
         "title": "Retromagico (Extra)",
         "tvg_id": "",
         "kind": "live",
@@ -129,17 +142,6 @@
         },
         "ref": "https://janimotion.com/hls/janimotion/index.m3u8",
         "id": "ch-a1ca429e13a5e876"
-      },
-      {
-        "title": "Locomotion",
-        "tvg_id": "Locomotion_1",
-        "kind": "live",
-        "logo": "https://i.ibb.co/tph9zbBK/locomotion.jpg",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
-        },
-        "ref": "http://146.19.49.197:81/live/loco_hi/index.m3u8",
-        "id": "ch-928bdb134b2e195c"
       },
       {
         "title": "Magic Kids",
@@ -179,17 +181,6 @@
         },
         "ref": "http://177.53.152.117:8000/play/a01k/index.m3u8",
         "id": "ch-8079ddc92444435f"
-      },
-      {
-        "title": "TVC (Extra)",
-        "tvg_id": "TVC.ec@SD",
-        "kind": "live",
-        "logo": "https://i.imgur.com/k6h5Cz2.png",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
-        },
-        "ref": "https://d20vw2nliscnu1.cloudfront.net/0_3/index.m3u8",
-        "id": "ch-6a9419d2de1ffe14"
       },
       {
         "title": "UNIANDES TV (Extra)",
@@ -578,6 +569,17 @@
         "id": "ch-66d807b4904d4ee1"
       },
       {
+        "title": "Planeta Channel [Not 24/7]",
+        "tvg_id": "PlanetaChannel.ec@SD",
+        "kind": "live",
+        "logo": "https://i.imgur.com/XyBKaXI.png",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+        },
+        "ref": "https://vs20.live.opencaster.com/planetachannel_089eff6d/index.m3u8",
+        "id": "ch-054d007144a635ac"
+      },
+      {
         "title": "Puruwa TV (1080p)",
         "tvg_id": "PuruwaTV.ec@SD",
         "kind": "live",
@@ -631,17 +633,6 @@
         },
         "ref": "https://video.makrodigital.com/americaestereoquito/americaestereoquito/playlist.m3u8",
         "id": "ch-97e6e608b2c7f21c"
-      },
-      {
-        "title": "Radio America Estereo Tulcan (614p)",
-        "tvg_id": "RadioAmericaEstereoTulcan.ec@SD",
-        "kind": "live",
-        "logo": "https://i.imgur.com/gUqKymM.png",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
-        },
-        "ref": "https://video.makrodigital.com/americaestereotulcan/americaestereotulcan/playlist.m3u8",
-        "id": "ch-9d2e4e4d67354519"
       },
       {
         "title": "Radio Antena Uno Cuenca (360p)",
@@ -743,6 +734,17 @@
         "id": "ch-184540de9490a69e"
       },
       {
+        "title": "Red TVE Ventanas (432p)",
+        "tvg_id": "RedTVEVentanas.ec@SD",
+        "kind": "live",
+        "logo": "https://i.imgur.com/Pzf2ZAW.png",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+        },
+        "ref": "https://s2.tvdatta.com:3825/live/redtvelive.m3u8",
+        "id": "ch-21065bdbefa75cfb"
+      },
+      {
         "title": "REY TV Canal 39 (720p)",
         "tvg_id": "REYTVCanal39.ec@HD",
         "kind": "live",
@@ -776,6 +778,17 @@
         "id": "ch-4f0084939d355c9e"
       },
       {
+        "title": "RTS (720p)",
+        "tvg_id": "RTS.ec@SD",
+        "kind": "live",
+        "logo": "https://i.imgur.com/PML8cJA.png",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+        },
+        "ref": "http://157.100.248.242:8080/RTSHD/index.m3u8",
+        "id": "ch-1d5d4861e2ef9a80"
+      },
+      {
         "title": "RTU (1080p)",
         "tvg_id": "RTU.ec@SD",
         "kind": "live",
@@ -785,17 +798,6 @@
         },
         "ref": "http://186.33.57.100:8000/play/a22c/index.m3u8",
         "id": "ch-9c97e7a50d8e1c0e"
-      },
-      {
-        "title": "RTV Riobamba (720p) [Not 24/7]",
-        "tvg_id": "RTV.ec@SD",
-        "kind": "live",
-        "logo": "https://i.imgur.com/DzxGHRZ.png",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
-        },
-        "ref": "https://sv72.ecuaradiotv.net/rtvhd/live/manifest.m3u8",
-        "id": "ch-fc137872384b05ba"
       },
       {
         "title": "Sono Onda TV (720p)",
@@ -864,6 +866,17 @@
         "id": "ch-502ce794608c49eb"
       },
       {
+        "title": "Teleamazonas (720p)",
+        "tvg_id": "Teleamazonas.ec@Quito",
+        "kind": "live",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Teleamazonas_Logo.png/960px-Teleamazonas_Logo.png",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+        },
+        "ref": "http://157.100.248.242:8080/TeleamazonasHD/index.m3u8",
+        "id": "ch-c82d4593a45db6c7"
+      },
+      {
         "title": "TV Color Canal 36 (720p)",
         "tvg_id": "TVColorCanal36.ec@SD",
         "kind": "live",
@@ -906,6 +919,17 @@
         },
         "ref": "http://186.33.57.100:8000/play/a19k/index.m3u8",
         "id": "ch-c57c23e1cc687fd3"
+      },
+      {
+        "title": "TVC (720p)",
+        "tvg_id": "TVC.ec@SD",
+        "kind": "live",
+        "logo": "https://i.imgur.com/k6h5Cz2.png",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+        },
+        "ref": "http://157.100.248.242:8080/TVCHD/index.m3u8",
+        "id": "ch-d2820291e70eac8a"
       },
       {
         "title": "TvOro (1080p)",
