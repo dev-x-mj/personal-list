@@ -144,6 +144,17 @@
         "id": "ch-a1ca429e13a5e876"
       },
       {
+        "title": "Locomotion",
+        "tvg_id": "Locomotion_1",
+        "kind": "live",
+        "logo": "https://i.ibb.co/tph9zbBK/locomotion.jpg",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+        },
+        "ref": "http://146.19.49.197:81/live/loco_hi/index.m3u8",
+        "id": "ch-928bdb134b2e195c"
+      },
+      {
         "title": "Magic Kids",
         "tvg_id": "magickids",
         "kind": "live",
@@ -181,6 +192,17 @@
         },
         "ref": "http://177.53.152.117:8000/play/a01k/index.m3u8",
         "id": "ch-8079ddc92444435f"
+      },
+      {
+        "title": "TVC (Extra)",
+        "tvg_id": "TVC.ec@SD",
+        "kind": "live",
+        "logo": "https://i.imgur.com/k6h5Cz2.png",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+        },
+        "ref": "https://d20vw2nliscnu1.cloudfront.net/0_3/index.m3u8",
+        "id": "ch-6a9419d2de1ffe14"
       },
       {
         "title": "UNIANDES TV (Extra)",
@@ -368,17 +390,6 @@
         },
         "ref": "http://186.33.57.100:8000/play/a19i/index.m3u8",
         "id": "ch-545d0d5928b4026f"
-      },
-      {
-        "title": "Gaviota TV [Not 24/7]",
-        "tvg_id": "GaviotaTV.ec@SD",
-        "kind": "live",
-        "logo": "https://i.imgur.com/1vlZA6O.png",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
-        },
-        "ref": "https://gaviotatv.streamseguro.com:3195/live/gaviotatvlive.m3u8",
-        "id": "ch-9e0228549bb55386"
       },
       {
         "title": "Hechos Ecuador (1080p) [Not 24/7]",
@@ -635,6 +646,17 @@
         "id": "ch-97e6e608b2c7f21c"
       },
       {
+        "title": "Radio America Estereo Tulcan (614p)",
+        "tvg_id": "RadioAmericaEstereoTulcan.ec@SD",
+        "kind": "live",
+        "logo": "https://i.imgur.com/gUqKymM.png",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+        },
+        "ref": "https://video.makrodigital.com/americaestereotulcan/americaestereotulcan/playlist.m3u8",
+        "id": "ch-9d2e4e4d67354519"
+      },
+      {
         "title": "Radio Antena Uno Cuenca (360p)",
         "tvg_id": "RadioAntenaUnoCuenca.ec@SD",
         "kind": "live",
@@ -778,17 +800,6 @@
         "id": "ch-4f0084939d355c9e"
       },
       {
-        "title": "RTS (720p)",
-        "tvg_id": "RTS.ec@SD",
-        "kind": "live",
-        "logo": "https://i.imgur.com/PML8cJA.png",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
-        },
-        "ref": "http://157.100.248.242:8080/RTSHD/index.m3u8",
-        "id": "ch-1d5d4861e2ef9a80"
-      },
-      {
         "title": "RTU (1080p)",
         "tvg_id": "RTU.ec@SD",
         "kind": "live",
@@ -809,17 +820,6 @@
         },
         "ref": "https://live.obslivestream.com/sonoondatv/index.m3u8",
         "id": "ch-3485acee81259596"
-      },
-      {
-        "title": "Sonovision (614p)",
-        "tvg_id": "Sonovision.ec@SD",
-        "kind": "live",
-        "logo": "https://i.imgur.com/W5eOKif.png",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
-        },
-        "ref": "https://tv.miasonovision.ec/sonovision/index.m3u8",
-        "id": "ch-a3c7e84163088ade"
       },
       {
         "title": "TC Television (1080p)",
@@ -866,17 +866,6 @@
         "id": "ch-502ce794608c49eb"
       },
       {
-        "title": "Teleamazonas (720p)",
-        "tvg_id": "Teleamazonas.ec@Quito",
-        "kind": "live",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Teleamazonas_Logo.png/960px-Teleamazonas_Logo.png",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
-        },
-        "ref": "http://157.100.248.242:8080/TeleamazonasHD/index.m3u8",
-        "id": "ch-c82d4593a45db6c7"
-      },
-      {
         "title": "TV Color Canal 36 (720p)",
         "tvg_id": "TVColorCanal36.ec@SD",
         "kind": "live",
@@ -921,17 +910,6 @@
         "id": "ch-c57c23e1cc687fd3"
       },
       {
-        "title": "TVC (720p)",
-        "tvg_id": "TVC.ec@SD",
-        "kind": "live",
-        "logo": "https://i.imgur.com/k6h5Cz2.png",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
-        },
-        "ref": "http://157.100.248.242:8080/TVCHD/index.m3u8",
-        "id": "ch-d2820291e70eac8a"
-      },
-      {
         "title": "TvOro (1080p)",
         "tvg_id": "TvOro.ec@SD",
         "kind": "live",
@@ -963,17 +941,6 @@
         },
         "ref": "http://provedores.unsion.tv:8081/srt/1/playlist.m3u8",
         "id": "ch-8cd8169a69a5fd54"
-      },
-      {
-        "title": "Vos y TV (720p) [Not 24/7]",
-        "tvg_id": "VosyTV.ec@SD",
-        "kind": "live",
-        "logo": "https://i.imgur.com/294FDCB.png",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
-        },
-        "ref": "https://cloud37.ecuatel.com/vostv/live/manifest.m3u8",
-        "id": "ch-902798af49b4f817"
       },
       {
         "title": "Wuan+",
