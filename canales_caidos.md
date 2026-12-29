@@ -1,9 +1,9 @@
 # Reporte de Canales Caídos
 
-- **Última revisión:** 2026-12-29 03:16:49 UTC
+- **Última revisión:** 2026-12-29 04:13:59 UTC
 - **Total evaluados:** 123
-- **Activos:** 85
-- **Caídos:** 38
+- **Activos:** 84
+- **Caídos:** 39
 
 | Canal | Categoría | Motivo | URL |
 | :--- | :--- | :--- | :--- |
@@ -27,6 +27,7 @@
 | Manavisión (480p) | Ecuador | `SIN VIDEO` | https://play.once.net.ec/play/Ily2oYdd3E1fi9wK2zORoRovFU9P5xM0g3CNVK2MT0M/.m3u8 |
 | Mario Pinto TV (720p) [Not 24/7] | Ecuador | `SIN VIDEO` | https://eu1.servers10.com:8081/8028/index.m3u8 |
 | Multicanal Catamayo (720p) [Not 24/7] | Ecuador | `SIN VIDEO` | https://multicanal.streamseguro.com:5443/LiveApp/streams/streaming.m3u8 |
+| Planeta Channel [Not 24/7] | Ecuador | `SIN VIDEO` | https://vs20.live.opencaster.com/planetachannel_089eff6d/index.m3u8 |
 | RTS (720p) | Ecuador | `SIN VIDEO` | http://157.100.248.242:8080/RTSHD/index.m3u8 |
 | RTU (1080p) [Not 24/7] | Ecuador | `SIN VIDEO` | https://video1.makrodigital.com/rtu/rtu/chunks.m3u8?nimblesessionid= |
 | RTV Riobamba (720p) [Not 24/7] | Ecuador | `SIN VIDEO` | https://sv72.ecuaradiotv.net/rtvhd/live/manifest.m3u8 |
