@@ -109,19 +109,6 @@
         "id": "ch-d706bae67c9c6107"
       },
       {
-        "title": "Retromagico",
-        "tvg_id": "",
-        "kind": "live",
-        "logo": "https://www.appcreator24.com/srv/imgs/gen/2774379_ico.png?v=7",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
-          "Referer": "https://odysee.com/",
-          "Origin": "https://odysee.com"
-        },
-        "ref": "https://cloud.odysee.live/content/6547e8628a67060604d524174ede3aa43efd3cbb/master.m3u8",
-        "id": "ch-55b1788de2ab2551"
-      },
-      {
         "title": "Retromagico (Extra)",
         "tvg_id": "",
         "kind": "live",
@@ -164,6 +151,34 @@
         },
         "ref": "https://kiiroilabs.ddns.net/magickids/stream/stream.m3u8",
         "id": "ch-5e5c8d2a9fa16292"
+      }
+    ]
+  },
+  {
+    "id": "deportes",
+    "title": "Deportes",
+    "items": [
+      {
+        "title": "ESPN",
+        "tvg_id": "Espn_1",
+        "kind": "live",
+        "logo": "http://cdn.iconscout.com/icon/free/png-512/free-espn-logo-icon-svg-download-png-461787.png",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+        },
+        "ref": "http://190.61.101.11:7050/play/a09k/index.m3u8?hls",
+        "id": "ch-e0becefc087443bb"
+      },
+      {
+        "title": "ESPN 2",
+        "tvg_id": "Espn2",
+        "kind": "live",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/960px-ESPN2_logo.svg.png",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+        },
+        "ref": "http://190.61.101.11:7050/play/a05c/index.m3u8?hls",
+        "id": "ch-7938fdf447f990d6"
       }
     ]
   },
@@ -392,17 +407,6 @@
         "id": "ch-545d0d5928b4026f"
       },
       {
-        "title": "Hechos Ecuador (1080p) [Not 24/7]",
-        "tvg_id": "HechosEcuador.ec@SD",
-        "kind": "live",
-        "logo": "https://i.imgur.com/koMQZNX.png",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
-        },
-        "ref": "https://online.hechosecuador.com:5443/WebRTCApp/streams/hechosecuador.m3u8",
-        "id": "ch-18fda7111d59db9c"
-      },
-      {
         "title": "IeanJesus Ecuador (720p)",
         "tvg_id": "IeanJesusEcuador.ec@SD",
         "kind": "live",
@@ -624,17 +628,6 @@
         "id": "ch-0765cdfd94afb6e1"
       },
       {
-        "title": "Radio America Estereo Quito (1080p)",
-        "tvg_id": "RadioAmericaEstereoQuito.ec@SD",
-        "kind": "live",
-        "logo": "https://i.imgur.com/gUqKymM.png",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
-        },
-        "ref": "https://video.makrodigital.com/americaestereoquito/americaestereoquito/playlist.m3u8",
-        "id": "ch-97e6e608b2c7f21c"
-      },
-      {
         "title": "Radio America Estereo Tulcan (614p)",
         "tvg_id": "RadioAmericaEstereoTulcan.ec@SD",
         "kind": "live",
@@ -677,6 +670,17 @@
         },
         "ref": "https://eu1.servers10.com:8081/8074/index.m3u8",
         "id": "ch-043537bfdbc33901"
+      },
+      {
+        "title": "Radio Fantastica 98.9 FM Tulcan (1080p)",
+        "tvg_id": "RadioFantastica989FMTulcan.ec@SD",
+        "kind": "live",
+        "logo": "https://i.imgur.com/mpcIbrH.jpg",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+        },
+        "ref": "http://190.107.232.9:8082/livestream/stream.m3u8",
+        "id": "ch-aec31eb07943d656"
       },
       {
         "title": "Radio FM Mundo Quito (1080p)",
@@ -743,17 +747,6 @@
         },
         "ref": "https://cloudvideo.servers10.com:8081/8064/index.m3u8",
         "id": "ch-fde8946f41af1627"
-      },
-      {
-        "title": "RTRTV (1080p)",
-        "tvg_id": "RTRTV.ec@SD",
-        "kind": "live",
-        "logo": "https://i.imgur.com/dvP2yqB.png",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
-        },
-        "ref": "https://tv3ecuador.site/hls/stream/index.m3u8",
-        "id": "ch-40d3a19ab5ca84ee"
       },
       {
         "title": "RTS (1080p)",
