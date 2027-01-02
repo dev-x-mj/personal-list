@@ -420,17 +420,6 @@
         "id": "ch-545d0d5928b4026f"
       },
       {
-        "title": "Hechos Ecuador (1080p) [Not 24/7]",
-        "tvg_id": "HechosEcuador.ec@SD",
-        "kind": "live",
-        "logo": "https://i.imgur.com/koMQZNX.png",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
-        },
-        "ref": "https://online.hechosecuador.com:5443/WebRTCApp/streams/hechosecuador.m3u8",
-        "id": "ch-18fda7111d59db9c"
-      },
-      {
         "title": "IeanJesus Ecuador (720p)",
         "tvg_id": "IeanJesusEcuador.ec@SD",
         "kind": "live",
@@ -639,17 +628,6 @@
         },
         "ref": "https://video.compuwebecuador.com:3844/stream/play.m3u8",
         "id": "ch-28655c8f30650e6b"
-      },
-      {
-        "title": "Radio America Estereo Guayaquil (360p)",
-        "tvg_id": "RadioAmericaEstereoGuayaquil.ec@SD",
-        "kind": "live",
-        "logo": "https://i.imgur.com/gUqKymM.png",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
-        },
-        "ref": "https://video.makrodigital.com/americaestereoguayaquil/americaestereoguayaquil/playlist.m3u8",
-        "id": "ch-96240d20365e0437"
       },
       {
         "title": "Radio America Estereo Ibarra (720p)",
